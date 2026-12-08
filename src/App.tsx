@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { builtinBank, findBank } from "./banks";
-import { AppProvider } from "./context";
+import { AppProvider, type ThemeName } from "./context";
 import { Menu } from "./Menu";
 import { BankScreen } from "./screens/BankScreen";
 import { DashboardScreen } from "./screens/DashboardScreen";
@@ -16,6 +16,12 @@ export function App() {
   const [view, setView] = useState<View>({ name: "home" });
   const [notice, setNotice] = useState<string | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [theme, setTheme] = useState<ThemeName>(() => {
+    const stored = localStorage.getItem("selfstudy.theme");
+    const next = stored === "dark" ? "dark" : "light";
+    document.documentElement.dataset.theme = next;
+    return next;
+  });
   const profile = activeProfile(store);
   const bank = profile ? findBank(store, profile.activeBankId) ?? builtinBank : null;
 
@@ -37,6 +43,13 @@ export function App() {
   }, [menuOpen]);
 
   useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem("selfstudy.theme", theme);
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", theme === "dark" ? "#10161c" : "#f3f6f8");
+  }, [theme]);
+
+  useEffect(() => {
     const storageManager = navigator.storage;
     if (!storageManager?.persist) return;
     storageManager
@@ -46,7 +59,17 @@ export function App() {
   }, []);
 
   return (
-    <AppProvider value={{ store, update: (mapper) => setStore((current) => mapper(current)), go: setView, notice, setNotice }}>
+    <AppProvider
+      value={{
+        store,
+        update: (mapper) => setStore((current) => mapper(current)),
+        go: setView,
+        notice,
+        setNotice,
+        theme,
+        setTheme,
+      }}
+    >
       <div className="app-shell">
         {profile && bank && (
           <header className="topbar">

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { builtinBank, findBank } from "../banks";
+import { ScreenTitle } from "../icons";
 import { useApp } from "../context";
 import { formatScore, formatScoring, formatWhen } from "../format";
 import { HINT_VERSION, activeProfile } from "../storage";
@@ -73,8 +74,9 @@ export function HomeScreen() {
 
       {notice && <p className="notice">{notice}</p>}
 
+      <ScreenTitle icon="home">Inicio</ScreenTitle>
       <section className="card stack">
-        <h1>{bank.title}</h1>
+        <h2>{bank.title}</h2>
         <p className="muted">{bank.questions.length} preguntas.</p>
         {done.length > 0 && (
           <p className="muted">

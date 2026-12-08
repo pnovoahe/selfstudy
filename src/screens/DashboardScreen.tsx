@@ -1,4 +1,5 @@
 import { findBank } from "../banks";
+import { ScreenTitle } from "../icons";
 import { useApp } from "../context";
 import { downloadJson } from "../download";
 import { formatPercent, formatScore, formatWhen } from "../format";
@@ -32,7 +33,7 @@ export function DashboardScreen() {
   return (
     <div className="stack">
       {notice && <p className="notice">{notice}</p>}
-      <h1>Resultados</h1>
+      <ScreenTitle icon="chart">Resultados</ScreenTitle>
       <p className="muted">{bank.title}</p>
       <section className="stats">
         <article className="card">

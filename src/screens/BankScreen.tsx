@@ -1,4 +1,5 @@
 import { banksIn, builtinBank, findBank, parseBank } from "../banks";
+import { ScreenTitle } from "../icons";
 import { useApp } from "../context";
 import { downloadJson } from "../download";
 import { activeProfile, mapActiveProfile } from "../storage";
@@ -25,7 +26,7 @@ export function BankScreen() {
     <div className="stack">
       {notice && <p className="notice">{notice}</p>}
       <section className="card stack">
-        <h1>Banco de preguntas</h1>
+        <ScreenTitle icon="book">Banco de preguntas</ScreenTitle>
         <label>
           Banco
           <select

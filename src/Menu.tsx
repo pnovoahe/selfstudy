@@ -1,13 +1,23 @@
 import { useState } from "react";
 import { useApp } from "./context";
+import { Icon, type IconName } from "./icons";
 
 export function Menu({ onClose }: { onClose: () => void }) {
-  const { update, go, setNotice } = useApp();
+  const { update, go, setNotice, theme, setTheme } = useApp();
   const [confirmingReset, setConfirmingReset] = useState(false);
 
   function open(next: () => void) {
     onClose();
     next();
+  }
+
+  function item(icon: IconName, label: string, onClick: () => void, className = "menu-item") {
+    return (
+      <button className={className} type="button" onClick={onClick}>
+        <Icon name={icon} />
+        <span>{label}</span>
+      </button>
+    );
   }
 
   return (
@@ -18,25 +28,21 @@ export function Menu({ onClose }: { onClose: () => void }) {
           Cerrar
         </button>
       </div>
-      <button className="menu-item" type="button" onClick={() => open(() => go({ name: "home" }))}>
-        Inicio
-      </button>
-      <button className="menu-item" type="button" onClick={() => open(() => go({ name: "bank" }))}>
-        Banco de preguntas
-      </button>
-      <button className="menu-item" type="button" onClick={() => open(() => go({ name: "generate" }))}>
-        Nueva tanda
-      </button>
-      <button className="menu-item" type="button" onClick={() => open(() => go({ name: "dashboard" }))}>
-        Resultados
-      </button>
-      <button className="menu-item danger" type="button" onClick={() => setConfirmingReset(true)}>
-        Empezar de nuevo
-      </button>
+      {item("home", "Inicio", () => open(() => go({ name: "home" })))}
+      {item("book", "Banco de preguntas", () => open(() => go({ name: "bank" })))}
+      {item("list", "Nueva tanda", () => open(() => go({ name: "generate" })))}
+      {item("chart", "Resultados", () => open(() => go({ name: "dashboard" })))}
+      {item(theme === "dark" ? "sun" : "moon", theme === "dark" ? "Tema claro" : "Tema oscuro", () =>
+        setTheme(theme === "dark" ? "light" : "dark"),
+      )}
+      {item("refresh", "Empezar de nuevo", () => setConfirmingReset(true), "menu-item danger")}
       {confirmingReset && (
         <div className="confirm-layer" role="alertdialog" aria-labelledby="reset-title" aria-describedby="reset-text">
           <div className="confirm-card stack">
-            <h2 id="reset-title">Empezar de nuevo</h2>
+            <h2 id="reset-title" className="screen-title">
+              <Icon name="refresh" />
+              <span>Empezar de nuevo</span>
+            </h2>
             <p id="reset-text">
               Se borran tu nombre y todos los exámenes, hechos y pendientes. Los bancos de preguntas se quedan. Si no
               descargaste el progreso, no se puede recuperar.

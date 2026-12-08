@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { findBank } from "../banks";
+import { ScreenTitle } from "../icons";
 import { useApp } from "../context";
 import { mistakeIds, planTanda, shuffle, tandaWarning } from "../exam";
 import { formatScore } from "../format";
@@ -116,7 +117,7 @@ export function GenerateScreen() {
         create();
       }}
     >
-      <h1>Nueva tanda</h1>
+      <ScreenTitle icon="list">Nueva tanda</ScreenTitle>
       <p className="muted">
         {bank.questions.length === 1 ? "1 pregunta" : `${bank.questions.length} preguntas`} en {bank.title}.
         {failed.length > 0
