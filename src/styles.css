@@ -290,7 +290,26 @@ p.option.wrong {
 button.danger {
   color: var(--bad);
   border-color: #e4c4c4;
-  margin-top: 8px;
+}
+
+.menu-item.danger { margin-top: 8px; }
+
+.confirm-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 6;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(30, 26, 22, 0.45);
+}
+
+.confirm-card {
+  width: min(420px, 100%);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
 }
 
 .sample {
