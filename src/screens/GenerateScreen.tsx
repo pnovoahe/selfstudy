@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { findBank } from "../banks";
+import { bankAcronym, nextCodes } from "../codes";
 import { ScreenTitle } from "../icons";
 import { useApp } from "../context";
 import { mistakeIds, planTanda, shuffle, tandaWarning } from "../exam";
@@ -60,6 +61,9 @@ export function GenerateScreen() {
     );
   }
 
+  const person = profile;
+  const activeBank = bank;
+
   function create() {
     const questionsPerExam = parseCount(questionsText, "Las preguntas por examen", 500);
     const count = parseCount(examsText, "El número de exámenes", 20);
@@ -79,7 +83,8 @@ export function GenerateScreen() {
     const questionSets = planTanda(bankIds, failed, questionsPerExam, count, useFailures);
     const mode: ExamMode = useFailures ? "mistakes" : "random";
     const createdAt = new Date().toISOString();
-    const exams: Exam[] = questionSets.map((questionIds) => {
+    const codes = nextCodes(person.exams, bankAcronym(activeBank.title), questionSets.length);
+    const exams: Exam[] = questionSets.map((questionIds, index) => {
       const optionOrder: Record<string, OptionId[]> = {};
       for (const questionId of questionIds) {
         const question = bank!.questions.find((item) => item.id === questionId);
@@ -88,6 +93,7 @@ export function GenerateScreen() {
       }
       return {
         id: crypto.randomUUID(),
+        code: codes[index]!,
         bankId: bank!.id,
         createdAt,
         questionIds,

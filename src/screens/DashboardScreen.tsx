@@ -1,9 +1,11 @@
 import { findBank } from "../banks";
-import { ScreenTitle } from "../icons";
+import { attemptText, repeatExam } from "../codes";
+import { ExamBadge, ScreenTitle } from "../icons";
 import { useApp } from "../context";
 import { downloadJson } from "../download";
 import { formatPercent, formatScore, formatWhen } from "../format";
 import { activeProfile, mapActiveProfile, parseBankProgress } from "../storage";
+import type { Exam } from "../types";
 
 export function DashboardScreen() {
   const { store, update, go, notice, setNotice } = useApp();
@@ -28,7 +30,21 @@ export function DashboardScreen() {
   const questions = done.reduce((sum, exam) => sum + exam.questionIds.length, 0);
   const correct = done.reduce((sum, exam) => sum + (exam.result?.correct ?? 0), 0);
   const average = done.length ? done.reduce((sum, exam) => sum + exam.result!.score, 0) / done.length : 0;
-  const pending = profile.exams.filter((exam) => exam.status === "pending" && exam.bankId === bank.id);
+  const person = profile;
+  const pending = person.exams.filter((exam) => exam.status === "pending" && exam.bankId === bank.id);
+
+  function retake(exam: Exam) {
+    const open = person.exams.find(
+      (item) => item.status === "pending" && item.bankId === exam.bankId && item.code === exam.code,
+    );
+    if (open) {
+      go({ name: "exam", examId: open.id });
+      return;
+    }
+    const copy = repeatExam(exam);
+    update((current) => mapActiveProfile(current, (item) => ({ ...item, exams: [...item.exams, copy] })));
+    go({ name: "exam", examId: copy.id });
+  }
 
   return (
     <div className="stack">
@@ -97,12 +113,15 @@ export function DashboardScreen() {
         <section className="stack">
           <h2>Historial</h2>
           {done.map((exam) => (
-
               <article key={exam.id} className="card row spread">
                 <div>
-                  <strong>
-                    {formatScore(exam.result!.score)} de {formatScore(exam.result!.maxScore)}
-                  </strong>
+                  <div className="exam-heading">
+                    <ExamBadge status="done" />
+                    <strong>{exam.code}</strong>
+                  </div>
+                  <p className="muted">
+                    {attemptText(person.exams, exam)} · {formatScore(exam.result!.score)} de {formatScore(exam.result!.maxScore)}
+                  </p>
                   <p className="muted">
                     {formatWhen(exam.submittedAt!)} · {exam.mode === "mistakes" ? "Con fallos" : "Aleatorio"} ·{" "}
                     {exam.result!.correct}{" "}
@@ -110,9 +129,14 @@ export function DashboardScreen() {
                     {exam.result!.wrong === 1 ? "fallo" : "fallos"}, {exam.result!.blank} en blanco
                   </p>
                 </div>
-                <button type="button" onClick={() => go({ name: "review", examId: exam.id })}>
-                  Ver corrección
-                </button>
+                <div className="row">
+                  <button type="button" onClick={() => go({ name: "review", examId: exam.id })}>
+                    Corrección
+                  </button>
+                  <button type="button" onClick={() => retake(exam)}>
+                    Repetir
+                  </button>
+                </div>
               </article>
           ))}
         </section>

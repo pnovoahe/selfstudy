@@ -1,7 +1,9 @@
 import { findBank } from "../banks";
+import { attemptText, repeatExam } from "../codes";
 import { useApp } from "../context";
 import { formatScore } from "../format";
-import { activeProfile } from "../storage";
+import { ExamBadge } from "../icons";
+import { activeProfile, mapActiveProfile } from "../storage";
 import type { OptionId, Question } from "../types";
 
 function orderFor(order: OptionId[] | undefined, question: Question): OptionId[] {
@@ -10,12 +12,12 @@ function orderFor(order: OptionId[] | undefined, question: Question): OptionId[]
 }
 
 export function ReviewScreen({ examId }: { examId: string }) {
-  const { store, go } = useApp();
+  const { store, update, go } = useApp();
   const profile = activeProfile(store);
   const exam = profile?.exams.find((item) => item.id === examId) ?? null;
   const bank = exam ? findBank(store, exam.bankId) : null;
 
-  if (!exam || !bank || exam.status !== "done" || !exam.result) {
+  if (!profile || !exam || !bank || exam.status !== "done" || !exam.result) {
     return (
       <section className="card stack">
         <p>No hay corrección para este examen.</p>
@@ -31,9 +33,14 @@ export function ReviewScreen({ examId }: { examId: string }) {
   return (
     <div className="stack">
       <section className="card stack">
-        <h1>
-          {formatScore(result.score)} de {formatScore(result.maxScore)}
+        <h1 className="screen-title">
+          <ExamBadge status="done" />
+          <span>{exam.code}</span>
         </h1>
+        <p>
+          {formatScore(result.score)} de {formatScore(result.maxScore)}
+        </p>
+        <p className="muted">{attemptText(profile.exams, exam)}</p>
         <p>
           {result.correct} {result.correct === 1 ? "acierto" : "aciertos"} · {result.wrong}{" "}
           {result.wrong === 1 ? "fallo" : "fallos"} · {result.blank} en blanco
@@ -67,12 +74,39 @@ export function ReviewScreen({ examId }: { examId: string }) {
               );
             })}
             {!picked && <p className="muted">Sin respuesta.</p>}
+            {question.feedback && (
+              <details className="feedback">
+                <summary>Retroalimentación</summary>
+                <div className="feedback-body">
+                  <p>{question.feedback}</p>
+                </div>
+              </details>
+            )}
           </article>
         );
       })}
-      <button className="primary" type="button" onClick={() => go({ name: "dashboard" })}>
-        Ver resultados
-      </button>
+      <div className="row">
+        <button className="primary" type="button" onClick={() => go({ name: "dashboard" })}>
+          Ver resultados
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            const open = profile.exams.find(
+              (item) => item.status === "pending" && item.bankId === exam.bankId && item.code === exam.code,
+            );
+            if (open) {
+              go({ name: "exam", examId: open.id });
+              return;
+            }
+            const copy = repeatExam(exam);
+            update((current) => mapActiveProfile(current, (item) => ({ ...item, exams: [...item.exams, copy] })));
+            go({ name: "exam", examId: copy.id });
+          }}
+        >
+          Repetir
+        </button>
+      </div>
     </div>
   );
 }

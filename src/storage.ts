@@ -1,4 +1,5 @@
 import { parseBank } from "./banks";
+import { withCodes } from "./codes";
 import type { Exam, ExamMode, OptionId, Profile, Scoring, Setup, Store } from "./types";
 import { LETTERS } from "./types";
 
@@ -85,6 +86,7 @@ function parseExam(value: unknown): Exam {
 
   const exam: Exam = {
     id: value.id,
+    code: typeof value.code === "string" ? value.code.trim() : "",
     bankId: value.bankId,
     createdAt: value.createdAt,
     questionIds: value.questionIds as string[],
@@ -179,7 +181,7 @@ export function loadStore(): Store {
   try {
     const raw = localStorage.getItem(KEY);
     if (!raw) return emptyStore();
-    return parseStore(JSON.parse(raw));
+    return withCodes(parseStore(JSON.parse(raw)));
   } catch {
     return emptyStore();
   }

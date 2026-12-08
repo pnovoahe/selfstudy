@@ -1,0 +1,31 @@
+{
+  "id": "ugr-mperm",
+  "title": "Modificación del Reglamento de permanencia de la UGR",
+  "source": "TEMA 8 Modificación del reglamento.pdf",
+  "questions": [
+    {
+      "text": "¿Cuál es la fecha de aprobación del Reglamento de Permanencia de la UGR para el estudiantado de enseñanzas oficiales de Grado y Máster Universitario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16 de diciembre de 2023"
+        },
+        {
+          "id": "B",
+          "text": "16 de diciembre de 2024"
+        },
+        {
+          "id": "C",
+          "text": "15 de diciembre de 2024"
+        },
+        {
+          "id": "D",
+          "text": "17 de diciembre de 2024"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo único. Modificación parcial del Reglamento Permanencia de la UGR para el, página 2",
+      "id": "ugr-mperm-001"
+    }
+  ]
+}

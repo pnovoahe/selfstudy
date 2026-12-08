@@ -1,0 +1,367 @@
+{
+  "id": "ugr-perm",
+  "title": "Reglamento de permanencia de la UGR",
+  "source": "TEMA 8.pdf",
+  "questions": [
+    {
+      "text": "¿Cuál es la función atribuida al Consejo de Gobierno según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Proponer las normas de admisión del estudiantado"
+        },
+        {
+          "id": "B",
+          "text": "Proponer las normas que regulen el progreso y la permanencia de los estudiantes"
+        },
+        {
+          "id": "C",
+          "text": "Proponer las normas de verificación de conocimientos"
+        },
+        {
+          "id": "D",
+          "text": "Proponer las normas de gestión de expedientes académicos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 10. Comisión de Permanencia, página 2",
+      "id": "ugr-perm-001"
+    },
+    {
+      "text": "¿Cuál es el objeto de este reglamento según el artículo 1 del Reglamento de permanencia de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Establecer las condiciones de progreso y de permanencia del estudiantado en la Universidad de Granada."
+        },
+        {
+          "id": "B",
+          "text": "Establecer las condiciones de progreso y de permanencia del estudiantado en todas las universidades de España."
+        },
+        {
+          "id": "C",
+          "text": "Establecer las condiciones de admisión del estudiantado en la Universidad de Granada."
+        },
+        {
+          "id": "D",
+          "text": "Establecer las condiciones de admisión del estudiantado en todas las universidades de España."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 1. Objeto y ámbito de aplicación, página 3",
+      "id": "ugr-perm-002"
+    },
+    {
+      "text": "¿Cuántos ECTS debe aprobar un estudiante de nuevo ingreso en la Universidad de Granada para poder continuar sus estudios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 ECTS"
+        },
+        {
+          "id": "B",
+          "text": "6 ECTS"
+        },
+        {
+          "id": "C",
+          "text": "8 ECTS"
+        },
+        {
+          "id": "D",
+          "text": "10 ECTS"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 2. Rendimiento académico mínimo para la permanencia en los estudios iniciados, página 3",
+      "id": "ugr-perm-003"
+    },
+    {
+      "text": "¿Cuántos títulos de grado distintos puede matricularse un estudiante de la Universidad de Granada como máximo sin haber obtenido el título en ninguno de ellos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 títulos"
+        },
+        {
+          "id": "B",
+          "text": "3 títulos"
+        },
+        {
+          "id": "C",
+          "text": "4 títulos"
+        },
+        {
+          "id": "D",
+          "text": "5 títulos"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 2. Rendimiento académico mínimo para la permanencia en los estudios iniciados, página 3",
+      "id": "ugr-perm-004"
+    },
+    {
+      "text": "¿Cuántas convocatorias de evaluación tiene un estudiante para superar una asignatura según el artículo 3 del Reglamento de permanencia de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuatro"
+        },
+        {
+          "id": "B",
+          "text": "Cinco"
+        },
+        {
+          "id": "C",
+          "text": "Seis"
+        },
+        {
+          "id": "D",
+          "text": "Siete"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 3. Límite de convocatorias de evaluación por asignatura, página 4",
+      "id": "ugr-perm-005"
+    },
+    {
+      "text": "¿Qué sucede con un estudiante que no supera una asignatura en la sexta convocatoria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Puede solicitar una convocatoria extra"
+        },
+        {
+          "id": "B",
+          "text": "Deberá matricularse en otra asignatura"
+        },
+        {
+          "id": "C",
+          "text": "No podrá permanecer en el grado o máster universitario de la UGR"
+        },
+        {
+          "id": "D",
+          "text": "Podrá solicitar una compensación curricular inmediatamente"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 3. Límite de convocatorias de evaluación por asignatura, página 4",
+      "id": "ugr-perm-006"
+    },
+    {
+      "text": "¿Cuántos años de matrícula en el grado o Programa Académico de Doble Grado (PADG) tendría un estudiante matriculado en un PADG con 300 ECTS?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7 años"
+        },
+        {
+          "id": "B",
+          "text": "8 años"
+        },
+        {
+          "id": "C",
+          "text": "9 años"
+        },
+        {
+          "id": "D",
+          "text": "10 años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 4. Plazos de permanencia en enseñanzas de grado y máster universitario, página 4",
+      "id": "ugr-perm-007"
+    },
+    {
+      "text": "¿Qué plazo adicional obtiene un estudiante de grado que le queden para finalizar sus estudios un máximo del 5% de los créditos o 2 asignaturas con un máximo de 15 ECTS, excluyendo el trabajo fin de grado (TFG)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un semestre adicional"
+        },
+        {
+          "id": "B",
+          "text": "Un curso académico adicional"
+        },
+        {
+          "id": "C",
+          "text": "Dos cursos académicos adicionales"
+        },
+        {
+          "id": "D",
+          "text": "No obtiene ningún plazo adicional"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 4. Plazos de permanencia en enseñanzas de grado y máster universitario, página 4",
+      "id": "ugr-perm-008"
+    },
+    {
+      "text": "¿Cuántos cursos académicos consecutivos sin matrícula se necesitan para que se considere el abandono de estudios según el artículo 5 del Reglamento de permanencia de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un curso académico"
+        },
+        {
+          "id": "B",
+          "text": "Dos cursos académicos"
+        },
+        {
+          "id": "C",
+          "text": "Tres cursos académicos"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro cursos académicos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 5. Abandono de estudios, página 5",
+      "id": "ugr-perm-009"
+    },
+    {
+      "text": "¿Cuántos años se le restan al estudiante que se cambia de titulación por cada 60 ECTS reconocidos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 años"
+        },
+        {
+          "id": "B",
+          "text": "1 año"
+        },
+        {
+          "id": "C",
+          "text": "3 años"
+        },
+        {
+          "id": "D",
+          "text": "0.5 años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 6. Permanencia del estudiantado procedente de otra titulación, plan de estudio y/o Universidad, página 5",
+      "id": "ugr-perm-010"
+    },
+    {
+      "text": "¿Quién o qué entidad proporciona el informe necesario para la valoración de casos concretos de estudiantado con necesidades específicas de apoyo educativo o víctimas de violencia de género?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Comisión de Permanencia"
+        },
+        {
+          "id": "B",
+          "text": "La Unidad de la Universidad de Granada con competencias en la materia"
+        },
+        {
+          "id": "C",
+          "text": "El rectorado de la Universidad de Granada"
+        },
+        {
+          "id": "D",
+          "text": "El consejo de gobierno de la Universidad de Granada"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 7. Estudiantado con necesidades específicas de apoyo educativo o víctimas de violencia de género, página 5",
+      "id": "ugr-perm-011"
+    },
+    {
+      "text": "¿Cuántos cursos académicos deben transcurrir desde la resolución del decano/a o director/a del centro antes de que el estudiantado pueda solicitar al rector o rectora una matrícula en la misma titulación por una sola vez?",
+      "options": [
+        {
+          "id": "A",
+          "text": "al menos dos"
+        },
+        {
+          "id": "B",
+          "text": "al menos tres"
+        },
+        {
+          "id": "C",
+          "text": "al menos cuatro"
+        },
+        {
+          "id": "D",
+          "text": "al menos cinco"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 8. Consecuencias del incumplimiento del rendimiento académico mínimo o agotamiento de los, página 6",
+      "id": "ugr-perm-012"
+    },
+    {
+      "text": "¿Cuántos ECTS como máximo deben restar para finalizar el grado para que el estudiantado pueda solicitar a la Comisión de Permanencia la excepción por incumplimiento de los plazos de permanencia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "72"
+        },
+        {
+          "id": "C",
+          "text": "84"
+        },
+        {
+          "id": "D",
+          "text": "96"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 8. Consecuencias del incumplimiento del rendimiento académico mínimo o agotamiento de los, página 6",
+      "id": "ugr-perm-013"
+    },
+    {
+      "text": "¿Cuándo debe realizarse la solicitud de la excepción según el artículo 9 del Reglamento de permanencia de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En el curso que incumple o en el siguiente"
+        },
+        {
+          "id": "B",
+          "text": "En el curso que incumple o en el siguiente curso ordinario"
+        },
+        {
+          "id": "C",
+          "text": "En cualquier curso del ciclo académico"
+        },
+        {
+          "id": "D",
+          "text": "En el curso que incumple o en el curso anterior"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 9. Procedimiento de solicitud, página 7",
+      "id": "ugr-perm-014"
+    },
+    {
+      "text": "¿Qué tipo de matrícula se permite al estudiante que obtenga la excepción por incumplimiento del plazo máximo de permanencia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Matrícula en el curso en el que se dicte la resolución o en el inmediato siguiente"
+        },
+        {
+          "id": "B",
+          "text": "Matrícula en el curso en el que se dicte la resolución o en el curso anterior"
+        },
+        {
+          "id": "C",
+          "text": "Matrícula en el curso en el que se dicte la resolución o en el curso siguiente"
+        },
+        {
+          "id": "D",
+          "text": "Matrícula en el curso en el que se dicte la resolución o en el curso anterior y el siguiente"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 9. Procedimiento de solicitud, página 7",
+      "id": "ugr-perm-015"
+    }
+  ]
+}

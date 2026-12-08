@@ -1,0 +1,799 @@
+{
+  "id": "ugr-rd1002",
+  "title": "Real Decreto 1002/2010, de expedición de títulos universitarios oficiales",
+  "source": "TEMA 6 Real Decreto 1002_2010, de 5 de agosto, sobre expedición de títulos universitarios oficiales..pdf",
+  "questions": [
+    {
+      "text": "¿Cuál es el objetivo principal del Real Decreto 1002/2010 según el artículo 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Regular los requisitos para la expedición de títulos oficiales de Grado, Máster y Doctorado."
+        },
+        {
+          "id": "B",
+          "text": "Establecer la ordenación de las enseñanzas universitarias oficiales."
+        },
+        {
+          "id": "C",
+          "text": "Promover la movilidad de titulados en el espacio europeo de educación superior."
+        },
+        {
+          "id": "D",
+          "text": "Regulación de los requisitos para la expedición de títulos oficiales de Bachillerato y FP."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 1. Objeto, página 4",
+      "id": "ugr-rd1002-001"
+    },
+    {
+      "text": "¿A quiénes se aplica el Real Decreto 1002/2010 para la expedición de títulos universitarios oficiales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sólo a las universidades públicas"
+        },
+        {
+          "id": "B",
+          "text": "Sólo a las universidades privadas"
+        },
+        {
+          "id": "C",
+          "text": "A las universidades públicas y privadas"
+        },
+        {
+          "id": "D",
+          "text": "A las universidades extranjeras con sede en España"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 2. Ámbito de aplicación, página 5",
+      "id": "ugr-rd1002-002"
+    },
+    {
+      "text": "¿Quién es responsable de la creación y mantenimiento del Registro Nacional de Titulados Universitarios Oficiales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Subdirección General de Títulos y Reconocimiento de Cualificaciones"
+        },
+        {
+          "id": "B",
+          "text": "La Universidad de Granada"
+        },
+        {
+          "id": "C",
+          "text": "El Ministerio de Justicia"
+        },
+        {
+          "id": "D",
+          "text": "El Ministerio de Trabajo"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 4. Registro Nacional de Titulados Universitarios Oficiales, página 5",
+      "id": "ugr-rd1002-003"
+    },
+    {
+      "text": "¿Qué tipo de datos incluye el Registro Nacional de Titulados Universitarios Oficiales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Datos de carácter personal"
+        },
+        {
+          "id": "B",
+          "text": "Datos de carácter académico"
+        },
+        {
+          "id": "C",
+          "text": "Datos de carácter laboral"
+        },
+        {
+          "id": "D",
+          "text": "Datos de carácter financiero"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 4. Registro Nacional de Titulados Universitarios Oficiales, página 5",
+      "id": "ugr-rd1002-004"
+    },
+    {
+      "text": "¿Cuál es la denominación de los títulos conjuntos de Grado según el artículo 6 del Real Decreto 1002/2010?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Graduado o Graduada en T con Mención, en su caso, en M, por las Universidades UU"
+        },
+        {
+          "id": "B",
+          "text": "Graduado o Graduada en T con Mención, en su caso, en M, por la Universidad UU"
+        },
+        {
+          "id": "C",
+          "text": "Graduado o Graduada en T con Mención, en su caso, en M, por la Universidad UU, UU"
+        },
+        {
+          "id": "D",
+          "text": "Graduado o Graduada en T con Mención, en su caso, en M, por la Universidad UU, UU, UU"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 6. Expedición de Títulos Conjuntos de Grado obtenidos tras la superación de un, página 6",
+      "id": "ugr-rd1002-005"
+    },
+    {
+      "text": "¿Quiénes expedirán conjuntamente los títulos conjuntos de Grado según el artículo 6 del Real Decreto 1002/2010?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los rectores de las universidades participantes"
+        },
+        {
+          "id": "B",
+          "text": "Los decanos de las universidades participantes"
+        },
+        {
+          "id": "C",
+          "text": "Los presidentes de las universidades participantes"
+        },
+        {
+          "id": "D",
+          "text": "Los vicerrectores de las universidades participantes"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 6. Expedición de Títulos Conjuntos de Grado obtenidos tras la superación de un, página 6",
+      "id": "ugr-rd1002-006"
+    },
+    {
+      "text": "¿Cuál es la universidad responsable de la expedición material y registro del título cuando el Convenio estipula que el título será expedido por la universidad o universidades españolas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La universidad extranjera"
+        },
+        {
+          "id": "B",
+          "text": "La universidad española"
+        },
+        {
+          "id": "C",
+          "text": "Ambas universidades"
+        },
+        {
+          "id": "D",
+          "text": "Una universidad independiente"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 7. Expedición de Títulos Conjuntos de Grado obtenidos tras la superación de un, página 6",
+      "id": "ugr-rd1002-007"
+    },
+    {
+      "text": "¿Qué debe incluir el título cuando es expedido por una universidad extranjera para surtir efectos en España?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una mención expresa del plan de estudios conjunto"
+        },
+        {
+          "id": "B",
+          "text": "Una diligencia señalando el título oficial de Grado que corresponda"
+        },
+        {
+          "id": "C",
+          "text": "Ambas opciones anteriores"
+        },
+        {
+          "id": "D",
+          "text": "Ninguna de las anteriores"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 7. Expedición de Títulos Conjuntos de Grado obtenidos tras la superación de un, página 6",
+      "id": "ugr-rd1002-008"
+    },
+    {
+      "text": "Según el texto, ¿qué documento regula la expedición de títulos conjuntos de Máster Universitario entre universidades españolas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Real Decreto 1002/2010"
+        },
+        {
+          "id": "B",
+          "text": "Real Decreto 99/2011"
+        },
+        {
+          "id": "C",
+          "text": "Real Decreto 1002/2011"
+        },
+        {
+          "id": "D",
+          "text": "Real Decreto 99/2010"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 9. Expedición de Títulos Conjuntos de Máster Universitario obtenidos tras la, página 7",
+      "id": "ugr-rd1002-009"
+    },
+    {
+      "text": "¿Cuál es la denominación de los títulos conjuntos de Máster Universitario según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Máster Universitario en T, en su caso, en la especialidad de E, por las Universidades UU"
+        },
+        {
+          "id": "B",
+          "text": "Máster Universitario en T, en su caso, en la especialidad de E, por la Universidad UU"
+        },
+        {
+          "id": "C",
+          "text": "Máster Universitario en T, en su caso, en la especialidad de E, por la Universidad UU y la Universidad VV"
+        },
+        {
+          "id": "D",
+          "text": "Máster Universitario en T, en su caso, en la especialidad de E, por la Universidad UU y la Universidad VV, en su caso"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 9. Expedición de Títulos Conjuntos de Máster Universitario obtenidos tras la, página 7",
+      "id": "ugr-rd1002-010"
+    },
+    {
+      "text": "¿Cuál es la denominación de los títulos conjuntos de Máster Universitario según el artículo 10 del Real Decreto 1002/2010?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Máster Universitario en T, en su caso, en la especialidad de E, por las Universidades UU"
+        },
+        {
+          "id": "B",
+          "text": "Máster en T, en la especialidad de E, por las Universidades UU"
+        },
+        {
+          "id": "C",
+          "text": "Máster en T, en la especialidad de E, por la Universidad UU"
+        },
+        {
+          "id": "D",
+          "text": "Máster Universitario en T, en la especialidad de E, por la Universidad UU"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 10. Expedición de Títulos Conjuntos de Máster Universitario obtenidos tras la, página 8",
+      "id": "ugr-rd1002-011"
+    },
+    {
+      "text": "¿Cuándo se expedirá el título de Máster Universitario por la universidad extranjera según el artículo 10 del Real Decreto 1002/2010?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando el Convenio estipule que el título será expedido por la universidad o universidades españolas"
+        },
+        {
+          "id": "B",
+          "text": "Cuando el Convenio estipule que el título será expedido por la universidad extranjera"
+        },
+        {
+          "id": "C",
+          "text": "Cuando el Convenio estipule que el título será expedido por la universidad extranjera y la española"
+        },
+        {
+          "id": "D",
+          "text": "Cuando el Convenio estipule que el título será expedido por la universidad extranjera y presentado ante una universidad española firmante del Convenio"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 10. Expedición de Títulos Conjuntos de Máster Universitario obtenidos tras la, página 8",
+      "id": "ugr-rd1002-012"
+    },
+    {
+      "text": "Según el texto, qué se incluirá en el anverso del título de Doctor si la tesis doctoral se realiza en un sistema de cotutela con una universidad extranjera y una universidad española?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La mención de “Doctorado internacional”"
+        },
+        {
+          "id": "B",
+          "text": "La mención de “Doctorado industrial”"
+        },
+        {
+          "id": "C",
+          "text": "Una diligencia con el texto “Tesis en régimen de cotutela con la universidad U”"
+        },
+        {
+          "id": "D",
+          "text": "La mención de “Doctorado nacional”"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 11. Títulos de Doctor, página 8",
+      "id": "ugr-rd1002-013"
+    },
+    {
+      "text": "Según el texto, qué condición debe cumplir la denominación de los títulos oficiales de Doctor para que se expidan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Debe figurar en el Registro de Universidades, Centros y Títulos"
+        },
+        {
+          "id": "B",
+          "text": "Debe incluir la mención “Doctorado internacional”"
+        },
+        {
+          "id": "C",
+          "text": "Debe ser expedido por el Ministerio de Educación"
+        },
+        {
+          "id": "D",
+          "text": "Debe ser aprobado por el Consejo de Ministros"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 11. Títulos de Doctor, página 8",
+      "id": "ugr-rd1002-014"
+    },
+    {
+      "text": "Según el texto, ¿qué documento establece la denominación del título de Doctor en un programa conjunto de doctorado entre universidades?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Real Decreto 99/2011"
+        },
+        {
+          "id": "B",
+          "text": "El Convenio suscrito por las universidades participantes"
+        },
+        {
+          "id": "C",
+          "text": "El Anexo VIII del Real Decreto 1002/2010"
+        },
+        {
+          "id": "D",
+          "text": "El Registro de Universidades, Centros y Títulos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 12. Expedición de Títulos Conjuntos de Doctor obtenidos tras la superación de un, página 9",
+      "id": "ugr-rd1002-015"
+    },
+    {
+      "text": "¿Qué tipo de documento se expide cuando se obtiene un título de Doctor en un programa conjunto de doctorado entre universidades?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un diploma emitido por cada universidad participante"
+        },
+        {
+          "id": "B",
+          "text": "Un documento firmado por el rector de la universidad principal"
+        },
+        {
+          "id": "C",
+          "text": "Un documento firmado por los rectores de todas las universidades participantes"
+        },
+        {
+          "id": "D",
+          "text": "Un documento firmado por el rector de la universidad que otorga el título principal"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 12. Expedición de Títulos Conjuntos de Doctor obtenidos tras la superación de un, página 9",
+      "id": "ugr-rd1002-016"
+    },
+    {
+      "text": "¿Cuál es la denominación de los títulos conjuntos de Doctor según el artículo 13 del Real Decreto 1002/2010?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Doctor o Doctora por la Universidad española participante"
+        },
+        {
+          "id": "B",
+          "text": "Doctor o Doctora por las Universidades participantes"
+        },
+        {
+          "id": "C",
+          "text": "Doctor o Doctora por la Universidad extranjera participante"
+        },
+        {
+          "id": "D",
+          "text": "Doctor o Doctora por la Universidad española y extranjera participante"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 13. Expedición de Títulos Conjuntos de Doctor obtenidos tras la superación de un, página 9",
+      "id": "ugr-rd1002-017"
+    },
+    {
+      "text": "¿Cuál es la universidad responsable de la expedición material y registro del título cuando el Convenio estipula que el título será expedido por la universidad o universidades españolas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La universidad extranjera"
+        },
+        {
+          "id": "B",
+          "text": "La universidad española"
+        },
+        {
+          "id": "C",
+          "text": "Ambas universidades"
+        },
+        {
+          "id": "D",
+          "text": "El Ministerio de Educación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 13. Expedición de Títulos Conjuntos de Doctor obtenidos tras la superación de un, página 9",
+      "id": "ugr-rd1002-018"
+    },
+    {
+      "text": "¿A quién debe dirigirse la solicitud de expedición del título universitario oficial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al decano de la facultad"
+        },
+        {
+          "id": "B",
+          "text": "Al Rector de la universidad"
+        },
+        {
+          "id": "C",
+          "text": "Al secretario de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "Al presidente del consejo de gobierno"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 14. Solicitud, página 10",
+      "id": "ugr-rd1002-019"
+    },
+    {
+      "text": "¿Cuál es la validez de la certificación supletoria provisional emitida por la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos años desde la fecha de emisión"
+        },
+        {
+          "id": "B",
+          "text": "Un año desde la fecha de emisión"
+        },
+        {
+          "id": "C",
+          "text": "Tres meses desde la fecha de emisión"
+        },
+        {
+          "id": "D",
+          "text": "Un trimestre desde la fecha de emisión"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 14. Solicitud, página 10",
+      "id": "ugr-rd1002-020"
+    },
+    {
+      "text": "¿Cuál es la entidad encargada de dictar las instrucciones sobre procedimiento informático y de verificación documental para la conexión de las bases de datos universitarias con el Registro Nacional de Titulados Universitarios Oficiales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Ministerio de Educación"
+        },
+        {
+          "id": "B",
+          "text": "El Director General de Política Universitaria"
+        },
+        {
+          "id": "C",
+          "text": "La Universidad de Granada"
+        },
+        {
+          "id": "D",
+          "text": "El Registro Nacional de Titulados Universitarios Oficiales"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 15. Comunicación al Registro Nacional de Titulados Universitarios Oficiales, página 10",
+      "id": "ugr-rd1002-021"
+    },
+    {
+      "text": "Según el texto proporcionado, ¿cómo se describe el material de la cartulina soporte de los títulos universitarios oficiales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "De material especial con claves de autenticidad y normalizado en formato A-4"
+        },
+        {
+          "id": "B",
+          "text": "De material especial con claves de autenticidad y normalizado en formato UNE A-3"
+        },
+        {
+          "id": "C",
+          "text": "De material especial con claves de autenticidad y normalizado en formato DIN A-3"
+        },
+        {
+          "id": "D",
+          "text": "De material especial con claves de autenticidad y normalizado en formato ISO A-3"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 16. Soporte documental o físico y requisitos, página 10",
+      "id": "ugr-rd1002-022"
+    },
+    {
+      "text": "¿Qué estampación se efectújará en el título antes de su entrega al interesado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una estampación en seco de su sello oficial, distinta para cada título que expida"
+        },
+        {
+          "id": "B",
+          "text": "Una estampación en seco de su sello oficial, igual para todos los títulos que expida"
+        },
+        {
+          "id": "C",
+          "text": "Una estampación en seco de su sello oficial, con variaciones en el tamaño para cada título"
+        },
+        {
+          "id": "D",
+          "text": "Una estampación en seco de su sello oficial, con variaciones en el color para cada título"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 16. Soporte documental o físico y requisitos, página 10",
+      "id": "ugr-rd1002-023"
+    },
+    {
+      "text": "¿Qué constituyen las tasas que los interesados deben abonar en los casos y por los conceptos que procedan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ingresos exigibles por el órgano competente que expida los títulos"
+        },
+        {
+          "id": "B",
+          "text": "Ingresos de la universidad"
+        },
+        {
+          "id": "C",
+          "text": "Gastos de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "Costes de expedición de títulos"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 19. Tasas, página 12",
+      "id": "ugr-rd1002-024"
+    },
+    {
+      "text": "¿Cuál es el requisito imprescindible para la expedición de duplicado de un título universitario oficial según el artículo 20 del Real Decreto 1002/2010?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Abonar las tasas correspondientes"
+        },
+        {
+          "id": "B",
+          "text": "Publicar en el periódico local"
+        },
+        {
+          "id": "C",
+          "text": "Publicar en el «Boletín Oficial del Estado»"
+        },
+        {
+          "id": "D",
+          "text": "Obtener una autorización judicial"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 20. Procedimiento de reexpedición, página 12",
+      "id": "ugr-rd1002-025"
+    },
+    {
+      "text": "Según el texto, los títulos obtenidos en el marco del Programa de Universidades Europeas de la Comisión Europea pueden ser expedidos por una universidad participante en qué formato?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sólo en formato papel"
+        },
+        {
+          "id": "B",
+          "text": "Sólo en formato electrónico"
+        },
+        {
+          "id": "C",
+          "text": "En formato papel o electrónico o ambos"
+        },
+        {
+          "id": "D",
+          "text": "No se especifica el formato en el texto"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional cuarta. Expedición de títulos universitarios oficiales obtenidos en el, página 12",
+      "id": "ugr-rd1002-026"
+    },
+    {
+      "text": "Según el texto, qué tipo de firma o sello debe incluirse en los títulos electrónicos expedidos por universidades españolas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Firma o sello propuesto por la universidad"
+        },
+        {
+          "id": "B",
+          "text": "Firma o sello manual"
+        },
+        {
+          "id": "C",
+          "text": "Firma o sello electrónico basado en certificado reconocido"
+        },
+        {
+          "id": "D",
+          "text": "Firma o sello de cualquier tipo de universidad participante"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional cuarta. Expedición de títulos universitarios oficiales obtenidos en el, página 12",
+      "id": "ugr-rd1002-027"
+    },
+    {
+      "text": "¿Cuándo deben expedirse los títulos obtenidos tras la superación del programa conjunto internacional Erasmus Mundus por una universidad española participante en el consorcio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando el programa lo indique"
+        },
+        {
+          "id": "B",
+          "text": "De acuerdo al formato establecido en los modelos del Anexo XIII"
+        },
+        {
+          "id": "C",
+          "text": "Según las normas de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "Previo a la finalización del programa"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional segunda. Expedición de títulos correspondientes al programa, página 12",
+      "id": "ugr-rd1002-028"
+    },
+    {
+      "text": "¿Cuál es la fecha de efectos plenos del título de especialista según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fecha de expedición del título"
+        },
+        {
+          "id": "B",
+          "text": "Fecha de finalización del programa formativo"
+        },
+        {
+          "id": "C",
+          "text": "Fecha de concesión de la orden"
+        },
+        {
+          "id": "D",
+          "text": "Fecha de abono de las tasas"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional tercera. Títulos de Especialistas en Ciencias de la Salud, página 12",
+      "id": "ugr-rd1002-029"
+    },
+    {
+      "text": "Según el texto, ¿qué entidad tiene la competencia exclusiva para regular las condiciones de obtención, expedición y homologación de títulos académicos y profesionales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las comunidades autónomas"
+        },
+        {
+          "id": "B",
+          "text": "El Estado"
+        },
+        {
+          "id": "C",
+          "text": "Las universidades"
+        },
+        {
+          "id": "D",
+          "text": "El Parlamento"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final primera. Título competencial, página 13",
+      "id": "ugr-rd1002-030"
+    },
+    {
+      "text": "¿Qué autoridad está facultada para dictar las instrucciones necesarias para la aplicación del Real Decreto 1002/2010?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Ministro"
+        },
+        {
+          "id": "B",
+          "text": "El Presidente de la Universidad de Granada"
+        },
+        {
+          "id": "C",
+          "text": "El Jefe de Estado"
+        },
+        {
+          "id": "D",
+          "text": "El Tribunal Supremo"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición final segunda. Aplicación, página 13",
+      "id": "ugr-rd1002-031"
+    },
+    {
+      "text": "¿Cuándo entrará en vigor el Real Decreto 1002/2010?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A partir del 5 de agosto de 2010"
+        },
+        {
+          "id": "B",
+          "text": "A partir del día siguiente a su publicación en el Boletín Oficial del Estado"
+        },
+        {
+          "id": "C",
+          "text": "A partir del 1 de enero de 2011"
+        },
+        {
+          "id": "D",
+          "text": "A partir del día de su firma por el Rey"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final tercera. Entrada en vigor, página 13",
+      "id": "ugr-rd1002-032"
+    },
+    {
+      "text": "¿Cuándo se aplicará la regulación contenida en los artículos 5.3 y 8.3 del Real Decreto 1002/2010?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A partir del curso académico 2025-2026"
+        },
+        {
+          "id": "B",
+          "text": "A partir del curso académico 2027-2028"
+        },
+        {
+          "id": "C",
+          "text": "A partir del curso académico 2026-2027"
+        },
+        {
+          "id": "D",
+          "text": "A partir del curso académico 2024-2025"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición transitoria única. Expedición de títulos correspondientes a enseñanzas, página 13",
+      "id": "ugr-rd1002-033"
+    }
+  ]
+}

@@ -1,0 +1,1279 @@
+{
+  "id": "ugr-nevc",
+  "title": "Normativa de evaluación y de calificación de los estudiantes de la UGR",
+  "source": "TEMA 10.pdf",
+  "questions": [
+    {
+      "text": "¿Cuál es el objeto de la presente Normativa según el artículo 1 de la Normativa de evaluación y de calificación de los estudiantes de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La regulación del sistema de evaluación y calificación de las asignaturas cursadas por los estudiantes de las enseñanzas oficiales de grado y máster de la Universidad de Granada."
+        },
+        {
+          "id": "B",
+          "text": "La regulación del sistema de evaluación y calificación de las asignaturas cursadas por los estudiantes de las enseñanzas oficiales de grado y máster de la Universidad de Córdoba."
+        },
+        {
+          "id": "C",
+          "text": "La regulación del sistema de evaluación y calificación de las asignaturas cursadas por los estudiantes de las enseñanzas oficiales de grado y máster de la Universidad de Sevilla."
+        },
+        {
+          "id": "D",
+          "text": "La regulación del sistema de evaluación y calificación de las asignaturas cursadas por los estudiantes de las enseñanzas oficiales de grado y máster de la Universidad de Málaga."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 1. Objeto, página 4",
+      "id": "ugr-nevc-001"
+    },
+    {
+      "text": "¿Qué aspectos de la actividad académica son aplicables según las normas de la UGR según el artículo 1 de la Normativa de evaluación y de calificación de los estudiantes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Guías Docentes de las asignaturas, Tutorías, Sistemas y procedimientos de evaluación y calificación del aprendizaje, Procedimientos de reclamación de calificaciones y recursos, Compensación curricular."
+        },
+        {
+          "id": "B",
+          "text": "Guías Docentes de las asignaturas, Tutorías, Sistemas y procedimientos de evaluación y calificación del aprendizaje, Procedimientos de reclamación de calificaciones y recursos, Compensación curricular, y la realización de prácticas internas."
+        },
+        {
+          "id": "C",
+          "text": "Guías Docentes de las asignaturas, Tutorías, Sistemas y procedimientos de evaluación y calificación del aprendizaje, Procedimientos de reclamación de calificaciones y recursos, Compensación curricular, y la realización de prácticas externas."
+        },
+        {
+          "id": "D",
+          "text": "Guías Docentes de las asignaturas, Tutorías, Sistemas y procedimientos de evaluación y calificación del aprendizaje, Procedimientos de reclamación de calificaciones y recursos, Compensación curricular, y la realización de prácticas externas, a la adaptación, reconocimiento y transferencia de créditos."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 1. Objeto, página 4",
+      "id": "ugr-nevc-002"
+    },
+    {
+      "text": "¿A qué personas se refiere como estudiantes según la Normativa de evaluación y calificación de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estudiantes de la Universidad de Granada y de universidades adscritas"
+        },
+        {
+          "id": "B",
+          "text": "Estudiantes de la Universidad de Granada, tanto de los Centros propios como de los adscritos"
+        },
+        {
+          "id": "C",
+          "text": "Estudiantes de la Universidad de Granada y profesores de enseñanzas oficiales"
+        },
+        {
+          "id": "D",
+          "text": "Estudiantes de la Universidad de Granada y personal de administración y servicios"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 2. Ámbito de aplicación, página 4",
+      "id": "ugr-nevc-003"
+    },
+    {
+      "text": "¿Cuál es el deber del profesorado según el artículo 3 de la Normativa de evaluación de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evaluar a los estudiantes de manera objetiva e imparcial."
+        },
+        {
+          "id": "B",
+          "text": "Evaluar a los estudiantes de manera subjetiva."
+        },
+        {
+          "id": "C",
+          "text": "Evaluar a los estudiantes solo al final del curso."
+        },
+        {
+          "id": "D",
+          "text": "Evaluar a los estudiantes sin seguir las Guías Docentes de las asignaturas."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 3. Derecho a la evaluación, página 4",
+      "id": "ugr-nevc-004"
+    },
+    {
+      "text": "¿Quién establecerá el sistema de tutoría en los Másteres Universitarios cuando el profesorado no esté adscrito a un Departamento de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Departamento de la Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "La Comisión Académica del Máster"
+        },
+        {
+          "id": "C",
+          "text": "El profesorado adscrito al Departamento"
+        },
+        {
+          "id": "D",
+          "text": "La Dirección de la Universidad de Granada"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 5. Tutorías, página 6",
+      "id": "ugr-nevc-005"
+    },
+    {
+      "text": "¿Qué debe hacer el profesorado responsable de la docencia cuando un estudiante con discapacidad hace constar sus imposibilidades con antelación suficiente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solicitar apoyo a la unidad competente de la Universidad"
+        },
+        {
+          "id": "B",
+          "text": "Notificar al estudiante las medidas que se adoptarán"
+        },
+        {
+          "id": "C",
+          "text": "Establecer las medidas adecuadas para que las tutorías se realicen en lugares accesibles"
+        },
+        {
+          "id": "D",
+          "text": "Arbitrar los medios oportunos para atender las necesidades del estudiante"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 5. Tutorías, página 6",
+      "id": "ugr-nevc-006"
+    },
+    {
+      "text": "Según el texto, ¿qué tipo de evaluación es preferentemente continua?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evaluación final"
+        },
+        {
+          "id": "B",
+          "text": "Evaluación diversificada"
+        },
+        {
+          "id": "C",
+          "text": "Evaluación compartida"
+        },
+        {
+          "id": "D",
+          "text": "Evaluación laboral"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 6. Principios generales, página 7",
+      "id": "ugr-nevc-007"
+    },
+    {
+      "text": "¿Cuándo podrán modificarse los sistemas y criterios de evaluación de una asignatura?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una vez iniciado el curso académico"
+        },
+        {
+          "id": "B",
+          "text": "Antes de que comience el curso académico"
+        },
+        {
+          "id": "C",
+          "text": "Después de la realización de la evaluación final"
+        },
+        {
+          "id": "D",
+          "text": "Cuando se cambien las Guías Docentes"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 6. Principios generales, página 7",
+      "id": "ugr-nevc-008"
+    },
+    {
+      "text": "Según el texto, cuál es el máximo porcentaje que puede suponer una prueba o actividad individual en la calificación final de la asignatura?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60%"
+        },
+        {
+          "id": "B",
+          "text": "70%"
+        },
+        {
+          "id": "C",
+          "text": "80%"
+        },
+        {
+          "id": "D",
+          "text": "90%"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 7. Evaluación continua, página 8",
+      "id": "ugr-nevc-009"
+    },
+    {
+      "text": "De acuerdo con el texto, ¿qué debe informarse cuando se propone un trabajo bibliográfico como elemento de evaluación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las fechas de entrega"
+        },
+        {
+          "id": "B",
+          "text": "El nombre de los autores"
+        },
+        {
+          "id": "C",
+          "text": "El tipo de trabajo"
+        },
+        {
+          "id": "D",
+          "text": "El número de palabras o páginas"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 7. Evaluación continua, página 8",
+      "id": "ugr-nevc-010"
+    },
+    {
+      "text": "¿Cuándo debe realizarse la solicitud de la evaluación única final en las asignaturas de grado con docencia compartida por varios Departamentos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En las dos primeras semanas de impartición de la asignatura"
+        },
+        {
+          "id": "B",
+          "text": "En las dos semanas siguientes a su matriculación si ésta se ha producido con posterioridad al inicio de la asignatura"
+        },
+        {
+          "id": "C",
+          "text": "En cualquier momento del curso"
+        },
+        {
+          "id": "D",
+          "text": "En el plazo de diez días hábiles desde la matriculación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 8. Evaluación única final, página 9",
+      "id": "ugr-nevc-011"
+    },
+    {
+      "text": "¿Qué sucede si el estudiante no recibe respuesta por escrito del Director del Departamento o Coordinador del Máster en el plazo de diez días hábiles?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se entenderá denegada la solicitud"
+        },
+        {
+          "id": "B",
+          "text": "Se entenderá estimada la solicitud"
+        },
+        {
+          "id": "C",
+          "text": "El estudiante deberá solicitar nuevamente"
+        },
+        {
+          "id": "D",
+          "text": "El estudiante debe esperar una respuesta oral"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 8. Evaluación única final, página 9",
+      "id": "ugr-nevc-012"
+    },
+    {
+      "text": "Según el texto, en qué caso podrá un estudiante solicitar evaluación por incidencias debido a un fallecimiento familiar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Por el fallecimiento de un familiar hasta segundo grado de consanguinidad o afinidad acaecido en los cinco días previos a la fecha programada para la realización de la prueba."
+        },
+        {
+          "id": "B",
+          "text": "Por el fallecimiento de un familiar hasta segundo grado de consanguinidad o afinidad acaecido en los diez días previos a la fecha programada para la realización de la prueba."
+        },
+        {
+          "id": "C",
+          "text": "Por el fallecimiento de un familiar hasta segundo grado de consanguinidad o afinidad acaecido en los quince días previos a la fecha programada para la realización de la prueba."
+        },
+        {
+          "id": "D",
+          "text": "Por el fallecimiento de un familiar hasta segundo grado de consanguinidad o afinidad acaecido en los veinte días previos a la fecha programada para la realización de la prueba."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 9. Evaluación por incidencias, página 9",
+      "id": "ugr-nevc-013"
+    },
+    {
+      "text": "Según el texto, si no se llega a un acuerdo entre el estudiante y el profesorado responsable sobre la nueva fecha de la prueba, quién establecerá la nueva fecha?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Coordinador del Departamento o el Director del Máster."
+        },
+        {
+          "id": "B",
+          "text": "El Director del Departamento o el Coordinador del Máster."
+        },
+        {
+          "id": "C",
+          "text": "El Decano o el Vicerrector Académico."
+        },
+        {
+          "id": "D",
+          "text": "El Secretario General o el Vicerrector de Relaciones Internacionales."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 9. Evaluación por incidencias, página 9",
+      "id": "ugr-nevc-014"
+    },
+    {
+      "text": "¿Quién actuará como Presidente del Tribunal en el caso de que el Director del Departamento no sea del mismo ámbito de conocimiento que la asignatura?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Director del Departamento"
+        },
+        {
+          "id": "B",
+          "text": "El Coordinador del Área"
+        },
+        {
+          "id": "C",
+          "text": "El profesor más antiguo del Departamento"
+        },
+        {
+          "id": "D",
+          "text": "El profesor con más experiencia en la asignatura"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 10. Evaluación extraordinaria por Tribunal, página 10",
+      "id": "ugr-nevc-015"
+    },
+    {
+      "text": "Según la normativa, ¿quál es el mínimo de antelación con la que un estudiante debe presentar la solicitud de evaluación extraordinaria al Director del Departamento o al Coordinador del Área?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una semana"
+        },
+        {
+          "id": "B",
+          "text": "Dos semanas"
+        },
+        {
+          "id": "C",
+          "text": "Quince días"
+        },
+        {
+          "id": "D",
+          "text": "Un mes"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 10. Evaluación extraordinaria por Tribunal, página 10",
+      "id": "ugr-nevc-016"
+    },
+    {
+      "text": "Según el texto, qué debe garantizar la Universidad al adaptar los sistemas de evaluación para estudiantes con discapacidad o necesidades especiales de apoyo educativo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La accesibilidad de herramientas y formatos, especialmente en las pruebas escritas."
+        },
+        {
+          "id": "B",
+          "text": "El derecho a realizar todas las pruebas en formato digital."
+        },
+        {
+          "id": "C",
+          "text": "La inclusión en los estudios universitarios y la garantía de sus derechos."
+        },
+        {
+          "id": "D",
+          "text": "La realización de pruebas especiales en el aula de informática."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 11. Evaluación de estudiantes con discapacidad u otras, página 12",
+      "id": "ugr-nevc-017"
+    },
+    {
+      "text": "Según el texto, quién o qué unidad debe solicitar apoyo cuando se trate de adaptaciones metodológicas especiales para estudiantes con discapacidad o necesidades especiales de apoyo educativo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Departamento o Centro correspondiente."
+        },
+        {
+          "id": "B",
+          "text": "El profesor que imparte la asignatura."
+        },
+        {
+          "id": "C",
+          "text": "El estudiante con discapacidad o necesidades especiales."
+        },
+        {
+          "id": "D",
+          "text": "La Unidad de Inclusión de la Universidad."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 11. Evaluación de estudiantes con discapacidad u otras, página 12",
+      "id": "ugr-nevc-018"
+    },
+    {
+      "text": "Según el texto, ¿cuál es el máximo tiempo permitido para la realización de las pruebas de evaluación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 horas"
+        },
+        {
+          "id": "B",
+          "text": "3 horas"
+        },
+        {
+          "id": "C",
+          "text": "4 horas"
+        },
+        {
+          "id": "D",
+          "text": "5 horas"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 12. Pruebas de evaluación, página 12",
+      "id": "ugr-nevc-019"
+    },
+    {
+      "text": "¿Qué debe hacer el profesorado respecto a las respuestas del estudiante en las pruebas de evaluación orales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dejar constancia escrita de las cuestiones o tareas evaluadas y los errores de las respuestas del estudiante."
+        },
+        {
+          "id": "B",
+          "text": "Dejar constancia escrita de las cuestiones o tareas evaluadas y los aciertos de las respuestas del estudiante."
+        },
+        {
+          "id": "C",
+          "text": "Dejar constancia escrita de las cuestiones o tareas evaluadas, los aciertos y los errores de las respuestas del estudiante."
+        },
+        {
+          "id": "D",
+          "text": "Dejar constancia escrita de las cuestiones o tareas evaluadas, los aciertos y los errores de las respuestas del estudiante, y adjuntar los esquemas y notas del estudiante."
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 12. Pruebas de evaluación, página 12",
+      "id": "ugr-nevc-020"
+    },
+    {
+      "text": "¿Quién o quiénes forman parte del equipo de vigilancia durante las pruebas de evaluación según el artículo 13 de la normativa de evaluación de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sólo el profesorado responsable de la impartición de la docencia de la asignatura."
+        },
+        {
+          "id": "B",
+          "text": "El profesorado responsable de la impartición de la docencia de la asignatura y los estudiantes."
+        },
+        {
+          "id": "C",
+          "text": "El profesorado responsable de la impartición de la docencia de la asignatura y los Departamentos."
+        },
+        {
+          "id": "D",
+          "text": "El profesorado responsable de la impartición de la docencia de la asignatura y la Comisión Académica del Máster."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 13. Desarrollo de las pruebas de evaluación, página 13",
+      "id": "ugr-nevc-021"
+    },
+    {
+      "text": "¿Qué sucede si durante la realización de una prueba de evaluación se produce una causa de fuerza mayor que impide su normal realización?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La prueba se realiza sin cambios."
+        },
+        {
+          "id": "B",
+          "text": "La prueba se suspende y se fija una nueva fecha con acuerdo entre el profesorado y los estudiantes."
+        },
+        {
+          "id": "C",
+          "text": "La prueba se realiza con la presencia de un Defensor Universitario."
+        },
+        {
+          "id": "D",
+          "text": "La prueba se realiza con la presencia de la Inspección de Servicios."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 13. Desarrollo de las pruebas de evaluación, página 13",
+      "id": "ugr-nevc-022"
+    },
+    {
+      "text": "¿Quién aprueba el calendario académico que fija el período de pruebas finales para cada convocatoria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Vicerrectorado"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno"
+        },
+        {
+          "id": "C",
+          "text": "El Centro"
+        },
+        {
+          "id": "D",
+          "text": "La Comisión Académica"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 14. Programación de las fechas de realización de las, página 15",
+      "id": "ugr-nevc-023"
+    },
+    {
+      "text": "¿Cuál es el intervalo mínimo entre el inicio de dos pruebas finales de evaluación de asignaturas del mismo curso en evaluación ordinaria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 horas"
+        },
+        {
+          "id": "B",
+          "text": "36 horas"
+        },
+        {
+          "id": "C",
+          "text": "48 horas"
+        },
+        {
+          "id": "D",
+          "text": "72 horas"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 14. Programación de las fechas de realización de las, página 15",
+      "id": "ugr-nevc-024"
+    },
+    {
+      "text": "¿Cuánto tiempo debe conservar el profesorado los exámenes y materiales de evaluación en caso de que no haya ninguna reclamación pendiente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hasta la finalización del curso académico siguiente"
+        },
+        {
+          "id": "B",
+          "text": "Hasta la finalización del curso siguiente"
+        },
+        {
+          "id": "C",
+          "text": "Hasta que el estudiante lo solicite"
+        },
+        {
+          "id": "D",
+          "text": "Hasta que el Decano lo indique"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 16. Conservación                               de          materiales                           y        documentos                               de, página 16",
+      "id": "ugr-nevc-025"
+    },
+    {
+      "text": "¿Qué debe hacer el profesor afectado en caso de pérdida, robo o destrucción accidental de documentos o materiales de evaluación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Informar al Inspector de Servicios y Defensor Universitario"
+        },
+        {
+          "id": "B",
+          "text": "Informar al Director del Departamento o Coordinador del Máster"
+        },
+        {
+          "id": "C",
+          "text": "Informar al Decano o Director del Centro"
+        },
+        {
+          "id": "D",
+          "text": "Informar al estudiante afectado"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 16. Conservación                               de          materiales                           y        documentos                               de, página 16",
+      "id": "ugr-nevc-026"
+    },
+    {
+      "text": "¿Cuántas convocatorias de evaluación tendrán derecho los estudiantes matriculados en la Universidad de Granada por asignatura y curso académico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una"
+        },
+        {
+          "id": "B",
+          "text": "Tres"
+        },
+        {
+          "id": "C",
+          "text": "Cuatro"
+        },
+        {
+          "id": "D",
+          "text": "Dos"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 17. Convocatorias de evaluación, página 17",
+      "id": "ugr-nevc-027"
+    },
+    {
+      "text": "¿Según el artículo 18 de la Normativa de evaluación y de calificación de los estudiantes de la UGR, en qué se basa principalmente la convocatoria ordinaria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En la evaluación continua del estudiante"
+        },
+        {
+          "id": "B",
+          "text": "En la evaluación única final"
+        },
+        {
+          "id": "C",
+          "text": "En la evaluación por proyectos"
+        },
+        {
+          "id": "D",
+          "text": "En la evaluación por trabajos fin de grado"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 18. Convocatoria ordinaria, página 17",
+      "id": "ugr-nevc-028"
+    },
+    {
+      "text": "¿Quiénes pueden concurrir a la convocatoria extraordinaria de una asignatura en la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solo los estudiantes que no superaron la asignatura en la convocatoria ordinaria"
+        },
+        {
+          "id": "B",
+          "text": "Todos los estudiantes, independientemente de haber seguido un proceso de evaluación continua"
+        },
+        {
+          "id": "C",
+          "text": "Solo los estudiantes que hayan seguido un proceso de evaluación continua"
+        },
+        {
+          "id": "D",
+          "text": "Solo los estudiantes que no hayan realizado las prácticas de carácter clínico-sanitario"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 19. Convocatoria extraordinaria, página 17",
+      "id": "ugr-nevc-029"
+    },
+    {
+      "text": "¿Cuántas asignaturas como máximo pueden faltar para finalizar sus estudios los estudiantes de Másteres según la normativa de convocatoria especial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "una"
+        },
+        {
+          "id": "B",
+          "text": "dos"
+        },
+        {
+          "id": "C",
+          "text": "tres"
+        },
+        {
+          "id": "D",
+          "text": "cinco"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 21. Convocatoria especial, página 18",
+      "id": "ugr-nevc-030"
+    },
+    {
+      "text": "Según el texto, cuál es la calificación mínima para obtener la mención de Matrícula de Honor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7.0"
+        },
+        {
+          "id": "B",
+          "text": "8.0"
+        },
+        {
+          "id": "C",
+          "text": "9.0"
+        },
+        {
+          "id": "D",
+          "text": "10.0"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 22. Sistema de calificaciones, página 18",
+      "id": "ugr-nevc-031"
+    },
+    {
+      "text": "Cuál es el máximo porcentaje de estudiantes que podrán obtener la mención de Matrícula de Honor en una asignatura?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3%"
+        },
+        {
+          "id": "B",
+          "text": "5%"
+        },
+        {
+          "id": "C",
+          "text": "10%"
+        },
+        {
+          "id": "D",
+          "text": "15%"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 22. Sistema de calificaciones, página 18",
+      "id": "ugr-nevc-032"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para que el profesorado publique las calificaciones finales después de su realización?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 días naturales"
+        },
+        {
+          "id": "B",
+          "text": "15 días naturales"
+        },
+        {
+          "id": "C",
+          "text": "20 días naturales"
+        },
+        {
+          "id": "D",
+          "text": "25 días naturales"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 23. Publicación de las calificaciones, página 19",
+      "id": "ugr-nevc-033"
+    },
+    {
+      "text": "¿Quién actúa como fedatario en las modificaciones posteriores a las actas de calificaciones finales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El profesor responsable"
+        },
+        {
+          "id": "B",
+          "text": "El Coordinador del Master"
+        },
+        {
+          "id": "C",
+          "text": "El Director del Departamento"
+        },
+        {
+          "id": "D",
+          "text": "El Secretario del Centro"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 24. Actas de calificaciones, página 19",
+      "id": "ugr-nevc-034"
+    },
+    {
+      "text": "¿Cómo deben cumplimentar las calificaciones finales los profesores según el artículo 24 de la normativa de evaluación de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En el sistema informático habilitado por la Universidad"
+        },
+        {
+          "id": "B",
+          "text": "En un sistema informático externo"
+        },
+        {
+          "id": "C",
+          "text": "En un sistema manual"
+        },
+        {
+          "id": "D",
+          "text": "En un sistema informático de la Facultad"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 24. Actas de calificaciones, página 19",
+      "id": "ugr-nevc-035"
+    },
+    {
+      "text": "¿Cuál es el derecho que tienen los estudiantes según el artículo 25 de la Normativa de evaluación y de calificación de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aumentar sus calificaciones antes de que se conviertan en definitivas"
+        },
+        {
+          "id": "B",
+          "text": "Pedir la revisión de sus calificaciones antes de que se conviertan en definitivas"
+        },
+        {
+          "id": "C",
+          "text": "Cambiar las calificaciones de sus compañeros antes de que se conviertan en definitivas"
+        },
+        {
+          "id": "D",
+          "text": "Recibir sus calificaciones definitivas sin posibilidad de revisión"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 25. Derecho a la revisión, página 20",
+      "id": "ugr-nevc-036"
+    },
+    {
+      "text": "¿Cuál es el mínimo plazo que el profesorado debe dejar desde la publicación de las calificaciones hasta la fijación del horario para la revisión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un día hábil"
+        },
+        {
+          "id": "B",
+          "text": "Dos días hábiles"
+        },
+        {
+          "id": "C",
+          "text": "Tres días hábiles"
+        },
+        {
+          "id": "D",
+          "text": "Cinco días hábiles"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 26. Revisión ante el profesor, página 20",
+      "id": "ugr-nevc-037"
+    },
+    {
+      "text": "¿Quién debe realizar la revisión cuando la docencia haya sido impartida por varios profesores?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El profesor principal"
+        },
+        {
+          "id": "B",
+          "text": "Todos los profesores implicados"
+        },
+        {
+          "id": "C",
+          "text": "Un profesor elegido por los estudiantes"
+        },
+        {
+          "id": "D",
+          "text": "Un profesor externo a la asignatura"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 26. Revisión ante el profesor, página 20",
+      "id": "ugr-nevc-038"
+    },
+    {
+      "text": "¿En qué plazo debe presentarse la reclamación ante el tribunal después de la revisión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 días hábiles"
+        },
+        {
+          "id": "B",
+          "text": "3 días hábiles"
+        },
+        {
+          "id": "C",
+          "text": "7 días hábiles"
+        },
+        {
+          "id": "D",
+          "text": "10 días hábiles"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 27. Revisión ante tribunal, página 21",
+      "id": "ugr-nevc-039"
+    },
+    {
+      "text": "¿Qué documento debe entregar el estudiante en la secretaría del Departamento o en la Escuela Internacional de Posgrado al presentar la reclamación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una copia del informe del tribunal"
+        },
+        {
+          "id": "B",
+          "text": "Una copia de la reclamación"
+        },
+        {
+          "id": "C",
+          "text": "Una copia del expediente académico"
+        },
+        {
+          "id": "D",
+          "text": "Una copia de la Guía Docente de la asignatura"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 27. Revisión ante tribunal, página 21",
+      "id": "ugr-nevc-040"
+    },
+    {
+      "text": "¿En qué plazo puede interponer recurso el estudiante ante el Rector tras la notificación de la resolución del tribunal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos meses"
+        },
+        {
+          "id": "B",
+          "text": "Un mes"
+        },
+        {
+          "id": "C",
+          "text": "Dos semanas"
+        },
+        {
+          "id": "D",
+          "text": "Un trimestre"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 28. Recursos, página 21",
+      "id": "ugr-nevc-041"
+    },
+    {
+      "text": "¿Cuál es el número máximo de créditos de la asignatura que se puede compensar según el artículo 29 de la normativa de evaluación y calificación de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 29. Compensación curricular. Requisitos, página 22",
+      "id": "ugr-nevc-042"
+    },
+    {
+      "text": "¿Qué porcentaje mínimo del plan de estudios de la titulación debe haber cursado el estudiante en la Universidad de Granada para poder solicitar la compensación curricular?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50%"
+        },
+        {
+          "id": "B",
+          "text": "60%"
+        },
+        {
+          "id": "C",
+          "text": "70%"
+        },
+        {
+          "id": "D",
+          "text": "80%"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 29. Compensación curricular. Requisitos, página 22",
+      "id": "ugr-nevc-043"
+    },
+    {
+      "text": "¿Quién actúa como Presidente del Tribunal de Compensación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Rector"
+        },
+        {
+          "id": "B",
+          "text": "El Decano"
+        },
+        {
+          "id": "C",
+          "text": "El Secretario"
+        },
+        {
+          "id": "D",
+          "text": "El Suplente"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 30. Tribunal de Compensación, página 23",
+      "id": "ugr-nevc-044"
+    },
+    {
+      "text": "¿Cuándo será convocado el Tribunal de Compensación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al inicio del curso académico"
+        },
+        {
+          "id": "B",
+          "text": "Al finalizar el plazo de admisión a trámite de las solicitudes"
+        },
+        {
+          "id": "C",
+          "text": "Cuando el estudiante solicite la compensación"
+        },
+        {
+          "id": "D",
+          "text": "Cuando el Consejo de Gobierno lo determine"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 30. Tribunal de Compensación, página 23",
+      "id": "ugr-nevc-045"
+    },
+    {
+      "text": "¿Qué tipo de votación se realiza en caso de no haber acuerdo unánime en el Tribunal de Compensación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Votación por mayoría simple"
+        },
+        {
+          "id": "B",
+          "text": "Votación por mayoría calificada"
+        },
+        {
+          "id": "C",
+          "text": "Votación por consenso"
+        },
+        {
+          "id": "D",
+          "text": "Votación por sorteo"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 31. Criterios de actuación y funcionamiento del Tribunal, página 24",
+      "id": "ugr-nevc-046"
+    },
+    {
+      "text": "¿Qué ocurre con las asignaturas compensadas en relación a otras titulaciones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No pueden ser objeto de reconocimiento en otra titulación"
+        },
+        {
+          "id": "B",
+          "text": "Pueden ser reconocidas en otra titulación"
+        },
+        {
+          "id": "C",
+          "text": "Pueden ser transferidas a otra titulación"
+        },
+        {
+          "id": "D",
+          "text": "Pueden ser revalidadas en otra titulación"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 31. Criterios de actuación y funcionamiento del Tribunal, página 24",
+      "id": "ugr-nevc-047"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para que el Tribunal de Compensación examine nuevamente el expediente tras la reclamación del estudiante?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un mes"
+        },
+        {
+          "id": "B",
+          "text": "Dos meses"
+        },
+        {
+          "id": "C",
+          "text": "Tres meses"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro meses"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 32. Reclamaciones, página 24",
+      "id": "ugr-nevc-048"
+    },
+    {
+      "text": "¿Qué deberán hacer las solicitudes de compensación admitidas a trámite de acuerdo con el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Abonar las tasas administrativas o precios públicos que estén establecidos en la legislación vigente."
+        },
+        {
+          "id": "B",
+          "text": "Abonar las tasas administrativas o precios públicos que estén establecidos en la legislación vigente solo si se les indica."
+        },
+        {
+          "id": "C",
+          "text": "Abonar las tasas administrativas o precios públicos que estén establecidos en la legislación vigente solo si son mayores de 50 euros."
+        },
+        {
+          "id": "D",
+          "text": "Abonar las tasas administrativas o precios públicos que estén establecidos en la legislación vigente solo si son menores de 50 euros."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 33. Abono de tasas, página 25",
+      "id": "ugr-nevc-049"
+    },
+    {
+      "text": "¿Quiénes serán de aplicación la Normativa de la Planificación Docente y Organización de Exámenes de la Universidad de Granada hasta la extinción de los títulos mencionados?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estudiantes de grado en la UGR"
+        },
+        {
+          "id": "B",
+          "text": "Estudiantes de posgrado en la UGR"
+        },
+        {
+          "id": "C",
+          "text": "Estudiantes de las enseñanzas no adaptadas al Espacio Europeo de Educación Superior en la UGR"
+        },
+        {
+          "id": "D",
+          "text": "Estudiantes de las enseñanzas adaptadas al Espacio Europeo de Educación Superior en la UGR"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional cuarta, página 25",
+      "id": "ugr-nevc-050"
+    },
+    {
+      "text": "¿A quién se le faculta para dictar instrucciones para la aplicación de la Normativa de evaluación y de calificación de los estudiantes de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al rector de la UGR"
+        },
+        {
+          "id": "B",
+          "text": "Al consejo de estudiantes"
+        },
+        {
+          "id": "C",
+          "text": "A la Comisión Académica, delegada del Consejo de Gobierno"
+        },
+        {
+          "id": "D",
+          "text": "Al decano de la facultad"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional primera, página 25",
+      "id": "ugr-nevc-051"
+    },
+    {
+      "text": "Según la normativa de la UGR, cuando se utiliza el masculino en referencia a personas, cargos o puestos de trabajo, se entiende que:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se refiere exclusivamente al sexo masculino."
+        },
+        {
+          "id": "B",
+          "text": "Se utiliza para simplificar la expresión, pero incluye a todas las personas sin importar su género."
+        },
+        {
+          "id": "C",
+          "text": "Es una forma de discriminación hacia el sexo femenino."
+        },
+        {
+          "id": "D",
+          "text": "Es una mera convención sin efectos legales."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional segunda, página 25",
+      "id": "ugr-nevc-052"
+    },
+    {
+      "text": "¿A qué normativa se refiere la mención en las memorias de verificación de los títulos de grado una vez entre en vigor la Normativa de evaluación de los estudiantes de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Normativa de Planificación Docente y Organización de Exámenes de la Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "Normativa de Evaluación y Calificación de Estudiantes de la Universidad de Granada"
+        },
+        {
+          "id": "C",
+          "text": "Normativa de Títulos de Grado de la Universidad de Granada"
+        },
+        {
+          "id": "D",
+          "text": "Normativa de Investigación y Desarrollo de la Universidad de Granada"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional tercera, página 25",
+      "id": "ugr-nevc-053"
+    }
+  ]
+}

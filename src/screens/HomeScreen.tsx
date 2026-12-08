@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { builtinBank, findBank } from "../banks";
-import { ScreenTitle } from "../icons";
+import { attemptText } from "../codes";
+import { ExamBadge, ScreenTitle } from "../icons";
 import { useApp } from "../context";
 import { formatScore, formatScoring, formatWhen } from "../format";
 import { HINT_VERSION, activeProfile } from "../storage";
@@ -93,14 +94,20 @@ export function HomeScreen() {
             .reverse()
             .map((exam) => {
               const answered = exam.questionIds.filter((id) => exam.answers[id]).length;
+              const attempts = attemptText(profile.exams, exam);
               return (
                 <article key={exam.id} className="card row spread">
                   <div>
-                    <strong>
+                    <div className="exam-heading">
+                      <ExamBadge status="pending" />
+                      <strong>{exam.code}</strong>
+                    </div>
+                    <p className="muted">
                       {exam.questionIds.length} preguntas · {formatScoring(exam.scoring.correct, exam.scoring.wrong)}
-                    </strong>
+                    </p>
                     <p className="muted">
                       {answered} respondidas · {formatWhen(exam.createdAt)}
+                      {attempts ? ` · ${attempts}` : ""}
                     </p>
                   </div>
                   <div className="row">

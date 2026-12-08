@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { findBank } from "../banks";
 import { useApp } from "../context";
+import { ExamBadge } from "../icons";
 import { grade } from "../scoring";
 import { activeProfile, mapExam } from "../storage";
 import type { OptionId, Question } from "../types";
@@ -33,7 +34,7 @@ export function ExamScreen({ examId }: { examId: string }) {
       <section className="card stack">
         <p>Este examen ya está entregado.</p>
         <button className="primary" type="button" onClick={() => go({ name: "review", examId })}>
-          Ver corrección
+          Corrección
         </button>
       </section>
     );
@@ -90,12 +91,13 @@ export function ExamScreen({ examId }: { examId: string }) {
       <button className="back" type="button" onClick={() => go({ name: "home" })}>
         Guardar y salir
       </button>
-      <div className="spread row">
-        <h1>
-          Pregunta {index + 1} de {questions.length}
-        </h1>
-        <p className="muted">{answered} respondidas</p>
-      </div>
+      <h1 className="screen-title">
+        <ExamBadge status="pending" />
+        <span>{exam.code}</span>
+      </h1>
+      <p className="muted">
+        Pregunta {index + 1} de {questions.length} · {answered} respondidas
+      </p>
       <div className="pills" aria-label="Preguntas del examen">
         {exam.questionIds.map((id, pillIndex) => (
           <button

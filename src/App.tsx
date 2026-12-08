@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { builtinBank, findBank } from "./banks";
+import { withCodes } from "./codes";
 import { AppProvider, type ThemeName } from "./context";
 import { Menu } from "./Menu";
 import { BankScreen } from "./screens/BankScreen";
@@ -62,7 +63,7 @@ export function App() {
     <AppProvider
       value={{
         store,
-        update: (mapper) => setStore((current) => mapper(current)),
+        update: (mapper) => setStore((current) => withCodes(mapper(current))),
         go: setView,
         notice,
         setNotice,

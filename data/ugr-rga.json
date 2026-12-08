@@ -1,0 +1,2767 @@
+{
+  "id": "ugr-rga",
+  "title": "Reglamento de gestión académica de la Universidad de Granada",
+  "source": "TEMA 9.pdf",
+  "questions": [
+    {
+      "text": "Según el Reglamento de Gestión Académica de la Universidad de Granada, qué tipo de enseñanzas se menciona en el Capítulo I del Título II para el reconocimiento de créditos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "enseñanzas oficiales de Grado"
+        },
+        {
+          "id": "B",
+          "text": "enseñanzas oficiales de Posgrado"
+        },
+        {
+          "id": "C",
+          "text": "enseñanzas oficiales de Maestría"
+        },
+        {
+          "id": "D",
+          "text": "enseñanzas oficiales de Doctorado"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 34. Otras causas, página 3",
+      "id": "ugr-rga-001"
+    },
+    {
+      "text": "¿Qué tipo de estudios oficiales realizados en universidades extranjeras se pueden reconocer según el artículo 38 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estudios realizados en universidades extranjeras sujetos a la normativa de movilidad internacional de la Universidad de Granada."
+        },
+        {
+          "id": "B",
+          "text": "Estudios realizados en universidades extranjeras no sujetos a la normativa de movilidad internacional de la Universidad de Granada."
+        },
+        {
+          "id": "C",
+          "text": "Estudios realizados en universidades extranjeras con un mínimo de dos años de duración."
+        },
+        {
+          "id": "D",
+          "text": "Estudios realizados en universidades extranjeras con un mínimo de tres años de duración."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 38. Reconocimiento por estudios oficiales realizados en universidades, página 4",
+      "id": "ugr-rga-002"
+    },
+    {
+      "text": "¿Cuál es el título del capítulo que contiene las normas sobre matrícula para estudiantes que no puedan proseguir sus estudios por incumplimiento de las Normas de Permanencia de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TÍTULO IV Admisión y matrícula del estudiantado que no pudiese proseguir sus estudios por incumplimiento de las Normas de Permanencia de la Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "TÍTULO III Admisión y matrícula del estudiantado que no pudiese proseguir sus estudios por incumplimiento de las Normas de Permanencia de la Universidad de Granada"
+        },
+        {
+          "id": "C",
+          "text": "TÍTULO V Admisión y matrícula del estudiantado que no pudiese proseguir sus estudios por incumplimiento de las Normas de Permanencia de la Universidad de Granada"
+        },
+        {
+          "id": "D",
+          "text": "TÍTULO II Admisión y matrícula del estudiantado que no pudiese proseguir sus estudios por incumplimiento de las Normas de Permanencia de la Universidad de Granada"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 69. Matriculación, página 6",
+      "id": "ugr-rga-003"
+    },
+    {
+      "text": "Según el artículo 70 del Reglamento de gestión académica de la Universidad de Granada, ¿qué documento detalla los requisitos de aplicación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Normas de Permanencia"
+        },
+        {
+          "id": "B",
+          "text": "Reglamento de Admisión"
+        },
+        {
+          "id": "C",
+          "text": "Reglamento de Matrícula"
+        },
+        {
+          "id": "D",
+          "text": "Reglamento de Calificaciones"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 70. Requisitos de aplicación, página 6",
+      "id": "ugr-rga-004"
+    },
+    {
+      "text": "¿Cuál de los siguientes procedimientos académicos de gestión se regula según el artículo 1 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El reconocimiento y transferencia de créditos en las enseñanzas oficiales universitarias de Grado y Máster Universitario"
+        },
+        {
+          "id": "B",
+          "text": "La admisión de estudiantes en programas de Doctorado"
+        },
+        {
+          "id": "C",
+          "text": "La admisión de estudiantes en enseñanzas oficiales universitarias de Posgrado"
+        },
+        {
+          "id": "D",
+          "text": "La matrícula en las enseñanzas oficiales universitarias de Posgrado"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 1. Objeto, página 9",
+      "id": "ugr-rga-005"
+    },
+    {
+      "text": "Según el artículo 1 del Reglamento de gestión académica de la Universidad de Granada, ¿qué tipo de estudiantes se incluyen en el procedimiento de admisión y matrícula por incumplimiento de las Normas de Permanencia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estudiantes de enseñanzas oficiales de Grado y Máster Universitario"
+        },
+        {
+          "id": "B",
+          "text": "Estudiantes de enseñanzas oficiales de Posgrado"
+        },
+        {
+          "id": "C",
+          "text": "Estudiantes de enseñanzas oficiales de Doctorado"
+        },
+        {
+          "id": "D",
+          "text": "Estudiantes de enseñanzas oficiales de Posgrado y Doctorado"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 1. Objeto, página 9",
+      "id": "ugr-rga-006"
+    },
+    {
+      "text": "¿A qué tipo de enseñanzas oficiales se aplica este Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grado, Máster Universitario y Doctorado"
+        },
+        {
+          "id": "B",
+          "text": "Grado, Máster Universitario y Posgrado"
+        },
+        {
+          "id": "C",
+          "text": "Grado, Posgrado y Doctorado"
+        },
+        {
+          "id": "D",
+          "text": "Posgrado, Máster Universitario y Doctorado"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 2. Ámbito de aplicación, página 9",
+      "id": "ugr-rga-007"
+    },
+    {
+      "text": "¿Quién establece los plazos de matrícula para el estudiantado que continúa estudios en cada curso académico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Acuerdo de la Comisión del Distrito Único Universitario de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "El Vicerrectorado con competencias en materia de estudiantado"
+        },
+        {
+          "id": "C",
+          "text": "El Consejo de Gobierno de la Universidad de Granada"
+        },
+        {
+          "id": "D",
+          "text": "El rector de la Universidad de Granada"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 5. Plazos y documentación, página 12",
+      "id": "ugr-rga-008"
+    },
+    {
+      "text": "¿Qué sucede con la matrícula si el estudiantado no presenta la documentación requerida tras el proceso de requerimiento?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La matrícula se convierte en definitiva"
+        },
+        {
+          "id": "B",
+          "text": "La matrícula se mantiene provisional"
+        },
+        {
+          "id": "C",
+          "text": "La matrícula es elevada a definitiva"
+        },
+        {
+          "id": "D",
+          "text": "La matrícula no será elevada a definitiva y se desiste de la solicitud"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 5. Plazos y documentación, página 12",
+      "id": "ugr-rga-009"
+    },
+    {
+      "text": "¿Cuántas convocatorias de exámenes se efectuarán una vez extinguido cada curso durante los tres cursos académicos siguientes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tres"
+        },
+        {
+          "id": "B",
+          "text": "Cuatro"
+        },
+        {
+          "id": "C",
+          "text": "Cinco"
+        },
+        {
+          "id": "D",
+          "text": "Seis"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 6. Planes de estudios de Grado en extinción, página 13",
+      "id": "ugr-rga-010"
+    },
+    {
+      "text": "¿Quién realiza la matrícula del estudiantado enviado en la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El estudiantado enviado"
+        },
+        {
+          "id": "B",
+          "text": "El estudiantado acogido"
+        },
+        {
+          "id": "C",
+          "text": "La administración del centro"
+        },
+        {
+          "id": "D",
+          "text": "El Consejo de Gobierno"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 7. Estudiantado de movilidad, página 14",
+      "id": "ugr-rga-011"
+    },
+    {
+      "text": "¿Qué sucede con la matrícula del estudiantado enviado si se modifica el acuerdo de estudios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se mantiene sin cambios"
+        },
+        {
+          "id": "B",
+          "text": "Se realiza de oficio por la administración del centro"
+        },
+        {
+          "id": "C",
+          "text": "Se realiza por el estudiantado acogido"
+        },
+        {
+          "id": "D",
+          "text": "Se realiza por el estudiantado enviado"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 7. Estudiantado de movilidad, página 14",
+      "id": "ugr-rga-012"
+    },
+    {
+      "text": "¿Cuántos créditos mínimos debe matricular un estudiante en su primer curso si opta por la matrícula a tiempo completo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "78"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 8. Créditos mínimos a matricular y modalidades de dedicación al estudio, página 14",
+      "id": "ugr-rga-013"
+    },
+    {
+      "text": "¿Cuál es el número máximo de créditos que puede matricular un estudiante en la modalidad de matrícula a tiempo parcial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "41"
+        },
+        {
+          "id": "C",
+          "text": "42"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 8. Créditos mínimos a matricular y modalidades de dedicación al estudio, página 14",
+      "id": "ugr-rga-014"
+    },
+    {
+      "text": "¿Cuántas veces puede realizarse la modificación de matrícula en cada uno de los plazos establecidos para ello?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos veces"
+        },
+        {
+          "id": "B",
+          "text": "Una vez"
+        },
+        {
+          "id": "C",
+          "text": "Tres veces"
+        },
+        {
+          "id": "D",
+          "text": "Cinco veces"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 9. Modificación de matrícula, página 16",
+      "id": "ugr-rga-015"
+    },
+    {
+      "text": "¿Cuál es la condición para que se conceda la modificación de matrícula?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Que las asignaturas hayan sido evaluadas"
+        },
+        {
+          "id": "B",
+          "text": "Que las asignaturas no hayan sido evaluadas"
+        },
+        {
+          "id": "C",
+          "text": "Que el estudiante esté al corriente de sus obligaciones económicas"
+        },
+        {
+          "id": "D",
+          "text": "Que el estudiante tenga una nota media superior a un determinado umbral"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 9. Modificación de matrícula, página 16",
+      "id": "ugr-rga-016"
+    },
+    {
+      "text": "¿Cuántas convocatorias de exámenes se efectuarán una vez extinguido cada curso del Máster Universitario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tres"
+        },
+        {
+          "id": "B",
+          "text": "Cuatro"
+        },
+        {
+          "id": "C",
+          "text": "Cinco"
+        },
+        {
+          "id": "D",
+          "text": "Seis"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 11. Planes de estudios en proceso de extinción, página 20",
+      "id": "ugr-rga-017"
+    },
+    {
+      "text": "¿Quién realiza la matrícula de oficio cuando se modifica el acuerdo de estudios para el estudiantado enviado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El estudiantado enviado"
+        },
+        {
+          "id": "B",
+          "text": "El estudiantado acogido"
+        },
+        {
+          "id": "C",
+          "text": "El Consejo de Gobierno"
+        },
+        {
+          "id": "D",
+          "text": "La Escuela Internacional de Posgrado"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 12. Estudiantado de movilidad, página 20",
+      "id": "ugr-rga-018"
+    },
+    {
+      "text": "¿Qué sucede con el importe de la matrícula cuando se modifica el acuerdo de estudios y este implica una matrícula menor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se mantiene sin cambios"
+        },
+        {
+          "id": "B",
+          "text": "Se incrementa"
+        },
+        {
+          "id": "C",
+          "text": "Se anula"
+        },
+        {
+          "id": "D",
+          "text": "Se devuelve el importe correspondiente"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 12. Estudiantado de movilidad, página 20",
+      "id": "ugr-rga-019"
+    },
+    {
+      "text": "¿Cuántos créditos mínimos debe matricular un estudiante en la modalidad de matrícula a tiempo parcial si desea iniciar estudios de Máster Universitario en la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "42"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 13. Créditos mínimos a matricular y modalidades de dedicación al estudio, página 21",
+      "id": "ugr-rga-020"
+    },
+    {
+      "text": "¿Cuál es la matrícula a tiempo completo para estudiantes de Máster Universitario en la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Entre 30 y 50 créditos"
+        },
+        {
+          "id": "B",
+          "text": "Entre 42 y 60 créditos"
+        },
+        {
+          "id": "C",
+          "text": "Entre 60 y 75 créditos"
+        },
+        {
+          "id": "D",
+          "text": "Entre 75 y 90 créditos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 13. Créditos mínimos a matricular y modalidades de dedicación al estudio, página 21",
+      "id": "ugr-rga-021"
+    },
+    {
+      "text": "¿Cuántas veces puede realizarse la solicitud de modificación de matrícula en cada uno de los plazos establecidos para ello?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una vez"
+        },
+        {
+          "id": "B",
+          "text": "Dos veces"
+        },
+        {
+          "id": "C",
+          "text": "Tres veces"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro veces"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 14. Modificación de matrícula, página 23",
+      "id": "ugr-rga-022"
+    },
+    {
+      "text": "¿Cuál es el plazo para renovar la matrícula en el Programa de Doctorado después de la primera matrícula si no se ha cursado el régimen de dedicación a tiempo completo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un año"
+        },
+        {
+          "id": "B",
+          "text": "Dos años"
+        },
+        {
+          "id": "C",
+          "text": "Tres años"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 15. Plazos y documentación, página 25",
+      "id": "ugr-rga-023"
+    },
+    {
+      "text": "¿Qué entidad es responsable de dar de baja a los doctorandos y doctorandas de nuevo ingreso que no hayan abonado la matrícula sin justificación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Gobierno"
+        },
+        {
+          "id": "B",
+          "text": "La Escuela Internacional de Posgrado"
+        },
+        {
+          "id": "C",
+          "text": "La Comisión Académica del Programa de Doctorado"
+        },
+        {
+          "id": "D",
+          "text": "La Oficina Virtual de la Universidad de Granada"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 15. Plazos y documentación, página 25",
+      "id": "ugr-rga-024"
+    },
+    {
+      "text": "¿Cuándo se realizará la matrícula de los estudiantes enviados por la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En cualquier momento del curso académico"
+        },
+        {
+          "id": "B",
+          "text": "En los plazos determinados para cada curso académico por el Consejo de Gobierno de la Universidad de Granada"
+        },
+        {
+          "id": "C",
+          "text": "Previo al inicio del curso académico"
+        },
+        {
+          "id": "D",
+          "text": "Una vez finalizado el curso académico"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 16. Estudiantado de movilidad, página 27",
+      "id": "ugr-rga-025"
+    },
+    {
+      "text": "¿Qué tipo de matrícula realizarán los estudiantes de cotutela internacional cuya universidad de origen no sea la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Matrícula ordinaria en la Escuela Internacional de Posgrado"
+        },
+        {
+          "id": "B",
+          "text": "Matrícula como estudiantes en cotutela"
+        },
+        {
+          "id": "C",
+          "text": "Matrícula como estudiantado de movilidad"
+        },
+        {
+          "id": "D",
+          "text": "Matrícula como estudiantado de doctorado a tiempo completo"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 16. Estudiantado de movilidad, página 27",
+      "id": "ugr-rga-026"
+    },
+    {
+      "text": "¿Cuál es el régimen normal de matrícula según el artículo 17 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Matrícula extraordinaria"
+        },
+        {
+          "id": "B",
+          "text": "Matrícula ordinaria a tiempo parcial"
+        },
+        {
+          "id": "C",
+          "text": "Matrícula ordinaria a tiempo completo"
+        },
+        {
+          "id": "D",
+          "text": "Matrícula ordinaria con trabajo de investigación"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 17. Modalidades de dedicación, página 27",
+      "id": "ugr-rga-027"
+    },
+    {
+      "text": "¿Qué debe hacer el estudiantado que pretenda seguir estudios a tiempo parcial según el artículo 17 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solicitarlo expresamente y acreditar documentalmente los motivos"
+        },
+        {
+          "id": "B",
+          "text": "Solicitarlo expresamente sin necesidad de acreditar documentalmente"
+        },
+        {
+          "id": "C",
+          "text": "Solicitarlo sin necesidad de acreditar documentalmente"
+        },
+        {
+          "id": "D",
+          "text": "Solicitarlo a través de un informe favorable de la Coordinación del Máster"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 17. Modalidades de dedicación, página 27",
+      "id": "ugr-rga-028"
+    },
+    {
+      "text": "¿Cuál es el plazo para solicitar modificaciones en la matrícula de acuerdo con el Reglamento de Gestión Académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un mes desde la matrícula efectiva"
+        },
+        {
+          "id": "B",
+          "text": "El plazo determinado para cada curso académico por el Consejo de Gobierno"
+        },
+        {
+          "id": "C",
+          "text": "Dos meses desde la matrícula efectiva"
+        },
+        {
+          "id": "D",
+          "text": "Un mes desde la solicitud de matrícula"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 18. Modificación de matrícula, página 28",
+      "id": "ugr-rga-029"
+    },
+    {
+      "text": "Según el Reglamento de Gestíon Académica de la Universidad de Granada, cuál es la consecuencia de la anulación total de matrícula?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La baja en una asignatura"
+        },
+        {
+          "id": "B",
+          "text": "La baja en un curso académico completo"
+        },
+        {
+          "id": "C",
+          "text": "La baja en varias asignaturas"
+        },
+        {
+          "id": "D",
+          "text": "La baja en todas las asignaturas del curso"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 18. Modificación de matrícula, página 28",
+      "id": "ugr-rga-030"
+    },
+    {
+      "text": "¿Qué entidad debe autorizar la reactivación de la matrícula en caso de reincidencia o solicitud fuera de plazo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Comisión Académica del Programa de Doctorado"
+        },
+        {
+          "id": "B",
+          "text": "El Servicio de Doctorado"
+        },
+        {
+          "id": "C",
+          "text": "El Comité de Dirección de la Escuela de Doctorado"
+        },
+        {
+          "id": "D",
+          "text": "La Universidad de Granada"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 19. Reactivación de matrícula, página 29",
+      "id": "ugr-rga-031"
+    },
+    {
+      "text": "Según el texto, qué documento debe estar firmado para que se pueda reactivar el expediente académico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El compromiso documental"
+        },
+        {
+          "id": "B",
+          "text": "El informe de la Comisión Académica del Programa de Doctorado"
+        },
+        {
+          "id": "C",
+          "text": "El plan de investigación de tesis"
+        },
+        {
+          "id": "D",
+          "text": "El acuerdo de prórroga para continuar en el programa"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 19. Reactivación de matrícula, página 29",
+      "id": "ugr-rga-032"
+    },
+    {
+      "text": "Según el artículo 20 del Reglamento de gestión académica de la Universidad de Granada, ¿qué porcentaje de los precios públicos correspondientes a los servicios académicos deben abonar los estudiantes de los centros universitarios adscritos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El 50%"
+        },
+        {
+          "id": "B",
+          "text": "El 30%"
+        },
+        {
+          "id": "C",
+          "text": "El 20%"
+        },
+        {
+          "id": "D",
+          "text": "El 40%"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 20. Precios públicos a satisfacer, página 29",
+      "id": "ugr-rga-033"
+    },
+    {
+      "text": "De acuerdo con el artículo 20 del Reglamento de gestión académica de la Universidad de Granada, ¿qué porcentaje del valor del crédito deben abonar los estudiantes que soliciten compensación curricular y no estén matriculados en la asignatura por haber agotado el número máximo de convocatorias disponibles?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El 50%"
+        },
+        {
+          "id": "B",
+          "text": "El 30%"
+        },
+        {
+          "id": "C",
+          "text": "El 20%"
+        },
+        {
+          "id": "D",
+          "text": "El 40%"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 20. Precios públicos a satisfacer, página 29",
+      "id": "ugr-rga-034"
+    },
+    {
+      "text": "Según el artículo 21 del Reglamento de gestión académica de la Universidad de Granada, ¿cuál es la opción de pago fraccionado más extensa en plazos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En un solo pago al formalizar la matrícula."
+        },
+        {
+          "id": "B",
+          "text": "De forma fraccionada en dos plazos iguales."
+        },
+        {
+          "id": "C",
+          "text": "De forma fraccionada hasta diez plazos."
+        },
+        {
+          "id": "D",
+          "text": "De forma fraccionada hasta cinco plazos."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 21. Plazos para el pago de precios públicos, página 31",
+      "id": "ugr-rga-035"
+    },
+    {
+      "text": "¿Cuándo se establece la fecha límite de amortización total para las operaciones de financiación de matrícula según el artículo 21 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El último día hábil del mes de enero."
+        },
+        {
+          "id": "B",
+          "text": "El último día hábil del mes de marzo."
+        },
+        {
+          "id": "C",
+          "text": "El último día hábil del mes de mayo."
+        },
+        {
+          "id": "D",
+          "text": "El último día hábil del mes de julio."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 21. Plazos para el pago de precios públicos, página 31",
+      "id": "ugr-rga-036"
+    },
+    {
+      "text": "Según el texto, qué consecuencia tiene el impago parcial o total en el plazo improrrogable de quince días naturales desde la fecha de emisión de la carta de pago en los estudios de Grado y Máster para el estudiantado de nuevo acceso?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La persona interesada será notificada del desistimiento pero podrá matricularse en otra convocatoria"
+        },
+        {
+          "id": "B",
+          "text": "El impago parcial o total en el plazo improrrogable de quince días naturales desde la fecha de emisión de la carta de pago supondrá el desistimiento y archivo de la solicitud de matrícula"
+        },
+        {
+          "id": "C",
+          "text": "La persona interesada podrá matricularse sin pagar"
+        },
+        {
+          "id": "D",
+          "text": "El impago parcial o total no tiene consecuencias"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 22. Consecuencias del impago, página 33",
+      "id": "ugr-rga-037"
+    },
+    {
+      "text": "Según el texto, qué plazo tiene la persona interesada para presentar el recurso de alzada contra la resolución de desistimiento?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un plazo de diez días desde la notificación"
+        },
+        {
+          "id": "B",
+          "text": "Un plazo de quince días desde la emisión de la carta de pago"
+        },
+        {
+          "id": "C",
+          "text": "Un plazo de treinta días desde la notificación"
+        },
+        {
+          "id": "D",
+          "text": "Un plazo de cinco días desde la notificación"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 22. Consecuencias del impago, página 33",
+      "id": "ugr-rga-038"
+    },
+    {
+      "text": "¿Cuál es el efecto del desistimiento para el estudiantado de nuevo acceso según el artículo 23 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supone la pérdida de la condición de estudiante de la Universidad de Granada."
+        },
+        {
+          "id": "B",
+          "text": "Supone la pérdida de la condición de estudiante solo para el curso académico actual."
+        },
+        {
+          "id": "C",
+          "text": "Supone la pérdida de la condición de estudiante solo para el próximo curso académico."
+        },
+        {
+          "id": "D",
+          "text": "Supone la pérdida de la condición de estudiante solo para el curso académico actual y el siguiente."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 23. Efectos del desistimiento, página 34",
+      "id": "ugr-rga-039"
+    },
+    {
+      "text": "¿Cuándo debe alegarse una situación que conlleve una bonificación o exención de matrícula ante la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Antes del inicio del curso académico"
+        },
+        {
+          "id": "B",
+          "text": "Dentro del plazo establecido por el Consejo de Gobierno para realizar la matrícula o su modificación"
+        },
+        {
+          "id": "C",
+          "text": "Después de la finalización del plazo para matrícula"
+        },
+        {
+          "id": "D",
+          "text": "Cuando se solicite un servicio administrativo específico"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 24. Compensaciones y bonificaciones de precios públicos, página 34",
+      "id": "ugr-rga-040"
+    },
+    {
+      "text": "¿Qué porcentaje de bonificación obtienen los estudiantes pertenecientes a familias numerosas de categoría general?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "50%"
+        },
+        {
+          "id": "C",
+          "text": "75%"
+        },
+        {
+          "id": "D",
+          "text": "100%"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 25. Familia numerosa, página 34",
+      "id": "ugr-rga-041"
+    },
+    {
+      "text": "¿Qué fecha límite tiene el estudiante para acreditar el título oficial de familia numerosa ante la administración del centro académico responsable de los estudios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "antes de la finalización del mes de noviembre"
+        },
+        {
+          "id": "B",
+          "text": "antes de la finalización de la primera quincena del mes de diciembre"
+        },
+        {
+          "id": "C",
+          "text": "antes de la finalización del mes de enero"
+        },
+        {
+          "id": "D",
+          "text": "antes de la finalización del mes de febrero"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 25. Familia numerosa, página 34",
+      "id": "ugr-rga-042"
+    },
+    {
+      "text": "¿Cuál es la condición para que un estudiante beneficiario de una beca no esté obligado a pagar la contraprestación por servicios académicos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obtener una beca de matrícula."
+        },
+        {
+          "id": "B",
+          "text": "Obtener una beca o ayuda al estudio financiada con cargo al presupuesto del Ministerio de Educación y Formación Profesional."
+        },
+        {
+          "id": "C",
+          "text": "Obtener una beca del Gobierno Vasco."
+        },
+        {
+          "id": "D",
+          "text": "Obtener una beca de matrícula y servicios administrativos."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 27. Becas, página 36",
+      "id": "ugr-rga-043"
+    },
+    {
+      "text": "¿Qué sucede si un estudiante becado no obtiene la beca de matrícula después de matricularse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deberá pagar el precio correspondiente en los plazos indicados por la Universidad de Granada."
+        },
+        {
+          "id": "B",
+          "text": "Podrá matricularse en todas las materias sin pagar."
+        },
+        {
+          "id": "C",
+          "text": "Podrá matricularse en las materias que no requieran pago."
+        },
+        {
+          "id": "D",
+          "text": "Podrá matricularse en las materias que requieran pago de servicios académicos."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 27. Becas, página 36",
+      "id": "ugr-rga-044"
+    },
+    {
+      "text": "¿Cuál es el derecho que tiene el estudiantado con discapacidad según el artículo 28 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Exención total de precios públicos en los estudios conducentes a la obtención de un título universitario."
+        },
+        {
+          "id": "B",
+          "text": "Exención parcial de precios públicos en los estudios conducentes a la obtención de un título universitario."
+        },
+        {
+          "id": "C",
+          "text": "Exención total de precios públicos en los estudios conducentes a la obtención de un título de posgrado."
+        },
+        {
+          "id": "D",
+          "text": "Exención total de precios públicos en los estudios conducentes a la obtención de un título de doctorado."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 28. Estudiantado con discapacidad, página 37",
+      "id": "ugr-rga-045"
+    },
+    {
+      "text": "¿Quién debe acreditar la condición de víctima del terrorismo para beneficiarse de las exenciones mencionadas en el artículo 29 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El estudiantado a que se refiere el artículo 38 de la Ley 29/2011"
+        },
+        {
+          "id": "B",
+          "text": "El estudiantado a que se refiere el artículo 21.3.a) de la Ley 10/2010"
+        },
+        {
+          "id": "C",
+          "text": "El estudiantado a que se refiere el artículo 4 bis.3 de la Ley 32/1999"
+        },
+        {
+          "id": "D",
+          "text": "El estudiantado a que se refiere el artículo 29 del Reglamento de gestión académica de la Universidad de Granada"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 29. Víctimas del terrorismo, página 37",
+      "id": "ugr-rga-046"
+    },
+    {
+      "text": "¿Cuál es la condición necesaria para que un estudiante pueda beneficiarse de la exención del pago de precios públicos por servicios universitarios según el artículo 30 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ser estudiante de grado superior."
+        },
+        {
+          "id": "B",
+          "text": "Acreditar su condición de víctima de violencia de género mediante documentación judicial."
+        },
+        {
+          "id": "C",
+          "text": "Tener una beca o ayuda pública."
+        },
+        {
+          "id": "D",
+          "text": "Presentar un informe del Ministerio de Educación."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 30. Víctimas de violencia de género, página 37",
+      "id": "ugr-rga-047"
+    },
+    {
+      "text": "¿Qué tipo de documentación puede acreditar la condición de víctima de violencia de género para beneficiarse de la exención de pago de precios públicos según el artículo 30 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una carta de recomendación de un profesor universitario."
+        },
+        {
+          "id": "B",
+          "text": "La resolución judicial otorgando la orden de protección a favor de la víctima."
+        },
+        {
+          "id": "C",
+          "text": "El informe del Ministerio de Sanidad."
+        },
+        {
+          "id": "D",
+          "text": "Una declaración jurada de la víctima."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 30. Víctimas de violencia de género, página 37",
+      "id": "ugr-rga-048"
+    },
+    {
+      "text": "¿Cuándo se puede no hacer efectivo el importe de los precios por servicios académicos al formalizar la matrícula?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando el estudiante tenga más de 25 años."
+        },
+        {
+          "id": "B",
+          "text": "Cuando el estudiante se acoja al régimen de ayudas al estudio para el Personal de la Universidad de Granada."
+        },
+        {
+          "id": "C",
+          "text": "Cuando el estudiante tenga un trabajo a tiempo completo."
+        },
+        {
+          "id": "D",
+          "text": "Cuando el estudiante tenga un promedio académico superior a 8.5."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 31. Personal de la Universidad de Granada, página 38",
+      "id": "ugr-rga-049"
+    },
+    {
+      "text": "¿A quién se aplica la bonificación de precios de los créditos superados en primera matrícula según el artículo 32 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estudiantes matriculados en universidades privadas andaluzas"
+        },
+        {
+          "id": "B",
+          "text": "Estudiantes matriculados en universidades públicas andaluzas"
+        },
+        {
+          "id": "C",
+          "text": "Estudiantes matriculados en centros propios y adscritos de la Universidad de Granada"
+        },
+        {
+          "id": "D",
+          "text": "Estudiantes matriculados en centros propios y adscritos de universidades andaluzas"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 32. Bonificación concedida por la Junta de Andalucía por créditos superados en, página 38",
+      "id": "ugr-rga-050"
+    },
+    {
+      "text": "¿Quiénes estarán exentos del pago de la matrícula por tutela académica por la elaboración de la Tesis Doctoral?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los estudiantes matriculados en un Programa de Doctorado que sean beneficiarios de las ayudas para Formación de Profesorado Universitario del Ministerio competente."
+        },
+        {
+          "id": "B",
+          "text": "Los estudiantes matriculados en un Programa de Doctorado que sean beneficiarios de las ayudas para Formación de Doctores del Ministerio competente a través de grupos de investigación de la Universidad de Granada."
+        },
+        {
+          "id": "C",
+          "text": "Los estudiantes matriculados en un Programa de Doctorado que sean beneficiarios de las ayudas para Formación de Profesorado Universitario del Ministerio competente a través de grupos de investigación de la Universidad de Granada."
+        },
+        {
+          "id": "D",
+          "text": "Todos los estudiantes matriculados en un Programa de Doctorado sin importar si reciben ayudas o no."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 33. Ayudas para el estudiantado de Programas de Doctorado, página 38",
+      "id": "ugr-rga-051"
+    },
+    {
+      "text": "Según el texto, qué tipo de supuestos se pueden alegar como causa de exención o bonificación en la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supuestos contemplados expresamente por disposiciones de la Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "Supuestos contemplados expresamente por disposiciones de la Comunidad Autónoma de Andalucía"
+        },
+        {
+          "id": "C",
+          "text": "Supuestos contemplados expresamente por disposiciones de carácter legal"
+        },
+        {
+          "id": "D",
+          "text": "Supuestos contemplados expresamente por disposiciones de carácter administrativo"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 34. Otras causas, página 39",
+      "id": "ugr-rga-052"
+    },
+    {
+      "text": "Según el Reglamento de gestión académica de la Universidad de Granada, en qué se basan las solicitudes de reconocimiento de créditos a partir de títulos de Master Universitario o periodo de formación específico del Doctorado de 60 créditos ECTS?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En la adecuación entre las competencias y conocimientos adquiridos en las materias superadas y los previstos en el plan de estudios del título de destino o en atención a su carácter transversal."
+        },
+        {
+          "id": "B",
+          "text": "En la adecuación entre las competencias y conocimientos adquiridos en las materias superadas y los previstos en el plan de estudios del título de destino o en atención a su carácter general."
+        },
+        {
+          "id": "C",
+          "text": "En la adecuación entre las competencias y conocimientos adquiridos en las materias superadas y los previstos en el plan de estudios del título de destino o en atención a su carácter de investigación."
+        },
+        {
+          "id": "D",
+          "text": "En la adecuación entre las competencias y conocimientos adquiridos en las materias superadas y los previstos en el plan de estudios del título de destino o en atención a su carácter de práctica profesional."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 36. Reconocimiento a partir de títulos de Máster Universitario, página 40",
+      "id": "ugr-rga-053"
+    },
+    {
+      "text": "Según el Reglamento de gestión académica de la Universidad de Granada, en qué se basa la resolución de solicitudes de reconocimiento de créditos basadas en estudios superados en títulos universitarios de la anterior ordenación universitaria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En la adecuación entre las competencias y conocimientos adquiridos en las materias superadas y los previstos en el plan de estudios del título de destino."
+        },
+        {
+          "id": "B",
+          "text": "En la adecuación entre las competencias y conocimientos adquiridos en las materias superadas y los previstos en el plan de estudios del título de origen."
+        },
+        {
+          "id": "C",
+          "text": "En la adecuación entre las competencias y conocimientos adquiridos en las materias superadas y los previstos en el plan de estudios de la universidad."
+        },
+        {
+          "id": "D",
+          "text": "En la adecuación entre las competencias y conocimientos adquiridos en las materias superadas y los previstos en el plan de estudios de la comunidad académica."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 37. Reconocimiento a partir de títulos de la anterior ordenación de las enseñanzas, página 40",
+      "id": "ugr-rga-054"
+    },
+    {
+      "text": "Según el Artículo 38 del Reglamento de Gestión Académica de la Universidad de Granada, se podrán reconocer créditos por estudios realizados en universidades extranjeras considerando:",
+      "options": [
+        {
+          "id": "A",
+          "text": "La adecuación entre las competencias, los conocimientos y el número de créditos asociados a las materias cursadas por el estudiante y los previstos en el plan de estudios."
+        },
+        {
+          "id": "B",
+          "text": "La adecuación entre las competencias, los conocimientos y el número de créditos asociados a las materias cursadas por el estudiante y los previstos en el plan de estudios, o bien valorando su carácter transversal."
+        },
+        {
+          "id": "C",
+          "text": "La adecuación entre las competencias, los conocimientos y el número de créditos asociados a las materias cursadas por el estudiante y los previstos en el plan de estudios, o bien valorando su carácter multidisciplinar."
+        },
+        {
+          "id": "D",
+          "text": "La adecuación entre las competencias, los conocimientos y el número de créditos asociados a las materias cursadas por el estudiante y los previstos en el plan de estudios, o bien valorando su carácter internacional."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 38. Reconocimiento por estudios oficiales realizados en universidades extranjeras no, página 40",
+      "id": "ugr-rga-055"
+    },
+    {
+      "text": "¿Qué tipo de enseñanzas se consideran universitarias no oficiales según el artículo 39 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las enseñanzas oficiales de la Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "Los títulos propios de la Universidad de Granada aprobados según la Normativa reguladora de las Enseñanzas Propias de la Universidad de Granada"
+        },
+        {
+          "id": "C",
+          "text": "Las enseñanzas universitarias de otras universidades"
+        },
+        {
+          "id": "D",
+          "text": "Las enseñanzas no universitarias de la Universidad de Granada"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 39. Reconocimiento de enseñanzas universitarias no oficiales, página 41",
+      "id": "ugr-rga-056"
+    },
+    {
+      "text": "¿Cuándo se puede reconocer la experiencia profesional o laboral en el contexto del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando las competencias adquiridas en el ejercicio profesional o laboral correspondan con las competencias inherentes a dicho título."
+        },
+        {
+          "id": "B",
+          "text": "Cuando las competencias adquiridas en el ejercicio profesional o laboral no correspondan con las competencias inherentes a dicho título."
+        },
+        {
+          "id": "C",
+          "text": "Cuando las competencias adquiridas en el ejercicio profesional o laboral sean distintas a las competencias inherentes a dicho título."
+        },
+        {
+          "id": "D",
+          "text": "Cuando las competencias adquiridas en el ejercicio profesional o laboral sean similares a las competencias inherentes a dicho título."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 40. Reconocimiento por experiencia profesional o laboral, página 41",
+      "id": "ugr-rga-057"
+    },
+    {
+      "text": "¿Según el artículo 42 del Reglamento de gestión académica de la Universidad de Granada, qué se debe tener en cuenta para el reconocimiento de créditos entre títulos de enseñanzas superiores no universitarias y estudios de Grado universitario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La adecuación de las competencias, conocimientos y resultados de aprendizaje."
+        },
+        {
+          "id": "B",
+          "text": "La duración de los estudios superiores no universitarios."
+        },
+        {
+          "id": "C",
+          "text": "El número de alumnos matriculados en el Grado universitario."
+        },
+        {
+          "id": "D",
+          "text": "La calificación media de los estudios superiores no universitarios."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 42. Reconocimiento a partir de títulos de enseñanzas superiores no universitarias, página 42",
+      "id": "ugr-rga-058"
+    },
+    {
+      "text": "¿Qué deberán comprobar los centros cuando el reconocimiento se solicite para cursar enseñanzas conducentes a la obtención de un título que dé acceso al ejercicio de una profesión regulada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Que los estudios alegados responden a las condiciones exigidas en los planes de estudio."
+        },
+        {
+          "id": "B",
+          "text": "Que los estudiantes tengan un promedio de notas superior a un 7."
+        },
+        {
+          "id": "C",
+          "text": "Que los estudiantes hayan obtenido un título de Técnico Superior."
+        },
+        {
+          "id": "D",
+          "text": "Que los estudiantes hayan realizado un curso de formación complementaria."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 42. Reconocimiento a partir de títulos de enseñanzas superiores no universitarias, página 42",
+      "id": "ugr-rga-059"
+    },
+    {
+      "text": "¿Qué tipo de actividades universitarias pueden ser objeto de reconocimiento de créditos según el artículo 43 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Actividades culturales, artísticas y de capacitación lingüística organizadas por la Universidad o por instituciones con las que se tenga convenio."
+        },
+        {
+          "id": "B",
+          "text": "Actividades de representación estudiantil propuestas por la Delegación General de Estudiantes o desde los centros, servicios o vicerrectorados de la Universidad de Granada."
+        },
+        {
+          "id": "C",
+          "text": "Actividades deportivas organizadas a través del Centro de Actividades Deportivas."
+        },
+        {
+          "id": "D",
+          "text": "Actividades solidarias y de cooperación organizadas por el CICODE, UGR Solidaria, centros, servicios o institutos, o bien, las realizadas en el marco de convenios suscritos por la Universidad."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 43. Reconocimiento por participación en actividades universitarias, página 42",
+      "id": "ugr-rga-060"
+    },
+    {
+      "text": "¿Qué órgano es competente para elevar a la Comisión de Títulos de Grado una propuesta de actividades que cumplen con los requisitos para el reconocimiento de créditos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El vicerrectorado competente en materia de Grado."
+        },
+        {
+          "id": "B",
+          "text": "Los responsables de los centros, servicios o vicerrectorados de la Universidad."
+        },
+        {
+          "id": "C",
+          "text": "El Consejo de Gobierno."
+        },
+        {
+          "id": "D",
+          "text": "La Delegación General de Estudiantes."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 43. Reconocimiento por participación en actividades universitarias, página 42",
+      "id": "ugr-rga-061"
+    },
+    {
+      "text": "¿Cuántos créditos se pueden reconocer por la participación en actividades universitarias según el artículo 44 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "hasta 10"
+        },
+        {
+          "id": "B",
+          "text": "hasta 12"
+        },
+        {
+          "id": "C",
+          "text": "hasta 15"
+        },
+        {
+          "id": "D",
+          "text": "hasta 20"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 44. Créditos a reconocer por participación en actividades universitarias, página 43",
+      "id": "ugr-rga-062"
+    },
+    {
+      "text": "¿Cuántos créditos se pueden reconocer por acreditación de competencia lingüística según el artículo 45 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "hasta un máximo de 4 créditos"
+        },
+        {
+          "id": "B",
+          "text": "hasta un máximo de 6 créditos"
+        },
+        {
+          "id": "C",
+          "text": "hasta un máximo de 8 créditos"
+        },
+        {
+          "id": "D",
+          "text": "hasta un máximo de 10 créditos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 45. Reconocimiento por acreditación de competencia lingüística, página 43",
+      "id": "ugr-rga-063"
+    },
+    {
+      "text": "¿Cuál es el máximo porcentaje de créditos que se pueden reconocer a partir de experiencia profesional o laboral y de enseñanzas universitarias no oficiales en un Máster de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El 10%"
+        },
+        {
+          "id": "B",
+          "text": "El 15%"
+        },
+        {
+          "id": "C",
+          "text": "El 20%"
+        },
+        {
+          "id": "D",
+          "text": "El 25%"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 46. Reconocimiento de créditos, página 44",
+      "id": "ugr-rga-064"
+    },
+    {
+      "text": "¿Qué tipo de títulos propios pueden ser reconocidos en un porcentaje superior al 15% en el Máster de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Títulos propios no relacionados con el Máster"
+        },
+        {
+          "id": "B",
+          "text": "Títulos propios relacionados con el Máster"
+        },
+        {
+          "id": "C",
+          "text": "Títulos propios suspendidos definitivamente y sustituidos por el título oficial"
+        },
+        {
+          "id": "D",
+          "text": "Títulos propios en proceso de aprobación"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 46. Reconocimiento de créditos, página 44",
+      "id": "ugr-rga-065"
+    },
+    {
+      "text": "Según el apartado 1 del texto, qué tipo de asignaturas se aceptan para el reconocimiento de créditos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solo aquellas del mismo nivel de enseñanza"
+        },
+        {
+          "id": "B",
+          "text": "Solo aquellas de nivel inferior de enseñanza"
+        },
+        {
+          "id": "C",
+          "text": "Solo aquellas de nivel superior de enseñanza"
+        },
+        {
+          "id": "D",
+          "text": "Solo aquellas del mismo o superior nivel de enseñanza"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 47. Criterios para la resolución de las solicitudes, página 45",
+      "id": "ugr-rga-066"
+    },
+    {
+      "text": "Según el apartado 5 del texto, qué no podrán reconocerse como créditos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lo realmente cursado"
+        },
+        {
+          "id": "B",
+          "text": "Lo que se ha cursado en otra universidad"
+        },
+        {
+          "id": "C",
+          "text": "Lo que se ha cursado en el mismo nivel de enseñanza"
+        },
+        {
+          "id": "D",
+          "text": "Lo que se ha cursado en un nivel inferior de enseñanza"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 47. Criterios para la resolución de las solicitudes, página 45",
+      "id": "ugr-rga-067"
+    },
+    {
+      "text": "Según el Reglamento de Gestión Académica de la Universidad de Granada, en qué se regirán los resultados académicos obtenidos en programas conjuntos nacionales de Másters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Por lo establecido en el Reglamento de Movilidad Internacional de Estudiantes de la Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "Por lo establecido en el Reglamento de Gestión Académica de la Universidad de Granada"
+        },
+        {
+          "id": "C",
+          "text": "Por lo establecido en sus respectivas normativas y convenios"
+        },
+        {
+          "id": "D",
+          "text": "Por lo establecido en el convenio correspondiente y los acuerdos de estudios suscritos por el estudiantado"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 48. Estudios realizados en programas conjuntos de Másteres nacionales o, página 45",
+      "id": "ugr-rga-068"
+    },
+    {
+      "text": "¿Qué se incorpora al expediente académico de cada estudiante según el artículo 49 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las materias cursadas en enseñanzas oficiales en la misma o otra universidad"
+        },
+        {
+          "id": "B",
+          "text": "Los créditos obtenidos en enseñanzas oficiales cursadas y superadas con anterioridad en la misma u otra universidad"
+        },
+        {
+          "id": "C",
+          "text": "Los títulos oficiales obtenidos en enseñanzas oficiales en la misma o otra universidad"
+        },
+        {
+          "id": "D",
+          "text": "Las materias cursadas en enseñanzas oficiales en la misma universidad"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 49. Transferencia de créditos, página 46",
+      "id": "ugr-rga-069"
+    },
+    {
+      "text": "¿Cuál es el órgano competente para el reconocimiento de créditos por participación en actividades culturales, deportivas, de representación estudiantil, solidarias y de cooperación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los decanos o decanas y directores o directoras de los centros académicos"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno"
+        },
+        {
+          "id": "C",
+          "text": "La Comisión de Títulos"
+        },
+        {
+          "id": "D",
+          "text": "El rectorado"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 50. Órgano competente para los títulos de Grado, página 46",
+      "id": "ugr-rga-070"
+    },
+    {
+      "text": "¿Cuál es el órgano competente para los procedimientos de reconocimiento y transferencia de créditos de los títulos de Máster de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Facultad de Ciencias"
+        },
+        {
+          "id": "B",
+          "text": "Dirección de la Escuela Internacional de Posgrado"
+        },
+        {
+          "id": "C",
+          "text": "Vicerrectorado de Posgrado"
+        },
+        {
+          "id": "D",
+          "text": "Departamento de Relaciones Internacionales"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 51. Órgano competente para los títulos de Máster, página 46",
+      "id": "ugr-rga-071"
+    },
+    {
+      "text": "¿Qué documentos publicarán y mantendrán actualizadas los centros académicos para facilitar los procedimientos de reconocimiento en los estudios de Grado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Listas de estudiantes matriculados"
+        },
+        {
+          "id": "B",
+          "text": "Tablas con los reconocimientos concedidos"
+        },
+        {
+          "id": "C",
+          "text": "Documentos de matrícula"
+        },
+        {
+          "id": "D",
+          "text": "Registros de asistencia"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 52. Tablas de reconocimiento, página 46",
+      "id": "ugr-rga-072"
+    },
+    {
+      "text": "¿Cuál es el requisito imprescindible para iniciar el procedimiento de reconocimiento y transferencia de créditos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Que la persona interesada esté matriculada en la titulación de Grado o Máster de destino"
+        },
+        {
+          "id": "B",
+          "text": "Que la persona interesada esté cursando el TFG o TFM"
+        },
+        {
+          "id": "C",
+          "text": "Que la persona interesada haya superado el TFG o TFM"
+        },
+        {
+          "id": "D",
+          "text": "Que la persona interesada esté inscrita en el curso de destino"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 53. Inicio del procedimiento, página 47",
+      "id": "ugr-rga-073"
+    },
+    {
+      "text": "¿Qué tipo de documentación es necesaria para solicitar el reconocimiento de créditos por estudios universitarios cursados?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Certificación académica personal de los estudios realizados y programas docentes sellados en su centro de origen"
+        },
+        {
+          "id": "B",
+          "text": "Certificación académica personal de los estudios realizados y currículum vitae"
+        },
+        {
+          "id": "C",
+          "text": "Certificación académica personal de los estudios realizados y títulos oficiales"
+        },
+        {
+          "id": "D",
+          "text": "Certificación académica personal de los estudios realizados y memorias de las asignaturas superadas"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 54. Documentación requerida, página 47",
+      "id": "ugr-rga-074"
+    },
+    {
+      "text": "¿Qué documentos se pueden presentar para acreditar la experiencia laboral o profesional según el artículo 54 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Informe de Vida Laboral expedido por la Tesorería General de la Seguridad Social"
+        },
+        {
+          "id": "B",
+          "text": "Contratos laborales o nombramientos con alta en la Seguridad Social"
+        },
+        {
+          "id": "C",
+          "text": "Certificación de la Tesorería General de la Seguridad Social de los períodos de alta en el régimen especial correspondiente"
+        },
+        {
+          "id": "D",
+          "text": "Memoria con la descripción detallada de las actividades o tareas desempeñadas"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 54. Documentación requerida, página 47",
+      "id": "ugr-rga-075"
+    },
+    {
+      "text": "¿Qué establece la Comunidad Autónoma de Andalucía en relación con el abono de precios públicos para el reconocimiento y transferencia de créditos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Establece el pago de tasas para la prestación de servicios académicos y administrativos universitarios."
+        },
+        {
+          "id": "B",
+          "text": "Establece el pago de tasas para la prestación de servicios académicos y administrativos universitarios en las Universidades Privadas Andaluzas."
+        },
+        {
+          "id": "C",
+          "text": "Establece el pago de tasas para la prestación de servicios académicos y administrativos universitarios en las Universidades Andaluzas, tanto públicas como privadas."
+        },
+        {
+          "id": "D",
+          "text": "Establece el pago de tasas para la prestación de servicios académicos y administrativos universitarios en las Universidades Andaluzas, pero solo para estudiantes extranjeros."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 55. Régimen Económico, página 48",
+      "id": "ugr-rga-076"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para que el órgano competente resuelva una solicitud según el artículo 56 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos meses"
+        },
+        {
+          "id": "B",
+          "text": "Tres meses"
+        },
+        {
+          "id": "C",
+          "text": "Cuatro meses"
+        },
+        {
+          "id": "D",
+          "text": "Cinco meses"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 56. Resolución y recursos, página 48",
+      "id": "ugr-rga-077"
+    },
+    {
+      "text": "Según el Reglamento de Gestión Académica de la Universidad de Granada, si una asignatura de origen extranjero no tiene calificación, ¿qué ocurre con los créditos reconocidos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se computan a efectos de nota media del expediente."
+        },
+        {
+          "id": "B",
+          "text": "No se computan a efectos de nota media del expediente."
+        },
+        {
+          "id": "C",
+          "text": "Se convierten en una calificación cualitativa."
+        },
+        {
+          "id": "D",
+          "text": "Se convierten en una calificación numérica."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 57. Calificaciones, página 49",
+      "id": "ugr-rga-078"
+    },
+    {
+      "text": "Según el Reglamento de Gestíon Académica de la Universidad de Granada, si una asignatura tiene varias materias de origen y una sola de destino, ¿cómo se obtiene la calificación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se mantiene la calificación numérica del centro de procedencia."
+        },
+        {
+          "id": "B",
+          "text": "Se realiza una media aritmética de todas las calificaciones."
+        },
+        {
+          "id": "C",
+          "text": "Se realiza una media ponderada de todas las calificaciones."
+        },
+        {
+          "id": "D",
+          "text": "Se asigna la calificación más alta de todas las materias de origen."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 57. Calificaciones, página 49",
+      "id": "ugr-rga-079"
+    },
+    {
+      "text": "¿Según el artículo 58 del Reglamento de gestión académica de la Universidad de Granada, qué tipo de estudiantes no están sujetos a este Título?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estudiantes que inician un procedimiento de adaptación de estudios previos al Grado o Máster Universitario."
+        },
+        {
+          "id": "B",
+          "text": "Estudiantes que solicitan admisión en una titulación de Grado o Máster Universitario."
+        },
+        {
+          "id": "C",
+          "text": "Estudiantes que han cursado estudios universitarios extranjeros parciales."
+        },
+        {
+          "id": "D",
+          "text": "Estudiantes que cambian de universidad y/o estudios universitarios oficiales españoles parciales."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 58. Solicitudes de admisión y reingreso, página 50",
+      "id": "ugr-rga-080"
+    },
+    {
+      "text": "¿Qué tipo de estudiantes son considerados para la resolución de las solicitudes de reingreso según el artículo 58 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estudiantes que solicitan admisión en una titulación de Grado o Máster Universitario."
+        },
+        {
+          "id": "B",
+          "text": "Estudiantes que han cursado estudios universitarios extranjeros parciales."
+        },
+        {
+          "id": "C",
+          "text": "Estudiantes de una titulación de la Universidad de Granada que obtuvieron plaza en otra titulación de esta o de otra universidad española y soliciten continuar su titulación de origen."
+        },
+        {
+          "id": "D",
+          "text": "Estudiantes que cambian de universidad y/o estudios universitarios oficiales españoles parciales."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 58. Solicitudes de admisión y reingreso, página 50",
+      "id": "ugr-rga-081"
+    },
+    {
+      "text": "¿Quién o quiénes propondrán al Vicerrectorado el número de plazas ofertadas para solicitudes de admisión motivadas por cambio de Universidad o estudios universitarios oficiales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los centros académicos y la Escuela Internacional de Posgrado"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno"
+        },
+        {
+          "id": "C",
+          "text": "El Vicerrectorado de Estudiantes"
+        },
+        {
+          "id": "D",
+          "text": "El Vicerrectorado de Posgrado"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 59. Determinación del número de plazas, página 50",
+      "id": "ugr-rga-082"
+    },
+    {
+      "text": "¿Qué garantía mínima debe incluir la oferta de plazas según el artículo 59 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una plaza para cada titulación"
+        },
+        {
+          "id": "B",
+          "text": "Una plaza para cada centro académico"
+        },
+        {
+          "id": "C",
+          "text": "Una plaza para cada cupo"
+        },
+        {
+          "id": "D",
+          "text": "Una plaza para cada universidad extranjera"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 59. Determinación del número de plazas, página 50",
+      "id": "ugr-rga-083"
+    },
+    {
+      "text": "Según el artículo 60 del Reglamento de gestión académica de la Universidad de Granada, ¿cuántos créditos mínimos debe obtener el estudiantado para ser admitido en los estudios universitarios oficiales de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 60. Requisitos previos para el cambio de universidad y/o estudios universitarios, página 51",
+      "id": "ugr-rga-084"
+    },
+    {
+      "text": "¿Qué tipo de circunstancias pueden ser consideradas excepcionales para el cambio de universidad y/o estudios universitarios según el artículo 60 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cambio de residencia familiar producida antes del ingreso en el Grado o Máster"
+        },
+        {
+          "id": "B",
+          "text": "Traslado de puesto de trabajo sin cambio de residencia"
+        },
+        {
+          "id": "C",
+          "text": "Víctimas de violencia de género, enfermedad, accidente o razones humanitarias debidamente acreditadas"
+        },
+        {
+          "id": "D",
+          "text": "Cambio de residencia por motivos laborales sin traslado de puesto"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 60. Requisitos previos para el cambio de universidad y/o estudios universitarios, página 51",
+      "id": "ugr-rga-085"
+    },
+    {
+      "text": "Según el reglamento, en caso de empate en la valoración de las solicitudes de admisión, se resolverá en función de:",
+      "options": [
+        {
+          "id": "A",
+          "text": "la nota media del expediente académico de origen"
+        },
+        {
+          "id": "B",
+          "text": "otros parámetros académicos"
+        },
+        {
+          "id": "C",
+          "text": "el mayor número de materias cursadas"
+        },
+        {
+          "id": "D",
+          "text": "el mayor número de créditos superados en la universidad de origen"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 61. Criterios de admisión para el cambio de universidad y/o estudios universitarios, página 52",
+      "id": "ugr-rga-086"
+    },
+    {
+      "text": "¿Cuántos créditos mínimos debe obtener el estudiantado con estudios universitarios extranjeros para ser admitido en la Universidad de Granada después de la homologación o equivalencia de su título en España?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 62. Requisitos previos para la admisión de estudiantado con estudios universitarios, página 52",
+      "id": "ugr-rga-087"
+    },
+    {
+      "text": "Según el Reglamento de Gestión Académica de la Universidad de Granada, en caso de empate de calificaciones en la admisión de estudiantes con estudios universitarios extranjeros, se resolverá en función de:",
+      "options": [
+        {
+          "id": "A",
+          "text": "El mayor número de asignaturas reconocidas"
+        },
+        {
+          "id": "B",
+          "text": "El mayor número de materias aprobadas"
+        },
+        {
+          "id": "C",
+          "text": "El mayor número de créditos superados en la universidad de origen"
+        },
+        {
+          "id": "D",
+          "text": "El mayor número de asignaturas cursadas"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 63. Criterios de admisión para estudiantado con estudios universitarios extranjeros, página 52",
+      "id": "ugr-rga-088"
+    },
+    {
+      "text": "¿Qué tipo de solicitud es necesario presentar para solicitar un traslado según el artículo 64 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solicitud sin motivación"
+        },
+        {
+          "id": "B",
+          "text": "Solicitud motivada"
+        },
+        {
+          "id": "C",
+          "text": "Solicitud de matrícula"
+        },
+        {
+          "id": "D",
+          "text": "Solicitud de admisión"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 64. Presentación de solicitudes y documentación a aportar, página 53",
+      "id": "ugr-rga-089"
+    },
+    {
+      "text": "¿Qué tipo de documentación es necesaria para acreditar fehacientemente las circunstancias excepcionales en la solicitud de admisión según el artículo 64 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Certificado de estudios secundarios"
+        },
+        {
+          "id": "B",
+          "text": "Documentación que permita acreditar fehacientemente las circunstancias excepcionales"
+        },
+        {
+          "id": "C",
+          "text": "Certificado de estudios primarios"
+        },
+        {
+          "id": "D",
+          "text": "Documentación de estudios de posgrado"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 64. Presentación de solicitudes y documentación a aportar, página 53",
+      "id": "ugr-rga-090"
+    },
+    {
+      "text": "¿Quién determina los plazos de presentación de solicitudes para cada curso académico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El rector de la Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno de la Universidad"
+        },
+        {
+          "id": "C",
+          "text": "El estudiante"
+        },
+        {
+          "id": "D",
+          "text": "El Ministerio de Educación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 65. Plazos, página 53",
+      "id": "ugr-rga-091"
+    },
+    {
+      "text": "¿Según el artículo 66 del Reglamento de gestión académica de la Universidad de Granada, cómo se ordenan las solicitudes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Por la calificación obtenida tras la valoración de los estudios universitarios previos"
+        },
+        {
+          "id": "B",
+          "text": "Por el orden alfabético del nombre del solicitante"
+        },
+        {
+          "id": "C",
+          "text": "Por la fecha de presentación de la solicitud"
+        },
+        {
+          "id": "D",
+          "text": "Por la antigüedad del estudiante en la universidad"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 66. Tramitación y resolución, página 54",
+      "id": "ugr-rga-092"
+    },
+    {
+      "text": "¿Quién tiene la competencia para resolver las solicitudes de admisión por reconocimiento parcial de estudios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El decano de la facultad"
+        },
+        {
+          "id": "B",
+          "text": "El vicerrector de admisiones"
+        },
+        {
+          "id": "C",
+          "text": "El rector/a"
+        },
+        {
+          "id": "D",
+          "text": "El consejo de gobierno"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 67. Competencia, página 54",
+      "id": "ugr-rga-093"
+    },
+    {
+      "text": "¿Cuál es el procedimiento para el cambio de universidad y/o estudios universitarios oficiales españoles en la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El expediente académico se traslada de oficio sin necesidad de pago."
+        },
+        {
+          "id": "B",
+          "text": "El interesado debe solicitar el traslado del expediente sin acreditar la admisión."
+        },
+        {
+          "id": "C",
+          "text": "La universidad o centro de procedencia debe tramitar el expediente tras el pago de precios públicos y acreditación de admisión."
+        },
+        {
+          "id": "D",
+          "text": "La Universidad de Granada solicita el expediente sin importar si el interesado ha sido admitido."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 68. Efectos, página 54",
+      "id": "ugr-rga-094"
+    },
+    {
+      "text": "¿Cuál es la consecuencia de no formalizar la matrícula en el curso académico en el que se realiza el reconocimiento de créditos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La persona interesada perderá el derecho a matricularse en cualquier titulación."
+        },
+        {
+          "id": "B",
+          "text": "La persona interesada mantendrá la plaza obtenida y el reconocimiento de créditos."
+        },
+        {
+          "id": "C",
+          "text": "La persona interesada perderá la plaza obtenida y el reconocimiento de créditos será anulado."
+        },
+        {
+          "id": "D",
+          "text": "La persona interesada podrá matricularse en otra titulación sin perder la plaza obtenida."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 69. Matriculación, página 54",
+      "id": "ugr-rga-095"
+    },
+    {
+      "text": "¿Cuál es la condición necesaria para matricularse en un nuevo plan de estudios tras la extinción del anterior?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obtener una aprobación del decano/a"
+        },
+        {
+          "id": "B",
+          "text": "Presentar una solicitud de adaptación y matrícula"
+        },
+        {
+          "id": "C",
+          "text": "Realizar una preinscripción en el nuevo Máster"
+        },
+        {
+          "id": "D",
+          "text": "Solicitar una prórroga del plan anterior"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 72. Proceso de matrícula, página 56",
+      "id": "ugr-rga-096"
+    },
+    {
+      "text": "¿Cómo se consideran las asignaturas matriculadas en el proceso de matrícula según el artículo 72 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Como segunda matrícula"
+        },
+        {
+          "id": "B",
+          "text": "Como matrícula especial"
+        },
+        {
+          "id": "C",
+          "text": "Como primera matrícula"
+        },
+        {
+          "id": "D",
+          "text": "Como matrícula condicional"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 72. Proceso de matrícula, página 56",
+      "id": "ugr-rga-097"
+    },
+    {
+      "text": "Según el reglamento de la Universidad de Granada, qué ocurre con las asignaturas superadas cuando se solicita una nueva matrícula?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se eliminan del expediente."
+        },
+        {
+          "id": "B",
+          "text": "Se mantienen en el expediente con sus calificaciones."
+        },
+        {
+          "id": "C",
+          "text": "Se modifican las calificaciones obtenidas."
+        },
+        {
+          "id": "D",
+          "text": "Se reducen el número de créditos asociados."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 73. Efectos de la nueva admisión y matrícula, página 56",
+      "id": "ugr-rga-098"
+    },
+    {
+      "text": "Cuál es el tratamiento dado a los estudiantes de Grado cuando el plan de estudios está en proceso de extinción?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pueden optar por finalizar los estudios sin adaptarse al nuevo plan."
+        },
+        {
+          "id": "B",
+          "text": "Deben adaptarse al nuevo plan que lo sustituye."
+        },
+        {
+          "id": "C",
+          "text": "Pueden solicitar la extensión del plazo de estudios."
+        },
+        {
+          "id": "D",
+          "text": "Pueden solicitar la transferencia a otra universidad."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 73. Efectos de la nueva admisión y matrícula, página 56",
+      "id": "ugr-rga-099"
+    },
+    {
+      "text": "¿Cuál es el procedimiento para solicitar la matrícula en estudios universitarios oficiales según el artículo 74 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solicitar al decano, por una sola vez"
+        },
+        {
+          "id": "B",
+          "text": "Solicitar al rector/a, por una sola vez"
+        },
+        {
+          "id": "C",
+          "text": "Solicitar al vicerrector de estudios, por una sola vez"
+        },
+        {
+          "id": "D",
+          "text": "Solicitar al consejo de gobierno, por una sola vez"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 74. Procedimiento, página 57",
+      "id": "ugr-rga-100"
+    },
+    {
+      "text": "¿Quién determina los plazos de presentación de solicitudes para cada curso académico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El rector de la Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno de la Universidad"
+        },
+        {
+          "id": "C",
+          "text": "El estudiantado"
+        },
+        {
+          "id": "D",
+          "text": "El Ministerio de Educación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 75. Plazos, página 57",
+      "id": "ugr-rga-101"
+    },
+    {
+      "text": "¿Quién tiene la competencia para resolver las solicitudes de autorización para la admisión y realización de matrícula en la titulación en la que el estudiantado no pudo proseguir sus estudios por incumplimiento de las Normas de Permanencia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El/la decano/a"
+        },
+        {
+          "id": "B",
+          "text": "El/la vicerrector/a de Estudios"
+        },
+        {
+          "id": "C",
+          "text": "El/la rector/a"
+        },
+        {
+          "id": "D",
+          "text": "El/la secretario/a académico/a"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 76. Competencia, página 57",
+      "id": "ugr-rga-102"
+    },
+    {
+      "text": "¿Según el artículo 77 del Reglamento de gestión académica de la Universidad de Granada, cómo se realizan las solicitudes de admisión en régimen de simultaneidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "De acuerdo con los procedimientos establecidos para el ingreso en las enseñanzas oficiales de Grado y Máster de las Universidades Públicas Andaluzas."
+        },
+        {
+          "id": "B",
+          "text": "De acuerdo con los procedimientos establecidos para el ingreso en las enseñanzas oficiales de Grado y Máster de las Universidades Privadas Andaluzas."
+        },
+        {
+          "id": "C",
+          "text": "De acuerdo con los procedimientos establecidos para el ingreso en las enseñanzas oficiales de Grado y Máster de las Universidades Públicas de Madrid."
+        },
+        {
+          "id": "D",
+          "text": "De acuerdo con los procedimientos establecidos para el ingreso en las enseñanzas oficiales de Grado y Máster de las Universidades Públicas de Castilla-La Mancha."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 77. Simultaneidad entre estudios universitarios oficiales, página 58",
+      "id": "ugr-rga-103"
+    },
+    {
+      "text": "¿Cuántos créditos mínimos debe haber superado una persona interesada para solicitar simultaneidad entre dos títulos de Grado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "75"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 78. Simultaneidad entre dos estudios iniciados, página 58",
+      "id": "ugr-rga-104"
+    },
+    {
+      "text": "Según el artículo 78 del Reglamento de gestión académica de la Universidad de Granada, ¿cómo se ordenan las solicitudes cuando existen más solicitudes que plazas vacantes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Por la calificación media de los estudios de procedencia."
+        },
+        {
+          "id": "B",
+          "text": "Por el número de créditos totales cursados."
+        },
+        {
+          "id": "C",
+          "text": "Por el número de materias aprobadas."
+        },
+        {
+          "id": "D",
+          "text": "Por el orden de matrícula en la universidad."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 78. Simultaneidad entre dos estudios iniciados, página 58",
+      "id": "ugr-rga-105"
+    },
+    {
+      "text": "¿Qué estudiantes pueden cursar una mención o especialidad en simultaneidad con otros estudios oficiales según el artículo 79 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estudiantes que aún no hayan iniciado su titulación"
+        },
+        {
+          "id": "B",
+          "text": "Estudiantes que hayan finalizado la titulación y cursado alguna mención o especialidad"
+        },
+        {
+          "id": "C",
+          "text": "Estudiantes que estén en el último año de su titulación"
+        },
+        {
+          "id": "D",
+          "text": "Estudiantes que hayan cursado solo una mención sin finalizar la titulación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 79. Simultaneidad entre menciones y/o especialidades, página 58",
+      "id": "ugr-rga-106"
+    },
+    {
+      "text": "¿Qué tipo de solicitud es necesaria para simultanear estudios entre enseñanzas de Grado o Máster Universitario y enseñanzas de Doctorado según el Reglamento de Gestión Académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, es necesario solicitar la simultaneidad de estudios."
+        },
+        {
+          "id": "B",
+          "text": "No es necesario solicitar la simultaneidad de estudios."
+        },
+        {
+          "id": "C",
+          "text": "Sólo se permite la simultaneidad en enseñanzas de Máster Universitario."
+        },
+        {
+          "id": "D",
+          "text": "Sólo se permite la simultaneidad en enseñanzas de Grado."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 80. Simultaneidad con estudios de Doctorado, página 58",
+      "id": "ugr-rga-107"
+    },
+    {
+      "text": "¿Según el artículo 81 del Reglamento de gestión académica de la Universidad de Granada, qué estudios no se podrán simultanear?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estudios conducentes al mismo o análogo título en universidades españolas"
+        },
+        {
+          "id": "B",
+          "text": "Estudios conducentes al mismo o análogo título en universidades extranjeras"
+        },
+        {
+          "id": "C",
+          "text": "Estudios conducentes a títulos distintos en universidades españolas"
+        },
+        {
+          "id": "D",
+          "text": "Estudios conducentes a títulos distintos en universidades extranjeras"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 81. Limitaciones en la autorización de simultaneidad, página 59",
+      "id": "ugr-rga-108"
+    },
+    {
+      "text": "¿Cuál de las siguientes situaciones no se considera simultaneidad de estudios según el artículo 82 del Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estar a expensas de la acreditación del nivel de idioma con todos los créditos del plan de estudios superados."
+        },
+        {
+          "id": "B",
+          "text": "Cursar dos o más menciones o especialidades."
+        },
+        {
+          "id": "C",
+          "text": "Matricularse en un curso de idiomas mientras se superan créditos del plan de estudios."
+        },
+        {
+          "id": "D",
+          "text": "Inscribirse en un programa de especialización adicional sin haber finalizado el actual."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 82. Exclusiones a la simultaneidad de estudios, página 59",
+      "id": "ugr-rga-109"
+    },
+    {
+      "text": "¿Según el Reglamento de gestión académica de la Universidad de Granada, qué documentos guían la matriculación en enseñanzas conjuntas que conducen a un único título oficial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El plan de estudios verificado, el convenio suscrito y el presente Reglamento"
+        },
+        {
+          "id": "B",
+          "text": "El plan de estudios verificado, el convenio suscrito y el Estatuto de los estudiantes"
+        },
+        {
+          "id": "C",
+          "text": "El plan de estudios verificado, el Estatuto de los estudiantes y el presente Reglamento"
+        },
+        {
+          "id": "D",
+          "text": "El convenio suscrito, el Estatuto de los estudiantes y el presente Reglamento"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional primera, página 60",
+      "id": "ugr-rga-110"
+    },
+    {
+      "text": "Según el Reglamento de gestión académica de la Universidad de Granada, cuál es el máximo número de ECTS que podrán ser reconocidos de las enseñanzas de Doctorado cursadas con arreglo al Real Decreto 778/1998 y anteriores?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 ECTS"
+        },
+        {
+          "id": "B",
+          "text": "10 ECTS"
+        },
+        {
+          "id": "C",
+          "text": "El número de créditos cursados durante el período de docencia del Programa de Doctorado"
+        },
+        {
+          "id": "D",
+          "text": "30 ECTS"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional segunda, página 60",
+      "id": "ugr-rga-111"
+    },
+    {
+      "text": "¿Qué consecuencia tiene la anulación de matrícula según el Reglamento de Gestión Académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suspensión temporal de los créditos obtenidos"
+        },
+        {
+          "id": "B",
+          "text": "Permanencia indefinida de los créditos obtenidos"
+        },
+        {
+          "id": "C",
+          "text": "Anulación automática de los créditos obtenidos por reconocimiento"
+        },
+        {
+          "id": "D",
+          "text": "Revisión automática de los créditos obtenidos por el tribunal académico"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional tercera, página 60",
+      "id": "ugr-rga-112"
+    },
+    {
+      "text": "Según el artículo 5.2 del Reglamento de Gestión Académica de la Universidad de Granada, ¿qué documentación debe presentar el estudiantado de nuevo ingreso en el plazo de diez días desde la solicitud de matrícula?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Documentación requerida en su solicitud de preinscripción por el Distrito Único Universitario Andaluz"
+        },
+        {
+          "id": "B",
+          "text": "Documentación adicional establecida por el centro académico"
+        },
+        {
+          "id": "C",
+          "text": "Documentación que acredite la circunstancia alegada para la exención o bonificación de precios públicos"
+        },
+        {
+          "id": "D",
+          "text": "Documentación que acredite la homologación del título extranjero"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición derogatoria única, página 61",
+      "id": "ugr-rga-113"
+    },
+    {
+      "text": "¿Cuál es la fecha límite para que el estudiantado que haya accedido por traslado de expediente desde otras universidades españolas presente la solicitud de traslado en el centro académico donde realice sus estudios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Antes del último día hábil del mes de septiembre"
+        },
+        {
+          "id": "B",
+          "text": "Antes del último día hábil del mes de octubre"
+        },
+        {
+          "id": "C",
+          "text": "Antes del último día hábil del mes de noviembre"
+        },
+        {
+          "id": "D",
+          "text": "Antes del último día hábil del mes de diciembre"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición derogatoria única, página 61",
+      "id": "ugr-rga-114"
+    },
+    {
+      "text": "¿Qué se entiende por adaptación de créditos según el Reglamento de gestión académica de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La aceptación de créditos correspondientes a estudios realizados en universidades extranjeras."
+        },
+        {
+          "id": "B",
+          "text": "La aceptación de créditos correspondientes a estudios realizados en la Universidad de Granada previos al Real Decreto 1393/2007."
+        },
+        {
+          "id": "C",
+          "text": "La aceptación de créditos correspondientes a estudios realizados en la Universidad de Granada posteriores al Real Decreto 1393/2007."
+        },
+        {
+          "id": "D",
+          "text": "La aceptación de créditos correspondientes a estudios realizados en universidades españolas distintas a la Universidad de Granada."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria primera, página 61",
+      "id": "ugr-rga-115"
+    }
+  ]
+}

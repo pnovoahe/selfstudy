@@ -12,6 +12,8 @@
   --accent-soft: #e4f2f3;
   --on-accent: #f4fbfb;
   --good: #1f6a73;
+  --done: #3d5d86;
+  --done-soft: #e7eef6;
   --bad: #9a4040;
   --bad-soft: #f8ecec;
   --bad-line: #e3c4c4;
@@ -34,6 +36,8 @@
   --accent-soft: #1c3334;
   --on-accent: #102226;
   --good: #7dccc6;
+  --done: #b7cbe4;
+  --done-soft: #243044;
   --bad: #e09894;
   --bad-soft: #3a2626;
   --bad-line: #6a3d3d;
@@ -217,6 +221,46 @@ p.option.wrong {
   min-width: 1.4rem;
 }
 
+.feedback {
+  border-top: 1px solid var(--line);
+  padding-top: 4px;
+}
+
+.feedback summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--accent);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+}
+
+.feedback summary::-webkit-details-marker { display: none; }
+
+.feedback summary::after {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  flex: 0 0 auto;
+}
+
+.feedback[open] summary::after {
+  transform: rotate(-135deg);
+}
+
+.feedback-body {
+  margin: 0 0 4px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  border: 1px solid var(--hint-line);
+}
+
 .pills { display: flex; flex-wrap: wrap; gap: 6px; }
 
 .pill {
@@ -347,6 +391,34 @@ p.option.wrong {
 }
 
 .screen-title .icon { width: 1.45rem; height: 1.45rem; }
+
+.exam-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.exam-mark {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.exam-mark.pending {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.exam-mark.done {
+  color: var(--done);
+  background: var(--done-soft);
+}
+
+.exam-mark .icon { width: 1.15rem; height: 1.15rem; }
 
 button.back,
 button.backdrop {

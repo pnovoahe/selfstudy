@@ -1,0 +1,1855 @@
+{
+  "id": "ugr-rd534",
+  "title": "Real Decreto 534/2024, de acceso a las enseñanzas de Grado",
+  "source": "TEMA 7 Real Decreto 534_2024.pdf",
+  "questions": [
+    {
+      "text": "¿Cuál es el objeto del Real Decreto 534/2024 según el artículo 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Establecer los requisitos de acceso a las enseñanzas universitarias oficiales de Grado."
+        },
+        {
+          "id": "B",
+          "text": "Definir las características de los títulos de Grado."
+        },
+        {
+          "id": "C",
+          "text": "Establecer las normas para la convalidación de títulos extranjeros."
+        },
+        {
+          "id": "D",
+          "text": "Reglamentar las matrículas en las universidades."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 1. Objeto, página 8",
+      "id": "ugr-rd534-001"
+    },
+    {
+      "text": "¿Cuál de las siguientes definiciones se corresponde con la expresión 'requisitos de acceso' según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Conjunto de requisitos necesarios para cursar enseñanzas universitarias oficiales de Grado en universidades extranjeras."
+        },
+        {
+          "id": "B",
+          "text": "Conjunto de requisitos necesarios para cursar enseñanzas universitarias oficiales de Grado en universidades españolas."
+        },
+        {
+          "id": "C",
+          "text": "Conjunto de requisitos necesarios para cursar enseñanzas universitarias oficiales de Máster en universidades españolas."
+        },
+        {
+          "id": "D",
+          "text": "Conjunto de requisitos necesarios para cursar enseñanzas universitarias oficiales de Doctorado en universidades españolas."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 2. Definiciones, página 8",
+      "id": "ugr-rd534-002"
+    },
+    {
+      "text": "Según el texto, qué principio esencial debe respetarse en el acceso y admisión a las enseñanzas universitarias oficiales de Grado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meritocracia"
+        },
+        {
+          "id": "B",
+          "text": "Igualdad"
+        },
+        {
+          "id": "C",
+          "text": "Capacidad"
+        },
+        {
+          "id": "D",
+          "text": "Libertad"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 3. Principios generales del acceso y la admisión a las enseñanzas universitarias, página 8",
+      "id": "ugr-rd534-003"
+    },
+    {
+      "text": "Según el texto, quién o qué entidad debe garantizar una información transparente y accesible sobre los procedimientos de admisión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las administraciones educativas"
+        },
+        {
+          "id": "B",
+          "text": "Los centros docentes"
+        },
+        {
+          "id": "C",
+          "text": "Las universidades"
+        },
+        {
+          "id": "D",
+          "text": "El Ministerio de Educación"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 3. Principios generales del acceso y la admisión a las enseñanzas universitarias, página 8",
+      "id": "ugr-rd534-004"
+    },
+    {
+      "text": "¿Quiénes podrán acceder a las enseñanzas universitarias oficiales de Grado en las universidades españolas según el artículo 4 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estudiantes en posesión del título de Bachiller del Sistema Educativo Español o equivalente que superen la prueba de acceso a la universidad."
+        },
+        {
+          "id": "B",
+          "text": "Estudiantes en posesión del título de Bachiller del Sistema Educativo Español o equivalente que superen la prueba de acceso a la universidad prevista en el artículo 37 de la Ley Orgánica 2/2006."
+        },
+        {
+          "id": "C",
+          "text": "Estudiantes en posesión del título de Bachiller del Sistema Educativo Español o equivalente que superen la prueba de acceso a la universidad prevista en el artículo 39 de la Ley Orgánica 2/2006."
+        },
+        {
+          "id": "D",
+          "text": "Estudiantes en posesión del título de Bachiller del Sistema Educativo Español o equivalente que superen la prueba de acceso a la universidad prevista en el artículo 36 de la Ley Orgánica 2/2006."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 4. Alumnado en posesión del título de Bachiller o equivalente, página 9",
+      "id": "ugr-rd534-005"
+    },
+    {
+      "text": "¿Quiénes pueden acceder a la universidad sin realizar prueba de acceso según el Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Titulados de Técnico Superior de Formación Profesional, Técnico Superior de Artes Plásticas y Diseño o Técnico Deportivo Superior"
+        },
+        {
+          "id": "B",
+          "text": "Titulados de Técnico Superior de Formación Profesional, Técnico Superior de Artes Plásticas y Diseño o Técnico Superior de Mecánica"
+        },
+        {
+          "id": "C",
+          "text": "Titulados de Técnico Superior de Formación Profesional, Técnico Superior de Artes Plásticas y Diseño o Técnico Superior de Informática"
+        },
+        {
+          "id": "D",
+          "text": "Titulados de Técnico Superior de Formación Profesional, Técnico Superior de Artes Plásticas y Diseño o Técnico Superior de Turismo"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 5. Alumnado con títulos de Técnico Superior de Formación Profesional, de Técnico, página 9",
+      "id": "ugr-rd534-006"
+    },
+    {
+      "text": "¿Qué requisito debe cumplir el alumnado que haya cursado estudios universitarios parciales extranjeros para poder acceder a una universidad española?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obtener la homologación de sus estudios extranjeros."
+        },
+        {
+          "id": "B",
+          "text": "Haber cursado al menos 60 créditos ECTS."
+        },
+        {
+          "id": "C",
+          "text": "Haber cursado al menos 30 créditos ECTS reconocidos por la universidad española."
+        },
+        {
+          "id": "D",
+          "text": "Obtener un título universitario oficial de España."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 7. Alumnado con estudios universitarios, página 10",
+      "id": "ugr-rd534-007"
+    },
+    {
+      "text": "¿Qué edad mínima debe tener una persona para acceder a las enseñanzas universitarias oficiales de Grado en las universidades españolas a través de la experiencia laboral o profesional relacionada con una enseñanza?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 años"
+        },
+        {
+          "id": "B",
+          "text": "35 años"
+        },
+        {
+          "id": "C",
+          "text": "40 años"
+        },
+        {
+          "id": "D",
+          "text": "45 años"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 8. Otras vías de acceso, página 10",
+      "id": "ugr-rd534-008"
+    },
+    {
+      "text": "¿Cuál es la finalidad de la prueba de acceso a la universidad según el artículo 9 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Valorar la madurez académica y los conocimientos adquiridos en la etapa de primaria."
+        },
+        {
+          "id": "B",
+          "text": "Evaluar la capacidad para seguir con éxito los estudios universitarios junto con las calificaciones obtenidas en Bachillerato."
+        },
+        {
+          "id": "C",
+          "text": "Determinar la capacidad de los estudiantes para cursar estudios de posgrado."
+        },
+        {
+          "id": "D",
+          "text": "Evaluar la madurez académica y los conocimientos adquiridos en la etapa de secundaria."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 9. Finalidad de la prueba, página 10",
+      "id": "ugr-rd534-009"
+    },
+    {
+      "text": "¿Quiénes podrán participar en la prueba de acceso a la universidad según el artículo 10 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sólo quienes estén en posesión del título de Bachillerato de modalidad científica"
+        },
+        {
+          "id": "B",
+          "text": "Podrán participar quienes estén en posesión del título de Bachiller al que se refiere el artículo 37 de la Ley Orgánica 2/2006"
+        },
+        {
+          "id": "C",
+          "text": "Sólo quienes estén en posesión del título de Bachillerato de modalidad tecnológica"
+        },
+        {
+          "id": "D",
+          "text": "Sólo quienes estén en posesión del título de Bachillerato de modalidad de humanidades"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 10. Participación en la prueba, página 10",
+      "id": "ugr-rd534-010"
+    },
+    {
+      "text": "¿Sobre qué materias versará la prueba de acceso a las enseñanzas de Grado según el Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sólo sobre materias comunes de Bachillerato."
+        },
+        {
+          "id": "B",
+          "text": "Sólo sobre materias específicas obligatorias de segundo curso de Bachillerato."
+        },
+        {
+          "id": "C",
+          "text": "Sobre materias comunes y específicas obligatorias de segundo curso de Bachillerato."
+        },
+        {
+          "id": "D",
+          "text": "Sólo sobre materias específicas de segundo curso de Bachillerato."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 11. Características generales de la prueba, página 11",
+      "id": "ugr-rd534-011"
+    },
+    {
+      "text": "¿Cuántos ejercicios constará la prueba de acceso a las enseñanzas de Grado según el Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tres"
+        },
+        {
+          "id": "B",
+          "text": "Cuatro"
+        },
+        {
+          "id": "C",
+          "text": "Cinco"
+        },
+        {
+          "id": "D",
+          "text": "Seis"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 12. Estructura de la prueba, página 11",
+      "id": "ugr-rd534-012"
+    },
+    {
+      "text": "¿Cuál es la materia específica obligatoria de segundo curso de Bachillerato para la modalidad de Artes Plásticas, Imagen y Diseño?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Matemáticas II"
+        },
+        {
+          "id": "B",
+          "text": "Ciencias Generales"
+        },
+        {
+          "id": "C",
+          "text": "Latín II"
+        },
+        {
+          "id": "D",
+          "text": "Dibujo Artístico II"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 12. Estructura de la prueba, página 11",
+      "id": "ugr-rd534-013"
+    },
+    {
+      "text": "Según el texto, qué porcentaje mínimo de la calificación de una pregunta o tarea debe corresponder a la valoración de la coherencia, cohesión, corrección gramatical, léxica y ortográfica de los textos producidos, así como su presentación en aquellos ejercicios en los que las preguntas o tareas requieran la producción de textos por parte del alumnado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10%"
+        },
+        {
+          "id": "B",
+          "text": "20%"
+        },
+        {
+          "id": "C",
+          "text": "30%"
+        },
+        {
+          "id": "D",
+          "text": "40%"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 13. Características básicas de los ejercicios de los que consta la prueba, página 11",
+      "id": "ugr-rd534-014"
+    },
+    {
+      "text": "Según el texto, cuál es el porcentaje mínimo de la puntuación asignada al total de preguntas o tareas de respuesta abierta y semiconstruida en cada ejercicio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50%"
+        },
+        {
+          "id": "B",
+          "text": "60%"
+        },
+        {
+          "id": "C",
+          "text": "70%"
+        },
+        {
+          "id": "D",
+          "text": "80%"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 13. Características básicas de los ejercicios de los que consta la prueba, página 11",
+      "id": "ugr-rd534-015"
+    },
+    {
+      "text": "¿Cuántas cifras decimales se utilizan para expresar la calificación de la prueba de acceso según el artículo 14 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos"
+        },
+        {
+          "id": "B",
+          "text": "Tres"
+        },
+        {
+          "id": "C",
+          "text": "Cuatro"
+        },
+        {
+          "id": "D",
+          "text": "Cinco"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 14. Calificación de la prueba de acceso, página 12",
+      "id": "ugr-rd534-016"
+    },
+    {
+      "text": "¿Cuál es el porcentaje de la nota media de Bachillerato en el cálculo de la calificación de acceso a la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40%"
+        },
+        {
+          "id": "B",
+          "text": "50%"
+        },
+        {
+          "id": "C",
+          "text": "60%"
+        },
+        {
+          "id": "D",
+          "text": "70%"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 15. Cálculo de la calificación de acceso a la universidad, página 13",
+      "id": "ugr-rd534-017"
+    },
+    {
+      "text": "¿Cuántas convocatorias anuales se celebrarán de la prueba de acceso a la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una"
+        },
+        {
+          "id": "B",
+          "text": "Dos"
+        },
+        {
+          "id": "C",
+          "text": "Tres"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 16. Convocatorias, página 13",
+      "id": "ugr-rd534-018"
+    },
+    {
+      "text": "¿Quiénes podrán volver a presentarse en la convocatoria extraordinaria de ese mismo curso escolar para mejorar su calificación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solo los estudiantes de Bachillerato"
+        },
+        {
+          "id": "B",
+          "text": "Solo los estudiantes de universidad"
+        },
+        {
+          "id": "C",
+          "text": "Todos los que deseen mejorar su calificación"
+        },
+        {
+          "id": "D",
+          "text": "Solo los estudiantes de la convocatoria ordinaria"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 16. Convocatorias, página 13",
+      "id": "ugr-rd534-019"
+    },
+    {
+      "text": "¿Quiénes son los responsables de garantizar la adecuación de la prueba de acceso a las competencias vinculadas al currículo del Bachillerato?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las universidades privadas"
+        },
+        {
+          "id": "B",
+          "text": "Las administraciones educativas"
+        },
+        {
+          "id": "C",
+          "text": "Las universidades públicas"
+        },
+        {
+          "id": "D",
+          "text": "Las administraciones educativas y las universidades públicas"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 17. Organización de la prueba, página 13",
+      "id": "ugr-rd534-020"
+    },
+    {
+      "text": "Según el texto, qué porcentaje mínimo de vocales debe estar compuesto por docentes designados por la universidad en cada materia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30%"
+        },
+        {
+          "id": "B",
+          "text": "40%"
+        },
+        {
+          "id": "C",
+          "text": "50%"
+        },
+        {
+          "id": "D",
+          "text": "60%"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 19. Tribunales calificadores, página 14",
+      "id": "ugr-rd534-021"
+    },
+    {
+      "text": "Según el texto, quién garantiza el anonimato del alumnado y de los centros durante el proceso de corrección y calificación de los ejercicios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La comisión organizadora"
+        },
+        {
+          "id": "B",
+          "text": "La secretaría del tribunal"
+        },
+        {
+          "id": "C",
+          "text": "La persona que ocupe la presidencia de cada tribunal"
+        },
+        {
+          "id": "D",
+          "text": "El alumnado participante"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 19. Tribunales calificadores, página 14",
+      "id": "ugr-rd534-022"
+    },
+    {
+      "text": "¿Qué entidad puede requerir informes y pautas de actuación sobre necesidades específicas de apoyo educativo según el artículo 21 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las comisiones organizadoras"
+        },
+        {
+          "id": "B",
+          "text": "Los tribunales calificadores"
+        },
+        {
+          "id": "C",
+          "text": "Las administraciones educativas"
+        },
+        {
+          "id": "D",
+          "text": "Los órganos técnicos competentes"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 21. Medidas de accesibilidad para alumnado con necesidad específica de apoyo, página 15",
+      "id": "ugr-rd534-023"
+    },
+    {
+      "text": "¿Cuántas materias de segundo curso de Bachillerato, distintas a las de la prueba de acceso, podrán examinarse en la misma convocatoria para mejorar la nota de admisión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos"
+        },
+        {
+          "id": "B",
+          "text": "Tres"
+        },
+        {
+          "id": "C",
+          "text": "Cuatro"
+        },
+        {
+          "id": "D",
+          "text": "Cinco"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 22. Procedimientos de admisión de quienes hayan superado la prueba de acceso, página 16",
+      "id": "ugr-rd534-024"
+    },
+    {
+      "text": "¿Cuántas universidades podrán establecer condiciones o pruebas especiales para determinadas enseñanzas de forma excepcional?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Todas"
+        },
+        {
+          "id": "B",
+          "text": "Solo las privadas"
+        },
+        {
+          "id": "C",
+          "text": "Solo las públicas"
+        },
+        {
+          "id": "D",
+          "text": "Las universidades podrán establecer condiciones o pruebas especiales para determinadas enseñanzas de forma excepcional."
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 22. Procedimientos de admisión de quienes hayan superado la prueba de acceso, página 16",
+      "id": "ugr-rd534-025"
+    },
+    {
+      "text": "¿Cuál es la calificación de acceso asignada al alumnado que obtuvo la homologación o declaración de equivalencia a efectos académicos de otros estudios con los títulos mencionados?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 puntos"
+        },
+        {
+          "id": "B",
+          "text": "5 puntos"
+        },
+        {
+          "id": "C",
+          "text": "4 puntos"
+        },
+        {
+          "id": "D",
+          "text": "3 puntos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 23. Procedimientos de admisión del alumnado al que hace referencia la disposición, página 16",
+      "id": "ugr-rd534-026"
+    },
+    {
+      "text": "¿Qué universidades podrán tener en consideración para la admisión del alumnado con títulos de Técnico Superior de Formación Profesional, Técnico Superior de Artes Plásticas y Diseño, o Técnico Deportivo Superior, la correspondencia establecida por el Ministerio de Educación, Formación Profesional y Deportes entre sus títulos y los ámbitos del conocimiento?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las universidades privadas"
+        },
+        {
+          "id": "B",
+          "text": "Las universidades públicas"
+        },
+        {
+          "id": "C",
+          "text": "Las universidades"
+        },
+        {
+          "id": "D",
+          "text": "Las universidades extranjeras"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 23. Procedimientos de admisión del alumnado al que hace referencia la disposición, página 16",
+      "id": "ugr-rd534-027"
+    },
+    {
+      "text": "¿Quién establece los límites máximos de admisión de estudiantes en los estudios de Grado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Ministerio de Educación sin necesidad de acuerdo con ninguna entidad."
+        },
+        {
+          "id": "B",
+          "text": "El Gobierno, previo acuerdo de la Conferencia General de Política Universitaria."
+        },
+        {
+          "id": "C",
+          "text": "Las universidades públicas y privadas por sí mismas."
+        },
+        {
+          "id": "D",
+          "text": "La Unión Europea sin necesidad de acuerdo con ninguna entidad española."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 24. Límites máximos de plazas, página 17",
+      "id": "ugr-rd534-028"
+    },
+    {
+      "text": "¿Qué organismo debe ser informado de las decisiones adoptadas por las universidades en relación con los procedimientos de admisión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consejo de Ministros"
+        },
+        {
+          "id": "B",
+          "text": "Consejo de Universidades"
+        },
+        {
+          "id": "C",
+          "text": "Ministerio de Educación"
+        },
+        {
+          "id": "D",
+          "text": "Consejo General de Universidades"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 26. Coordinación entre universidades, página 17",
+      "id": "ugr-rd534-029"
+    },
+    {
+      "text": "¿Qué edad mínima deben tener las personas para poder optar a la prueba de acceso a las enseñanzas universitarias oficiales de Grado según el artículo 27 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "23 años"
+        },
+        {
+          "id": "B",
+          "text": "25 años"
+        },
+        {
+          "id": "C",
+          "text": "27 años"
+        },
+        {
+          "id": "D",
+          "text": "30 años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 27. Acceso a las enseñanzas universitarias oficiales de Grado para personas, página 18",
+      "id": "ugr-rd534-030"
+    },
+    {
+      "text": "¿Cuántas opciones de fase específica existen según el artículo 28 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos"
+        },
+        {
+          "id": "B",
+          "text": "Tres"
+        },
+        {
+          "id": "C",
+          "text": "Cinco"
+        },
+        {
+          "id": "D",
+          "text": "Seis"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 28. Prueba de acceso a la universidad para personas mayores de 25 años, página 18",
+      "id": "ugr-rd534-031"
+    },
+    {
+      "text": "¿Qué lenguas extranjeras se pueden elegir en la fase general de la prueba de acceso según el artículo 28 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inglés, francés e italiano"
+        },
+        {
+          "id": "B",
+          "text": "Inglés, alemán e italiano"
+        },
+        {
+          "id": "C",
+          "text": "Inglés, francés, alemán e italiano"
+        },
+        {
+          "id": "D",
+          "text": "Inglés, francés, alemán, italiano y portugués"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 28. Prueba de acceso a la universidad para personas mayores de 25 años, página 18",
+      "id": "ugr-rd534-032"
+    },
+    {
+      "text": "¿Quiénes podrán presentarse nuevamente a la prueba de acceso para personas mayores de 25 años?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Todos los estudiantes que no hayan aprobado la prueba."
+        },
+        {
+          "id": "B",
+          "text": "Las personas que deseen mejorar la calificación obtenida en la prueba."
+        },
+        {
+          "id": "C",
+          "text": "Los estudiantes que hayan obtenido una calificación insuficiente en la prueba."
+        },
+        {
+          "id": "D",
+          "text": "Los candidatos que no hayan presentado la prueba en la convocatoria anterior."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 29. Convocatoria de la prueba de acceso para personas mayores de 25 años, página 19",
+      "id": "ugr-rd534-033"
+    },
+    {
+      "text": "Según el texto, cuál es la calificación mínima requerida en cada fase para poder promediar la calificación final en la prueba de acceso para personas mayores de 25 años?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuatro puntos"
+        },
+        {
+          "id": "B",
+          "text": "Cinco puntos"
+        },
+        {
+          "id": "C",
+          "text": "Seis puntos"
+        },
+        {
+          "id": "D",
+          "text": "Tres puntos"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 30. Calificación de la prueba de acceso para personas mayores de 25 años, página 19",
+      "id": "ugr-rd534-034"
+    },
+    {
+      "text": "Según el texto, cuál es el método utilizado para determinar la calificación final en la prueba de acceso para personas mayores de 25 años?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La suma de las calificaciones de la fase general y la fase específica"
+        },
+        {
+          "id": "B",
+          "text": "La media aritmética de las calificaciones obtenidas en la fase general y la fase específica"
+        },
+        {
+          "id": "C",
+          "text": "La calificación más alta obtenida en la fase general o la fase específica"
+        },
+        {
+          "id": "D",
+          "text": "La diferencia entre la calificación de la fase general y la fase específica"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 30. Calificación de la prueba de acceso para personas mayores de 25 años, página 19",
+      "id": "ugr-rd534-035"
+    },
+    {
+      "text": "¿Quién o qué entidad puede constituir la comisión organizadora de la prueba de acceso para personas mayores de 25 años?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las universidades privadas"
+        },
+        {
+          "id": "B",
+          "text": "Las administraciones educativas"
+        },
+        {
+          "id": "C",
+          "text": "Las asociaciones de estudiantes"
+        },
+        {
+          "id": "D",
+          "text": "Las empresas privadas"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 31. Comisión organizadora de la prueba de acceso para personas mayores de 25, página 19",
+      "id": "ugr-rd534-036"
+    },
+    {
+      "text": "¿Qué principio debe seguirse a la hora de designar a los miembros de la comisión organizadora y de los tribunales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El principio de competencia"
+        },
+        {
+          "id": "B",
+          "text": "El principio de equidad"
+        },
+        {
+          "id": "C",
+          "text": "El principio de composición equilibrada de hombres y mujeres"
+        },
+        {
+          "id": "D",
+          "text": "El principio de meritocracia"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 31. Comisión organizadora de la prueba de acceso para personas mayores de 25, página 19",
+      "id": "ugr-rd534-037"
+    },
+    {
+      "text": "¿Quiénes podrán acceder a la universidad por la vía descrita en el artículo 32 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Personas mayores de 35 años con experiencia laboral relacionada con la enseñanza y sin titulación académica habilitante."
+        },
+        {
+          "id": "B",
+          "text": "Personas mayores de 40 años con experiencia laboral o profesional relacionada con la enseñanza y sin titulación académica habilitante."
+        },
+        {
+          "id": "C",
+          "text": "Personas mayores de 45 años con experiencia laboral o profesional relacionada con la enseñanza y sin titulación académica habilitante."
+        },
+        {
+          "id": "D",
+          "text": "Personas mayores de 50 años con experiencia laboral o profesional relacionada con la enseñanza y sin titulación académica habilitante."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 32. Acceso para personas mayores de 40 años, página 19",
+      "id": "ugr-rd534-038"
+    },
+    {
+      "text": "¿Qué elemento es obligatorio incluir en la memoria del plan de estudios verificado según el artículo 32 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La realización de un examen de acceso a la universidad."
+        },
+        {
+          "id": "B",
+          "text": "La realización de una entrevista personal con las personas candidatas."
+        },
+        {
+          "id": "C",
+          "text": "La realización de un curso de formación previo a la matrícula."
+        },
+        {
+          "id": "D",
+          "text": "La realización de un trabajo de investigación previo a la matrícula."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 32. Acceso para personas mayores de 40 años, página 19",
+      "id": "ugr-rd534-039"
+    },
+    {
+      "text": "¿Quiénes podrán presentarse de nuevo en sucesivas convocatorias para mejorar su calificación en la prueba de acceso?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las personas que no hayan superado la prueba en la convocatoria anterior."
+        },
+        {
+          "id": "B",
+          "text": "Las personas que deseen mejorar la calificación obtenida en la prueba."
+        },
+        {
+          "id": "C",
+          "text": "Las personas que hayan obtenido una calificación insuficiente en la prueba."
+        },
+        {
+          "id": "D",
+          "text": "Las personas que no hayan cursado estudios superiores anteriormente."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 34. Convocatoria de la prueba de acceso para personas mayores de 45 años, página 20",
+      "id": "ugr-rd534-040"
+    },
+    {
+      "text": "¿Cuál es la calificación mínima que debe obtener una persona candidata en cada ejercicio para poder promediar la calificación final?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tres puntos"
+        },
+        {
+          "id": "B",
+          "text": "Cuatro puntos"
+        },
+        {
+          "id": "C",
+          "text": "Cinco puntos"
+        },
+        {
+          "id": "D",
+          "text": "Seis puntos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 35. Calificación de la prueba de acceso para personas mayores de 45 años, página 21",
+      "id": "ugr-rd534-041"
+    },
+    {
+      "text": "¿Qué calificación mínima debe obtener una persona candidata en la calificación final para superar la prueba de acceso?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuatro puntos"
+        },
+        {
+          "id": "B",
+          "text": "Cinco puntos"
+        },
+        {
+          "id": "C",
+          "text": "Seis puntos"
+        },
+        {
+          "id": "D",
+          "text": "Siete puntos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 35. Calificación de la prueba de acceso para personas mayores de 45 años, página 21",
+      "id": "ugr-rd534-042"
+    },
+    {
+      "text": "¿Quién o qué entidades pueden constituir la comisión organizadora de la prueba de acceso a la universidad para personas mayores de 45 años?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las universidades privadas"
+        },
+        {
+          "id": "B",
+          "text": "Las administraciones educativas junto con las universidades públicas"
+        },
+        {
+          "id": "C",
+          "text": "Las asociaciones de estudiantes"
+        },
+        {
+          "id": "D",
+          "text": "El Ministerio de Educación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 36. Comisión organizadora de la prueba de acceso para personas mayores de 45, página 21",
+      "id": "ugr-rd534-043"
+    },
+    {
+      "text": "Según el texto, cuál es una de las tareas atribuidas a la comisión organizadora de la prueba de acceso a la universidad para personas mayores de 45 años?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elaborar el currículum de las asignaturas"
+        },
+        {
+          "id": "B",
+          "text": "Coordinar la prueba de acceso"
+        },
+        {
+          "id": "C",
+          "text": "Determinar el número de plazas disponibles"
+        },
+        {
+          "id": "D",
+          "text": "Establecer el precio de la matrícula"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 36. Comisión organizadora de la prueba de acceso para personas mayores de 45, página 21",
+      "id": "ugr-rd534-044"
+    },
+    {
+      "text": "¿Qué establecen las universidades públicas en relación con el orden de prelación en la adjudicación de plazas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Establecen un orden de prelación que debe respetar los porcentajes de reserva de plazas."
+        },
+        {
+          "id": "B",
+          "text": "Establecen un orden de prelación sin tener en cuenta los porcentajes de reserva de plazas."
+        },
+        {
+          "id": "C",
+          "text": "Establecen un orden de prelación basado únicamente en las notas de acceso."
+        },
+        {
+          "id": "D",
+          "text": "Establecen un orden de prelación que puede ignorar las formas de acceso a las enseñanzas universitarias."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 37. Establecimiento por las universidades públicas del orden de prelación, página 21",
+      "id": "ugr-rd534-045"
+    },
+    {
+      "text": "¿Qué porcentaje mínimo de plazas deben reservarse según los artículos 39 a 43 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El 10%"
+        },
+        {
+          "id": "B",
+          "text": "El 20%"
+        },
+        {
+          "id": "C",
+          "text": "Como mínimo según los artículos 39 a 43"
+        },
+        {
+          "id": "D",
+          "text": "El 50%"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 38. Porcentajes de reserva de plazas, página 21",
+      "id": "ugr-rd534-046"
+    },
+    {
+      "text": "Según el texto, qué porcentaje mínimo de plazas se reservan para personas mayores de 25 años que hayan superado la prueba de acceso a la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 por ciento"
+        },
+        {
+          "id": "B",
+          "text": "2 por ciento"
+        },
+        {
+          "id": "C",
+          "text": "3 por ciento"
+        },
+        {
+          "id": "D",
+          "text": "4 por ciento"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 39. Plazas reservadas para personas mayores de 25 años, página 22",
+      "id": "ugr-rd534-047"
+    },
+    {
+      "text": "¿Cuál es el rango de plazas reservadas para personas mayores de 45 años o con experiencia laboral acreditable según el artículo 40 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "entre el 1 y el 2 por ciento"
+        },
+        {
+          "id": "B",
+          "text": "entre el 2 y el 4 por ciento"
+        },
+        {
+          "id": "C",
+          "text": "entre el 1 y el 3 por ciento"
+        },
+        {
+          "id": "D",
+          "text": "entre el 3 y el 5 por ciento"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 40. Plazas reservadas para personas mayores de 45 años y para personas, página 22",
+      "id": "ugr-rd534-048"
+    },
+    {
+      "text": "¿Cuál es el porcentaje mínimo de plazas que deben reservarse para estudiantes con discapacidad en las enseñanzas de Grado según el Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 por ciento"
+        },
+        {
+          "id": "B",
+          "text": "5 por ciento"
+        },
+        {
+          "id": "C",
+          "text": "7 por ciento"
+        },
+        {
+          "id": "D",
+          "text": "10 por ciento"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 41. Plazas reservadas a estudiantes con discapacidad, página 22",
+      "id": "ugr-rd534-049"
+    },
+    {
+      "text": "¿Qué porcentaje de plazas puede incrementarse en la convocatoria extraordinaria para estudiantes con discapacidad si en la convocatoria ordinaria no se han cubierto todas las plazas reservadas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 por ciento"
+        },
+        {
+          "id": "B",
+          "text": "3 por ciento"
+        },
+        {
+          "id": "C",
+          "text": "4 por ciento"
+        },
+        {
+          "id": "D",
+          "text": "5 por ciento"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 41. Plazas reservadas a estudiantes con discapacidad, página 22",
+      "id": "ugr-rd534-050"
+    },
+    {
+      "text": "¿Cuál es el porcentaje mínimo de plazas reservadas para deportistas de alto nivel y alto rendimiento en las universidades según el artículo 42 del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2%"
+        },
+        {
+          "id": "B",
+          "text": "3%"
+        },
+        {
+          "id": "C",
+          "text": "4%"
+        },
+        {
+          "id": "D",
+          "text": "5%"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 42. Plazas reservadas a deportistas de alto nivel y de alto rendimiento, página 22",
+      "id": "ugr-rd534-051"
+    },
+    {
+      "text": "Según el texto, qué porcentaje mínimo de plazas se reservan para estudiantes con titulación universitaria oficial o equivalente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 por ciento"
+        },
+        {
+          "id": "B",
+          "text": "1 por ciento"
+        },
+        {
+          "id": "C",
+          "text": "3 por ciento"
+        },
+        {
+          "id": "D",
+          "text": "4 por ciento"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 43. Plazas reservadas a estudiantes con titulación universitaria o equivalente, página 22",
+      "id": "ugr-rd534-052"
+    },
+    {
+      "text": "¿Quién o quiénes resolverán las solicitudes de plazas presentadas por estudiantes con estudios universitarios oficiales españoles parciales que deseen ser admitidos en otra universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Rector o la Rectora de la universidad, de acuerdo con los criterios del Consejo de Gobierno de cada universidad"
+        },
+        {
+          "id": "B",
+          "text": "El Ministerio de Educación"
+        },
+        {
+          "id": "C",
+          "text": "El estudiante en cuestión"
+        },
+        {
+          "id": "D",
+          "text": "El rector de la universidad de destino"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 44. Cambio de universidad o de estudios universitarios oficiales españoles, página 22",
+      "id": "ugr-rd534-053"
+    },
+    {
+      "text": "¿Qué cantidad mínima de créditos ECTS se debe reconocer para que un estudiante pueda ser admitido en otra universidad sin participar en el procedimiento general de admisión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 44. Cambio de universidad o de estudios universitarios oficiales españoles, página 22",
+      "id": "ugr-rd534-054"
+    },
+    {
+      "text": "¿Cuál es el criterio para resolver las solicitudes de plaza de estudiantes con estudios universitarios extranjeros a los que se reconozca un mínimo de 30 créditos ECTS?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Según el expediente universitario."
+        },
+        {
+          "id": "B",
+          "text": "Según el número de asignaturas cursadas."
+        },
+        {
+          "id": "C",
+          "text": "Según el número de créditos totales."
+        },
+        {
+          "id": "D",
+          "text": "Según el número de años de estudios realizados."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 45. Admisión de estudiantes con estudios universitarios, página 23",
+      "id": "ugr-rd534-055"
+    },
+    {
+      "text": "¿Qué ocurre con las asignaturas reconocidas en estudiantes con estudios universitarios extranjeros que no tienen calificación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No se tienen en cuenta a los efectos de ponderación."
+        },
+        {
+          "id": "B",
+          "text": "Se tienen en cuenta a los efectos de ponderación."
+        },
+        {
+          "id": "C",
+          "text": "Se les asigna una calificación media."
+        },
+        {
+          "id": "D",
+          "text": "Se les asigna una calificación mínima."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 45. Admisión de estudiantes con estudios universitarios, página 23",
+      "id": "ugr-rd534-056"
+    },
+    {
+      "text": "¿Qué deben velar los órganos responsables de la realización de las pruebas de acceso a la universidad o los exámenes para mejorar la nota de admisión cuando estén en vigor medidas excepcionales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Por garantizar su realización en condiciones de seguridad."
+        },
+        {
+          "id": "B",
+          "text": "Por asegurar la asistencia de los alumnos a las pruebas."
+        },
+        {
+          "id": "C",
+          "text": "Por modificar las fechas de realización de las pruebas."
+        },
+        {
+          "id": "D",
+          "text": "Por adaptar el contenido de las pruebas a las circunstancias actuales."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional primera. Adaptación a situaciones excepcionales, página 23",
+      "id": "ugr-rd534-057"
+    },
+    {
+      "text": "¿Cuál es la elección que debe hacer el alumnado que ha obtenido varias modalidades de Bachillerato al momento de la inscripción en la prueba de acceso a la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Decidir cuál de las modalidades de Bachillerato harán valer para el cálculo de la calificación de acceso."
+        },
+        {
+          "id": "B",
+          "text": "Elegir la materia específica obligatoria de modalidad y la vía de la que deberán examinarse."
+        },
+        {
+          "id": "C",
+          "text": "Determinar la materia específica obligatoria de modalidad sin considerar la vía de examen."
+        },
+        {
+          "id": "D",
+          "text": "Decidir la materia específica obligatoria de modalidad y la materia específica de la que no deberán examinarse."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional segunda. Alumnado con varias modalidades de Bachillerato, página 23",
+      "id": "ugr-rd534-058"
+    },
+    {
+      "text": "¿Cuál de los siguientes títulos permite el acceso a las enseñanzas universitarias oficiales de Grado según el Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Título de Bachiller correspondiente a la ordenación del sistema educativo regulada por la Ley Orgánica 1/1990"
+        },
+        {
+          "id": "B",
+          "text": "Certificado acreditativo de haber superado el Curso Preuniversitario"
+        },
+        {
+          "id": "C",
+          "text": "Certificado acreditativo de haber superado el Curso de Orientación Universitaria"
+        },
+        {
+          "id": "D",
+          "text": "Certificado de finalización del Ciclo Formativo de Grado Superior"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional quinta. Alumnado procedente de ordenaciones educativas, página 24",
+      "id": "ugr-rd534-059"
+    },
+    {
+      "text": "¿Dónde realizará la prueba de acceso el alumnado que esté en posesión de títulos o certificados de ordenaciones educativas anteriores?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En el ámbito de gestión de la administración educativa en la que residan"
+        },
+        {
+          "id": "B",
+          "text": "En el ámbito de gestión de la administración educativa en la que finalizaron sus estudios"
+        },
+        {
+          "id": "C",
+          "text": "En el ámbito de gestión de la administración educativa en la que residan o en la que finalizaron sus estudios"
+        },
+        {
+          "id": "D",
+          "text": "En el ámbito de gestión de la administración educativa en la que estén matriculados actualmente"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional quinta. Alumnado procedente de ordenaciones educativas, página 24",
+      "id": "ugr-rd534-060"
+    },
+    {
+      "text": "¿Qué prueba deben realizar los estudiantes que hayan cursado las enseñanzas acogidas al acuerdo entre España y Francia para obtener la doble titulación de Bachiller y Baccalauréat si desean acceder a las enseñanzas universitarias de grado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prueba de acceso a la universidad sin realizar ejercicios de Historia de España y Lengua Extranjera II"
+        },
+        {
+          "id": "B",
+          "text": "Prueba de acceso a la universidad con ejercicios de Historia de España y Lengua Extranjera II"
+        },
+        {
+          "id": "C",
+          "text": "Prueba externa establecida en el artículo 7 del Real Decreto 102/2010"
+        },
+        {
+          "id": "D",
+          "text": "Prueba de acceso a la universidad sin realizar ejercicios de Historia de España y Lengua Extranjera II, pero con la nota obtenida en la prueba externa en las materias de Historia de España y de Francia y Lengua y Literatura Francesas"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Disposición adicional tercera. Alumnado de las enseñanzas acogidas al acuerdo entre el, página 24",
+      "id": "ugr-rd534-061"
+    },
+    {
+      "text": "¿Qué ocurre con los alumnos que no hayan superado la prueba externa o que, habiéndola superado, deseen mejorar su calificación de acceso a la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deben realizar la prueba regulada en el capítulo III de este real decreto"
+        },
+        {
+          "id": "B",
+          "text": "No necesitan realizar ninguna prueba adicional"
+        },
+        {
+          "id": "C",
+          "text": "Pueden optar por realizar la prueba de acceso a la universidad sin ejercicios de Historia de España y Lengua Extranjera II"
+        },
+        {
+          "id": "D",
+          "text": "Pueden utilizar el título de Baccalauréat para acceder a la universidad sin realizar ninguna prueba"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional tercera. Alumnado de las enseñanzas acogidas al acuerdo entre el, página 24",
+      "id": "ugr-rd534-062"
+    },
+    {
+      "text": "Según la disposición adicional novena del Real Decreto 534/2024, ¿qué plazas no se rigen por los cupos de reserva de los artículos 38 al 43 del mismo decreto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plazas para el ingreso en los centros docentes militares de formación"
+        },
+        {
+          "id": "B",
+          "text": "Plazas ofertadas para los Centros Universitarios de la Defensa"
+        },
+        {
+          "id": "C",
+          "text": "Plazas para la escala de oficiales de la Guardia Civil"
+        },
+        {
+          "id": "D",
+          "text": "Plazas para el ingreso en las escuelas de formación de la Administración Pública"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional novena. Admisión a las enseñanzas universitarias oficiales de, página 25",
+      "id": "ugr-rd534-063"
+    },
+    {
+      "text": "¿A qué órgano se refieren las menciones a las administraciones educativas en el Real Decreto 534/2024 cuando se trata de la UNED?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consejo de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "Ministerio de Ciencia, Innovación y Universidades"
+        },
+        {
+          "id": "C",
+          "text": "Ministerio de Educación"
+        },
+        {
+          "id": "D",
+          "text": "Consejo Social de la UNED"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional octava. Universidad Nacional de Educación a Distancia, página 25",
+      "id": "ugr-rd534-064"
+    },
+    {
+      "text": "¿Cuál es la validez de la calificación obtenida en la evaluación de Bachillerato para el acceso a la universidad según la normativa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Validez indefinida para el acceso a las enseñanzas universitarias oficiales de Grado."
+        },
+        {
+          "id": "B",
+          "text": "Validez por un periodo de tres años."
+        },
+        {
+          "id": "C",
+          "text": "Validez por un periodo de dos años."
+        },
+        {
+          "id": "D",
+          "text": "Validez por un periodo de un año."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional sexta. Alumnado con la prueba de acceso superada según, página 25",
+      "id": "ugr-rd534-065"
+    },
+    {
+      "text": "¿Qué opción tienen los estudiantes que deseen mejorar su calificación de acceso a la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Podrán presentarse a la prueba de acceso regulada en el capítulo III."
+        },
+        {
+          "id": "B",
+          "text": "Podrán presentarse a la prueba de acceso regulada en el capítulo II."
+        },
+        {
+          "id": "C",
+          "text": "Podrán presentarse a la prueba de acceso regulada en el capítulo IV."
+        },
+        {
+          "id": "D",
+          "text": "Podrán presentarse a la prueba de acceso regulada en el capítulo V."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional sexta. Alumnado con la prueba de acceso superada según, página 25",
+      "id": "ugr-rd534-066"
+    },
+    {
+      "text": "¿A qué títulos se extienden los reconocimientos de acceso y admisión otorgados en este real decreto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Títulos de Grado en Enseñanzas Artísticas Superiores"
+        },
+        {
+          "id": "B",
+          "text": "Títulos de Grado en Ciencias Sociales"
+        },
+        {
+          "id": "C",
+          "text": "Títulos de Grado en Ciencias Empresariales"
+        },
+        {
+          "id": "D",
+          "text": "Títulos de Grado en Ciencias de la Salud"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional séptima. Título de Grado en Enseñanzas Artísticas Superiores, página 25",
+      "id": "ugr-rd534-067"
+    },
+    {
+      "text": "¿Cuál de los siguientes requisitos adicionales puede exigirse para cursar estudios de Grado en el Centro Universitario de la Guardia Civil?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pertenencia a una escala concreta de la Guardia Civil"
+        },
+        {
+          "id": "B",
+          "text": "Titulación universitaria previa"
+        },
+        {
+          "id": "C",
+          "text": "Experiencia laboral en el sector público"
+        },
+        {
+          "id": "D",
+          "text": "Certificado de idiomas extranjeros"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional décima. Admisión a las enseñanzas universitarias oficiales de, página 26",
+      "id": "ugr-rd534-068"
+    },
+    {
+      "text": "Según el Real Decreto, ¿qué no se aplicará al total de plazas ofertadas para el Centro Universitario de Formación de la Policía Nacional?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los cupos de reserva de los artículos 38 al 43"
+        },
+        {
+          "id": "B",
+          "text": "Las normas de admisión general del sistema universitario"
+        },
+        {
+          "id": "C",
+          "text": "Los requisitos específicos de la Policía Nacional"
+        },
+        {
+          "id": "D",
+          "text": "Las particularidades establecidas en el Real Decreto"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional décima. Admisión a las enseñanzas universitarias oficiales de, página 26",
+      "id": "ugr-rd534-069"
+    },
+    {
+      "text": "Según el artículo 1 del Real Decreto 534/2024, para el curso 2023-2024, qué normativa seguirá siendo de aplicación en las pruebas de acceso a la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Real Decreto 310/2016"
+        },
+        {
+          "id": "B",
+          "text": "Real Decreto 412/2014"
+        },
+        {
+          "id": "C",
+          "text": "Real Decreto 534/2024"
+        },
+        {
+          "id": "D",
+          "text": "Real Decreto 310/2023"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición transitoria única. Transitoriedad normativa, página 26",
+      "id": "ugr-rd534-070"
+    },
+    {
+      "text": "Según el artículo 1 del Real Decreto 534/2024, para el curso 2024-2025, qué normativa seguirá siendo de aplicación en los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Real Decreto 310/2016"
+        },
+        {
+          "id": "B",
+          "text": "Real Decreto 412/2014"
+        },
+        {
+          "id": "C",
+          "text": "Real Decreto 534/2024"
+        },
+        {
+          "id": "D",
+          "text": "Real Decreto 412/2013"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria única. Transitoriedad normativa, página 26",
+      "id": "ugr-rd534-071"
+    },
+    {
+      "text": "¿Cuál de las siguientes normas es derogada por el Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Real Decreto 310/2016, de 29 de julio"
+        },
+        {
+          "id": "B",
+          "text": "Real Decreto 412/2014, de 6 de junio"
+        },
+        {
+          "id": "C",
+          "text": "Real Decreto 535/2024, de 29 de julio"
+        },
+        {
+          "id": "D",
+          "text": "Real Decreto 310/2015, de 29 de julio"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición derogatoria única. Derogación normativa, página 27",
+      "id": "ugr-rd534-072"
+    },
+    {
+      "text": "¿Qué tipo de evaluación específica debe realizarse en español para obtener el título de Bachiller al cursar el baccalauréat français international section espagnole?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evaluación específica de Profundización cultural y lingüística"
+        },
+        {
+          "id": "B",
+          "text": "Evaluación específica de Geografía e Historia"
+        },
+        {
+          "id": "C",
+          "text": "Evaluación específica de Lengua francesa"
+        },
+        {
+          "id": "D",
+          "text": "Evaluación específica de Matemáticas"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición final primera. Modificación del Real Decreto 102/2010, de 5 de febrero, por el, página 27",
+      "id": "ugr-rd534-073"
+    },
+    {
+      "text": "¿Cuál es la competencia atribuida al Estado para regular las normas básicas para el desarrollo del artículo 27 de la Constitución?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El desarrollo de las leyes estatutarias de autonomía."
+        },
+        {
+          "id": "B",
+          "text": "La regulación de las normas básicas para el desarrollo del artículo 27 de la Constitución."
+        },
+        {
+          "id": "C",
+          "text": "La creación de leyes orgánicas para la regulación de las enseñanzas de Grado."
+        },
+        {
+          "id": "D",
+          "text": "La emisión de decretos legales para la reforma del sistema educativo."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final segunda. Título competencial, página 27",
+      "id": "ugr-rd534-074"
+    },
+    {
+      "text": "¿A qué ministerios se les faculta para dictar las disposiciones necesarias para el desarrollo y ejecución del Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ministerio de Educación, Formación Profesional y Deportes y Ministerio de Ciencia e Innovación"
+        },
+        {
+          "id": "B",
+          "text": "Ministerio de Educación, Formación Profesional y Deportes y Ministerio de Ciencia, Innovación y Universidades"
+        },
+        {
+          "id": "C",
+          "text": "Ministerio de Educación, Formación Profesional y Deportes y Ministerio de Ciencia y Tecnología"
+        },
+        {
+          "id": "D",
+          "text": "Ministerio de Educación, Formación Profesional y Deportes y Ministerio de Ciencia, Innovación y Tecnología"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final tercera. Habilitación para el desarrollo y ejecución, página 27",
+      "id": "ugr-rd534-075"
+    },
+    {
+      "text": "¿A partir de qué curso académico se aplicará el Real Decreto 534/2024 para las pruebas de acceso a la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2023-2024"
+        },
+        {
+          "id": "B",
+          "text": "2024-2025"
+        },
+        {
+          "id": "C",
+          "text": "2025-2026"
+        },
+        {
+          "id": "D",
+          "text": "2026-2027"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final cuarta. Calendario de implantación, página 28",
+      "id": "ugr-rd534-076"
+    },
+    {
+      "text": "¿Cuándo entrará en vigor el Real Decreto 534/2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al día siguiente de su publicación en el Boletín Oficial del Estado"
+        },
+        {
+          "id": "B",
+          "text": "Al mes siguiente de su publicación en el Boletín Oficial del Estado"
+        },
+        {
+          "id": "C",
+          "text": "Al día de su publicación en el Boletín Oficial del Estado"
+        },
+        {
+          "id": "D",
+          "text": "Al año siguiente de su publicación en el Boletín Oficial del Estado"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición final quinta. Entrada en vigor, página 28",
+      "id": "ugr-rd534-077"
+    }
+  ]
+}

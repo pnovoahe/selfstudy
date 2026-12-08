@@ -63,7 +63,8 @@ export function parseBank(value: unknown): Bank {
     }
 
     const choices: Choice[] = LETTERS.map((letter) => ({ id: letter, text: options.get(letter)! }));
-    return { id, text: item.text.trim(), options: choices, correct: item.correct };
+    const feedback = typeof item.feedback === "string" && item.feedback.trim() ? item.feedback.trim() : undefined;
+    return { id, text: item.text.trim(), options: choices, correct: item.correct, feedback };
   });
 
   return {
@@ -74,10 +75,25 @@ export function parseBank(value: unknown): Bank {
   };
 }
 
-export const builtinBank = parseBank(rawBank);
+const ugrModules = import.meta.glob("../data/ugr-*.json", {
+  eager: true,
+  import: "default",
+}) as Record<string, unknown>;
+
+const ugrBanks = Object.keys(ugrModules)
+  .sort()
+  .map((path) => parseBank(ugrModules[path]));
+
+export const builtinBanks: Bank[] = [parseBank(rawBank), ...ugrBanks];
+export const builtinBank = builtinBanks[0];
+
+export function isBuiltinBank(id: string): boolean {
+  return builtinBanks.some((bank) => bank.id === id);
+}
 
 export function banksIn(store: Store): Bank[] {
-  return [builtinBank, ...store.importedBanks];
+  const imported = store.importedBanks.filter((bank) => !isBuiltinBank(bank.id));
+  return [...builtinBanks, ...imported];
 }
 
 export function findBank(store: Store, id: string): Bank | null {

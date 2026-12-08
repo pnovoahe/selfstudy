@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-export type IconName = "home" | "book" | "list" | "chart" | "refresh" | "sun" | "moon";
+export type IconName = "home" | "book" | "list" | "chart" | "refresh" | "sun" | "moon" | "clock" | "check";
 
 const paths: Record<IconName, ReactNode> = {
   home: (
@@ -54,7 +54,27 @@ const paths: Record<IconName, ReactNode> = {
     </>
   ),
   moon: <path d="M16.5 14.5A6.5 6.5 0 0 1 9.2 5.2 6.5 6.5 0 1 0 16.5 14.5z" />,
+  clock: (
+    <>
+      <circle cx="12" cy="12" r="8" />
+      <path d="M12 8v4.5l3 2" />
+    </>
+  ),
+  check: (
+    <>
+      <circle cx="12" cy="12" r="8" />
+      <path d="m8.5 12.2 2.4 2.4 4.6-5" />
+    </>
+  ),
 };
+
+export function ExamBadge({ status }: { status: "pending" | "done" }) {
+  return (
+    <span className={`exam-mark ${status}`}>
+      <Icon name={status === "done" ? "check" : "clock"} />
+    </span>
+  );
+}
 
 export function Icon({ name }: { name: IconName }) {
   return (

@@ -1,3 +1,7 @@
 node_modules
 dist
 .DS_Store
+scripts/.venv
+scripts/.cache
+scripts/__pycache__
+data/.ugr-progress

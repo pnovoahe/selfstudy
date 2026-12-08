@@ -1,0 +1,1735 @@
+{
+  "id": "ugr-ppto",
+  "title": "Presupuesto de la Universidad de Granada 2026",
+  "source": "TEMA 12.pdf",
+  "questions": [
+    {
+      "text": "Según el texto, cuál es el máximo de euros que se autorizará a la Universidad de Granada para gastos de personal en 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "386.392.726 euros"
+        },
+        {
+          "id": "B",
+          "text": "409 millones de euros"
+        },
+        {
+          "id": "C",
+          "text": "426.766.346 euros"
+        },
+        {
+          "id": "D",
+          "text": "389 millones de euros"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Apartado 1.5. CAPÍTULO I DEL PRESUPUESTO PARA 2026, página 30",
+      "id": "ugr-ppto-001"
+    },
+    {
+      "text": "¿Cuál es el procedimiento necesario para modificar las Bases en caso de adaptación a la normativa vigente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Resolución emitida por el gerente"
+        },
+        {
+          "id": "B",
+          "text": "Votación del consejo universitario"
+        },
+        {
+          "id": "C",
+          "text": "Aprobación por el tribunal de oposición"
+        },
+        {
+          "id": "D",
+          "text": "Acuerdo del rectorado"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional tercera. Modificación de las presentes Bases, página 126",
+      "id": "ugr-ppto-002"
+    },
+    {
+      "text": "¿Según la disposición adicional quinta del presupuesto de la Universidad de Granada 2026, qué artículo no será de aplicación al Consejo Social?",
+      "options": [
+        {
+          "id": "A",
+          "text": "artículo 28"
+        },
+        {
+          "id": "B",
+          "text": "artículo 32.5"
+        },
+        {
+          "id": "C",
+          "text": "artículo 28 y 32.5"
+        },
+        {
+          "id": "D",
+          "text": "artículo 27 y 31.5"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional quinta. Consejo Social, página 127",
+      "id": "ugr-ppto-003"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para utilizar los recursos liberados de proyectos internacionales, contratos de transferencia y cátedras?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hasta el final del año en que concluyen los proyectos"
+        },
+        {
+          "id": "B",
+          "text": "Hasta el final del año siguiente a su conclusión"
+        },
+        {
+          "id": "C",
+          "text": "Durante los dos años posteriores a la recepción del último ingreso"
+        },
+        {
+          "id": "D",
+          "text": "Durante el año en que se recibe el último ingreso"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional sexta. Utilización de recursos liberados de proyectos internacionales, contratos de transferencia, página 127",
+      "id": "ugr-ppto-004"
+    },
+    {
+      "text": "¿Cuándo se remitirá al Consejo Social la liquidación provisional del presupuesto de 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Durante la primera quincena del mes de marzo de 2027"
+        },
+        {
+          "id": "B",
+          "text": "Durante la primera quincena del mes de abril de 2027"
+        },
+        {
+          "id": "C",
+          "text": "Durante la primera quincena del mes de febrero de 2027"
+        },
+        {
+          "id": "D",
+          "text": "Durante la primera quincena del mes de mayo de 2027"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional séptima. Remisión al Consejo Social de la liquidación provisional del presupuesto 2026 y del, página 127",
+      "id": "ugr-ppto-005"
+    },
+    {
+      "text": "¿Qué consecuencia tiene la aprobación de estas Bases para los reglamentos o resoluciones anteriores que contravengan a ellas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quedan modificados para adaptarse a las nuevas Bases."
+        },
+        {
+          "id": "B",
+          "text": "Quedan derogados."
+        },
+        {
+          "id": "C",
+          "text": "Se mantienen sin cambios."
+        },
+        {
+          "id": "D",
+          "text": "Se someten a un proceso de revisión judicial."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición derogatoria única. Derogación normativa, página 128",
+      "id": "ugr-ppto-006"
+    },
+    {
+      "text": "¿Cuál es la vigencia de las Bases de ejecución del Presupuesto del ejercicio 2026 de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La misma que la fijada para el Presupuesto del ejercicio 2025"
+        },
+        {
+          "id": "B",
+          "text": "La misma que la fijada para el Presupuesto del ejercicio 2026"
+        },
+        {
+          "id": "C",
+          "text": "La misma que la fijada para el Presupuesto del ejercicio 2027"
+        },
+        {
+          "id": "D",
+          "text": "La misma que la fijada para el Presupuesto del ejercicio 2024"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final única. Vigencia de las Bases de ejecución, página 129",
+      "id": "ugr-ppto-007"
+    },
+    {
+      "text": "¿Qué deberán realizar las unidades gestoras y las cajas pagadoras según la normativa vigente en cada caso para el impuesto correspondiente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Efectuar las deducciones del IRPF o IRNR"
+        },
+        {
+          "id": "B",
+          "text": "Efectuar las retenciones a efectos del IRPF o IRNR"
+        },
+        {
+          "id": "C",
+          "text": "Efectuar las exenciones del IRPF o IRNR"
+        },
+        {
+          "id": "D",
+          "text": "Efectuar las bonificaciones del IRPF o IRNR"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional primera. : Aplicación de la Normativa sobre IRPF o IRNR, página 256",
+      "id": "ugr-ppto-008"
+    },
+    {
+      "text": "¿Según el texto, en qué se basan las liquidaciones de gastos de dietas de los proyectos del Plan Nacional I+D+I del Ministerio de Economía y Competitividad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En los importes establecidos para el grupo 1 del Real Decreto 462/2002"
+        },
+        {
+          "id": "B",
+          "text": "En los importes establecidos para el grupo 2 del Real Decreto 462/2002"
+        },
+        {
+          "id": "C",
+          "text": "En las cuantías recogidas en el Decreto núm. 54/1989 de la Consejería de Hacienda y Planificación"
+        },
+        {
+          "id": "D",
+          "text": "En las normas específicas de la Universidad de Granada"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional segunda. : Indemnizaciones por razón de servicio que se rijan por normas específicas, derivadas, página 256",
+      "id": "ugr-ppto-009"
+    },
+    {
+      "text": "¿Qué elementos conforman el patrimonio de la Universidad de Granada según el artículo 1 del presupuesto de 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sólo los bienes y derechos de la UGR"
+        },
+        {
+          "id": "B",
+          "text": "Los bienes, derechos y obligaciones de la UGR y los rendimientos de estos"
+        },
+        {
+          "id": "C",
+          "text": "Sólo los rendimientos de los bienes y derechos de la UGR"
+        },
+        {
+          "id": "D",
+          "text": "Sólo las obligaciones de la UGR"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 1. Concepto de patrimonio, página 267",
+      "id": "ugr-ppto-010"
+    },
+    {
+      "text": "Según el artículo 1 del presupuesto de 2026, ¿qué sucede con las donaciones recibidas por la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se incorporan al patrimonio de la UGR sin excepciones"
+        },
+        {
+          "id": "B",
+          "text": "Se incorporan al patrimonio de la UGR, salvo que deban adscribirse a otras entidades por convenio"
+        },
+        {
+          "id": "C",
+          "text": "Se destinan a proyectos de investigación sin adscribirse al patrimonio"
+        },
+        {
+          "id": "D",
+          "text": "Se utilizan para financiar proyectos de la UGR sin adscripción al patrimonio"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 1. Concepto de patrimonio, página 267",
+      "id": "ugr-ppto-011"
+    },
+    {
+      "text": "Según el texto, qué tipo de bienes son considerados inalienables, imprescriptibles e inembargables?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bienes de dominio privado"
+        },
+        {
+          "id": "B",
+          "text": "Bienes de dominio privado que no están destinados al uso o servicio público"
+        },
+        {
+          "id": "C",
+          "text": "Bienes de dominio público"
+        },
+        {
+          "id": "D",
+          "text": "Bienes que pertenecen a la Universidad y no están destinados al uso o servicio público universitario"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 2. Composición del patrimonio, página 267",
+      "id": "ugr-ppto-012"
+    },
+    {
+      "text": "Según el texto, qué tipo de bienes son considerados bienes de dominio privado de la Universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bienes que pertenecen a la Universidad y están destinados al uso o servicio público"
+        },
+        {
+          "id": "B",
+          "text": "Bienes que pertenecen a la Universidad y no están destinados al uso o servicio público"
+        },
+        {
+          "id": "C",
+          "text": "Bienes que pertenecen a la Universidad y están destinados al uso o servicio público universitario"
+        },
+        {
+          "id": "D",
+          "text": "Bienes que pertenecen a la Universidad y están destinados al uso o servicio público universitario y a sus fines y funciones"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 2. Composición del patrimonio, página 267",
+      "id": "ugr-ppto-013"
+    },
+    {
+      "text": "Según el texto, cuál es el resultado legal cuando un bien de dominio público deja de estar destinado a un uso o servicio público determinado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasa a ser de propiedad privada"
+        },
+        {
+          "id": "B",
+          "text": "Pasa a ser de dominio privado"
+        },
+        {
+          "id": "C",
+          "text": "Pasa a ser de propiedad comunitaria"
+        },
+        {
+          "id": "D",
+          "text": "Pasa a ser de dominio público"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 4. Desafectación de bienes y derechos, página 268",
+      "id": "ugr-ppto-014"
+    },
+    {
+      "text": "¿Quién debe tomar la decisión de desafectación de bienes de dominio público según el artículo 5 del presupuesto de la Universidad de Granada 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Rector"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno"
+        },
+        {
+          "id": "C",
+          "text": "El Consejo Social"
+        },
+        {
+          "id": "D",
+          "text": "El Vicerrectorado"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 5. Atribución de competencias para la desafectación de bienes de dominio público, página 268",
+      "id": "ugr-ppto-015"
+    },
+    {
+      "text": "¿Cuál de las siguientes características se aplica a los bienes de dominio privado según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Son inalienables y no prescriptibles"
+        },
+        {
+          "id": "B",
+          "text": "Son prescritibles pero no inembargables"
+        },
+        {
+          "id": "C",
+          "text": "Son inembargables pero no prescriptibles"
+        },
+        {
+          "id": "D",
+          "text": "Son prescritibles e inembargables"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 6. Características, página 269",
+      "id": "ugr-ppto-016"
+    },
+    {
+      "text": "¿Quién promoverá la realización de las inscripciones y anotaciones registrales obligatorias y aquellas que favorezcan los intereses generales de la Universidad de acuerdo con el artículo 7 del presupuesto de la Universidad de Granada 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El rector"
+        },
+        {
+          "id": "B",
+          "text": "El gerente"
+        },
+        {
+          "id": "C",
+          "text": "El decano"
+        },
+        {
+          "id": "D",
+          "text": "El vicerrector"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 7. Inscripción en Registros públicos, página 269",
+      "id": "ugr-ppto-017"
+    },
+    {
+      "text": "¿Quién o quiénes tienen la competencia para realizar los actos de disposición de los bienes patrimoniales inmuebles y muebles cuyo valor exceda del uno por ciento del presupuesto de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El rector"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno"
+        },
+        {
+          "id": "C",
+          "text": "El Consejo Social"
+        },
+        {
+          "id": "D",
+          "text": "El Vicerrectorado de Patrimonio"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 8. Actos de disposición de los bienes patrimoniales, página 269",
+      "id": "ugr-ppto-018"
+    },
+    {
+      "text": "¿Cuál es la modalidad de adquisición de bienes y derechos por la UGR mediante la transferencia de titularidad desde el Estado o la Comunidad Autónoma?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Por negocio jurídico"
+        },
+        {
+          "id": "B",
+          "text": "Por expropiación"
+        },
+        {
+          "id": "C",
+          "text": "Por traspaso de la titularidad"
+        },
+        {
+          "id": "D",
+          "text": "Por donación"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 9. Formas de adquisición, página 269",
+      "id": "ugr-ppto-019"
+    },
+    {
+      "text": "¿Qué debe hacerse al gerente respecto a toda adquisición de bienes y derechos que deba tomarse razón en el Inventario General de Bienes y Derechos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pedir autorización"
+        },
+        {
+          "id": "B",
+          "text": "Informar"
+        },
+        {
+          "id": "C",
+          "text": "Solicitar presupuesto"
+        },
+        {
+          "id": "D",
+          "text": "Realizar un informe técnico"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 9. Formas de adquisición, página 269",
+      "id": "ugr-ppto-020"
+    },
+    {
+      "text": "Según el texto, cuál es el plazo mínimo para la presentación de ofertas en un anuncio de licitación pública?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menos de 15 días"
+        },
+        {
+          "id": "B",
+          "text": "15 días"
+        },
+        {
+          "id": "C",
+          "text": "2 meses"
+        },
+        {
+          "id": "D",
+          "text": "3 meses"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 10. Adquisición a título oneroso, página 270",
+      "id": "ugr-ppto-021"
+    },
+    {
+      "text": "Cuál es la competencia para la adjudicación en el procedimiento de adquisición de inmuebles en el marco de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Unidad Técnica de Construcción"
+        },
+        {
+          "id": "B",
+          "text": "El rector"
+        },
+        {
+          "id": "C",
+          "text": "La Mesa de adjudicación"
+        },
+        {
+          "id": "D",
+          "text": "El Servicio Jurídico de la Universidad"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 10. Adquisición a título oneroso, página 270",
+      "id": "ugr-ppto-022"
+    },
+    {
+      "text": "¿Quién debe aceptar la adquisición de bienes inmuebles por herencia, legado o donación a favor de la UGR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El rector"
+        },
+        {
+          "id": "B",
+          "text": "El consejero de gobierno"
+        },
+        {
+          "id": "C",
+          "text": "El decano"
+        },
+        {
+          "id": "D",
+          "text": "El vicerrector"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 11. Adquisición a título lucrativo, página 271",
+      "id": "ugr-ppto-023"
+    },
+    {
+      "text": "¿Quién gestionará las adquisiciones centralizadas de bienes muebles patrimoniales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El gerente de la Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "El Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "C",
+          "text": "El rector de la Universidad de Granada"
+        },
+        {
+          "id": "D",
+          "text": "El Departamento de Adquisiciones de la Universidad de Granada"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 13. Adquisición de bienes muebles patrimoniales, página 271",
+      "id": "ugr-ppto-024"
+    },
+    {
+      "text": "¿Quién es el responsable de la formalización de los contratos de arrendamiento de bienes inmuebles patrimoniales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El vicerrector"
+        },
+        {
+          "id": "B",
+          "text": "El decano"
+        },
+        {
+          "id": "C",
+          "text": "El rector"
+        },
+        {
+          "id": "D",
+          "text": "El consejero"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 14. Arrendamientos de bienes inmuebles patrimoniales, página 272",
+      "id": "ugr-ppto-025"
+    },
+    {
+      "text": "¿Cuál de las siguientes opciones define correctamente la depuración de la situación jurídica de los bienes inmuebles patrimoniales según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La realización del deslinde del inmueble."
+        },
+        {
+          "id": "B",
+          "text": "La recuperación de oficio del inmueble."
+        },
+        {
+          "id": "C",
+          "text": "La inscripción en el Registro de la Propiedad si ya no lo estuviere."
+        },
+        {
+          "id": "D",
+          "text": "La acción jurídica necesaria para la clarificación del inmueble."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 15. Previa depuración de la situación física y jurídica, página 272",
+      "id": "ugr-ppto-026"
+    },
+    {
+      "text": "Según el texto, qué tipo de adquiriente permite la adjudicación directa de un inmueble patrimonial de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una entidad sin \"único\" únimo de lucro"
+        },
+        {
+          "id": "B",
+          "text": "Una Administración Pública"
+        },
+        {
+          "id": "C",
+          "text": "Una entidad sin únimo de lucro"
+        },
+        {
+          "id": "D",
+          "text": "Una entidad con únimo de lucro"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 16. Procedimiento, página 272",
+      "id": "ugr-ppto-027"
+    },
+    {
+      "text": "Según el texto, qué debe incluirse en el expediente de enajenación de un inmueble patrimonial de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El acuerdo de alienabilidad"
+        },
+        {
+          "id": "B",
+          "text": "El acuerdo de iniciación del expediente"
+        },
+        {
+          "id": "C",
+          "text": "La tasación pericial"
+        },
+        {
+          "id": "D",
+          "text": "Todos los anteriores"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 16. Procedimiento, página 272",
+      "id": "ugr-ppto-028"
+    },
+    {
+      "text": "Según el texto, cuál es el mínimo valor en el momento de la tasación para la venta que debe tener un bien para considerarlo obsoleto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menor al 20 por ciento del valor de adquisición"
+        },
+        {
+          "id": "B",
+          "text": "Menor al 25 por ciento del valor de adquisición"
+        },
+        {
+          "id": "C",
+          "text": "Menor al 30 por ciento del valor de adquisición"
+        },
+        {
+          "id": "D",
+          "text": "Menor al 35 por ciento del valor de adquisición"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 17. Enajenación de bienes muebles patrimoniales, página 275",
+      "id": "ugr-ppto-029"
+    },
+    {
+      "text": "Cuál es el valor unitario máximo para la enajenación directa de bienes muebles obsoletos o deteriorados por el uso, según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menos de 10.000,00 €"
+        },
+        {
+          "id": "B",
+          "text": "Menos de 12.000,00 €"
+        },
+        {
+          "id": "C",
+          "text": "Menos de 15.000,00 €"
+        },
+        {
+          "id": "D",
+          "text": "Menos de 18.000,00 €"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 17. Enajenación de bienes muebles patrimoniales, página 275",
+      "id": "ugr-ppto-030"
+    },
+    {
+      "text": "¿Cuál es el límite del porcentaje de diferencia de valor entre los bienes y derechos en una permuta según el artículo 18 del presupuesto de la Universidad de Granada 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 por ciento"
+        },
+        {
+          "id": "B",
+          "text": "40 por ciento"
+        },
+        {
+          "id": "C",
+          "text": "50 por ciento"
+        },
+        {
+          "id": "D",
+          "text": "70 por ciento"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 18. Permuta de bienes, página 275",
+      "id": "ugr-ppto-031"
+    },
+    {
+      "text": "¿Cuándo podrán ser cedidos gratuitamente los bienes muebles patrimoniales según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando no se juzgue previsible su utilización o cuando no sea posible venderlos o permutarlos"
+        },
+        {
+          "id": "B",
+          "text": "Cuando se consideren obsoletos o deteriorados por el uso"
+        },
+        {
+          "id": "C",
+          "text": "Cuando la Universidad decida que ya no son necesarios"
+        },
+        {
+          "id": "D",
+          "text": "Cuando se produzca un incumplimiento grave del cesionario"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 19. Cesión gratuita de bienes muebles patrimoniales, página 275",
+      "id": "ugr-ppto-032"
+    },
+    {
+      "text": "¿Qué incluirá el acuerdo de cesión de bienes muebles patrimoniales según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El fin o actividad a la que se destinará el bien cedido"
+        },
+        {
+          "id": "B",
+          "text": "El plazo por el que se acuerda la cesión"
+        },
+        {
+          "id": "C",
+          "text": "Ambas opciones anteriores"
+        },
+        {
+          "id": "D",
+          "text": "El precio de cesión del bien mueble patrimonial"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 19. Cesión gratuita de bienes muebles patrimoniales, página 275",
+      "id": "ugr-ppto-033"
+    },
+    {
+      "text": "¿Quién es responsable de la gestión, mantenimiento y actualización del Inventario General de Bienes y Derechos de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El gerente de la Universidad"
+        },
+        {
+          "id": "B",
+          "text": "El Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "C",
+          "text": "El rector de la Universidad"
+        },
+        {
+          "id": "D",
+          "text": "El consejo de administración de la Universidad"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 20. Inventario General de Bienes y Derechos de la Universidad, página 276",
+      "id": "ugr-ppto-034"
+    },
+    {
+      "text": "¿Qué tipo de bienes se incluyen en el Inventario General de Bienes y Derechos de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sólo los bienes propios adquiridos por compra"
+        },
+        {
+          "id": "B",
+          "text": "Todos los bienes y derechos constitutivos y representativos del patrimonio de la Universidad"
+        },
+        {
+          "id": "C",
+          "text": "Sólo los bienes que se utilicen durante más de un año"
+        },
+        {
+          "id": "D",
+          "text": "Sólo los bienes demaniales y patrimoniales"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 20. Inventario General de Bienes y Derechos de la Universidad, página 276",
+      "id": "ugr-ppto-035"
+    },
+    {
+      "text": "¿Qué entidad es responsable de recabar la colaboración necesaria para actualizar el Inventario General de Bienes y Derechos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El gerente a través del Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "B",
+          "text": "El rector a través del Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "C",
+          "text": "El gerente a través del Departamento de Recursos Humanos"
+        },
+        {
+          "id": "D",
+          "text": "El rector a través del Departamento de Recursos Humanos"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 21. Colaboración de los Departamentos, Centros y Servicios, página 277",
+      "id": "ugr-ppto-036"
+    },
+    {
+      "text": "¿Qué tipo de inventario deben realizar los Entes con personalidad jurídica y régimen de derecho privado dependientes de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un inventario de bienes con estructura y criterios propios de cada entidad."
+        },
+        {
+          "id": "B",
+          "text": "Un inventario de bienes con la misma estructura y criterios del Inventario General de Bienes y Derechos de la Universidad."
+        },
+        {
+          "id": "C",
+          "text": "Un inventario de bienes con estructura y criterios distintos al Inventario General de Bienes y Derechos de la Universidad."
+        },
+        {
+          "id": "D",
+          "text": "Un inventario de bienes con estructura y criterios propios de la administración pública."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 22. Inventario de los Entes con personalidad jurídica y régimen de derecho privado dependientes de la, página 277",
+      "id": "ugr-ppto-037"
+    },
+    {
+      "text": "¿Qué características deben cumplir los bienes inmateriales y derechos para ser incluidos en el inmovilizado intangible de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Permanencia en el tiempo y utilización en la producción de bienes y servicios públicos."
+        },
+        {
+          "id": "B",
+          "text": "Permanencia en el tiempo, utilización en la producción de bienes y servicios públicos y valoración económica."
+        },
+        {
+          "id": "C",
+          "text": "Permanencia en el tiempo, utilización en la producción de bienes y servicios públicos, valoración económica y ser una fuente de recursos de la Universidad."
+        },
+        {
+          "id": "D",
+          "text": "Utilización en la producción de bienes y servicios públicos, valoración económica y ser una fuente de recursos de la Universidad."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 23. Concepto, página 277",
+      "id": "ugr-ppto-038"
+    },
+    {
+      "text": "¿Cuál de las siguientes subcuentas se incluye dentro de la cuenta 2.0.3. Propiedad industrial e intelectual?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2.0.3.0. Patentes"
+        },
+        {
+          "id": "B",
+          "text": "2.0.3.1. Patentes"
+        },
+        {
+          "id": "C",
+          "text": "2.0.6.0. Aplicaciones informáticas"
+        },
+        {
+          "id": "D",
+          "text": "2.0.6.1. Programas informáticos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 24. Cuentas de inmovilizado intangible, página 277",
+      "id": "ugr-ppto-039"
+    },
+    {
+      "text": "¿Qué elementos patrimoniales tangibles incluye el inmovilizado material de la Universidad de Granada según el presupuesto 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elementos tangibles, muebles e inmuebles destinados a la venta."
+        },
+        {
+          "id": "B",
+          "text": "Elementos tangibles, muebles e inmuebles destinados a la investigación."
+        },
+        {
+          "id": "C",
+          "text": "Elementos tangibles, muebles e inmuebles utilizados continuadamente para la producción de bienes y servicios o propósitos administrativos."
+        },
+        {
+          "id": "D",
+          "text": "Elementos tangibles, muebles e inmuebles utilizados esporádicamente para la producción de bienes y servicios."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 25. Concepto, página 278",
+      "id": "ugr-ppto-040"
+    },
+    {
+      "text": "¿Cuál de las siguientes subcuentas incluye los elementos patrimoniales muebles o inmuebles de interés artístico, histórico, etc. de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2.1.3.1. Bienes del Patrimonio Histórico, Artístico y Cultural. Bienes Inmuebles."
+        },
+        {
+          "id": "B",
+          "text": "2.1.3.2. Bienes del Patrimonio Histórico, Artístico y Cultural. Bienes Muebles."
+        },
+        {
+          "id": "C",
+          "text": "2.1.3.0. Bienes del Patrimonio Histórico, Artístico y Cultural."
+        },
+        {
+          "id": "D",
+          "text": "2.1.3. Bienes del Patrimonio Histórico."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 26. Cuentas de inmovilizado material, página 278",
+      "id": "ugr-ppto-041"
+    },
+    {
+      "text": "¿Cuál es el primer proceso mencionado en la sección de gestión del Inventario de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alta de bienes"
+        },
+        {
+          "id": "B",
+          "text": "Modificaciones"
+        },
+        {
+          "id": "C",
+          "text": "Baja de bienes"
+        },
+        {
+          "id": "D",
+          "text": "Revisión de bienes"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 27. Procesos, página 282",
+      "id": "ugr-ppto-042"
+    },
+    {
+      "text": "¿Qué proceso implica la introducción de un bien al inventario de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La baja del bien del inventario"
+        },
+        {
+          "id": "B",
+          "text": "La modificación de los datos económicos del bien"
+        },
+        {
+          "id": "C",
+          "text": "La incorporación del bien al inventario con todos los datos de identificación"
+        },
+        {
+          "id": "D",
+          "text": "La actualización de la ubicación geográfica del bien"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 28. Concepto, página 282",
+      "id": "ugr-ppto-043"
+    },
+    {
+      "text": "Según el texto, ¿qué tipo de aplicaciones informáticas se consideran inventariables?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las adquiridas en propiedad y las bajo licencia con renovación superior al año y valor igual o superior al establecido."
+        },
+        {
+          "id": "B",
+          "text": "Las adquiridas bajo licencia con renovación anual."
+        },
+        {
+          "id": "C",
+          "text": "Las adquiridas en propiedad con valor inferior al establecido."
+        },
+        {
+          "id": "D",
+          "text": "Las adquiridas como actualizaciones o revisiones anuales."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 29. Bienes inventariables, página 283",
+      "id": "ugr-ppto-044"
+    },
+    {
+      "text": "Según el texto, qué procedimiento se incluye en el Artículo 30 para la alta en Inventario de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adquisición por venta"
+        },
+        {
+          "id": "B",
+          "text": "Adquisición por donación"
+        },
+        {
+          "id": "C",
+          "text": "Adquisición por subasta"
+        },
+        {
+          "id": "D",
+          "text": "Adquisición por cesión"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 30. Procedimientos de alta en Inventario, página 284",
+      "id": "ugr-ppto-045"
+    },
+    {
+      "text": "Cuándo debe cumplimentar la ficha de inventario en el Programa Universitas XXI Económico la Unidad Administrativa responsable del Gasto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando el bien es adquirido por el Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "B",
+          "text": "Cuando el bien es un material homologado"
+        },
+        {
+          "id": "C",
+          "text": "Cuando el bien tiene un importe igual o superior a 15.000,00 euros"
+        },
+        {
+          "id": "D",
+          "text": "Cuando la Unidad Administrativa recibe el bien y tramita el Justificante de Gasto"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 31. Adquisición por compra, página 284",
+      "id": "ugr-ppto-046"
+    },
+    {
+      "text": "En qué caso se debe tramitar el Justificante de Gasto por el Servicio de Contratación y Gestión Patrimonial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando el bien es un material homologado"
+        },
+        {
+          "id": "B",
+          "text": "Cuando el bien tiene un importe inferior a 15.000,00 euros"
+        },
+        {
+          "id": "C",
+          "text": "Cuando el bien es adquirido por la Unidad Administrativa responsable del Gasto"
+        },
+        {
+          "id": "D",
+          "text": "Cuando el bien es adquirido sin necesidad de un expediente de contratación"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 31. Adquisición por compra, página 284",
+      "id": "ugr-ppto-047"
+    },
+    {
+      "text": "¿Qué documento debe cumplimentar el Departamento, Centro o Servicio que reciba una donación para la Universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Impreso de donación"
+        },
+        {
+          "id": "B",
+          "text": "Impreso de cesión"
+        },
+        {
+          "id": "C",
+          "text": "Impreso “Alta por donación o cesión”"
+        },
+        {
+          "id": "D",
+          "text": "Impreso de adquisición"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 32. Adquisición por donación, página 285",
+      "id": "ugr-ppto-048"
+    },
+    {
+      "text": "¿Qué documento debe cumplimentar el Departamento, Centro o Servicio que reciba un bien por cesión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Impreso de adquisición"
+        },
+        {
+          "id": "B",
+          "text": "Impreso de baja patrimonial"
+        },
+        {
+          "id": "C",
+          "text": "Impreso “Alta por donación o cesión”"
+        },
+        {
+          "id": "D",
+          "text": "Impreso de transferencia de bienes"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 33. Adquisición por cesión, página 285",
+      "id": "ugr-ppto-049"
+    },
+    {
+      "text": "¿Cuándo se considera que un bien arrendado pasa a formar parte del Inventario de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Si el uso es superior a dos años"
+        },
+        {
+          "id": "B",
+          "text": "Si el uso es superior a un año"
+        },
+        {
+          "id": "C",
+          "text": "Si el uso es inferior a un año"
+        },
+        {
+          "id": "D",
+          "text": "Si el uso es igual a un año"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 34. Adquisición por arrendamiento, página 285",
+      "id": "ugr-ppto-050"
+    },
+    {
+      "text": "¿Cuál de los siguientes procedimientos de alta en Inventario no se menciona en el artículo 35 del Presupuesto de la Universidad de Granada 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adquisición por obra nueva"
+        },
+        {
+          "id": "B",
+          "text": "Adquisición por venta"
+        },
+        {
+          "id": "C",
+          "text": "Adquisición por donación"
+        },
+        {
+          "id": "D",
+          "text": "Adquisición por arrendamiento"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 35. Procedimientos de alta en Inventario, página 286",
+      "id": "ugr-ppto-051"
+    },
+    {
+      "text": "¿Quién es responsable de anotar en el Inventario las obras que supongan construcción de nuevos edificios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Servicio de Patrimonio y Gestión de Activos"
+        },
+        {
+          "id": "B",
+          "text": "El Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "C",
+          "text": "El Departamento de Arquitectura"
+        },
+        {
+          "id": "D",
+          "text": "El Servicio de Mantenimiento de Edificios"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 36. Adquisición por obra nueva, página 286",
+      "id": "ugr-ppto-052"
+    },
+    {
+      "text": "¿Quién es responsable de anotar las adquisiciones en el Inventario según el artículo 37 del Presupuesto de la Universidad de Granada 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "B",
+          "text": "El Departamento de Administración"
+        },
+        {
+          "id": "C",
+          "text": "El Servicio de Recursos Humanos"
+        },
+        {
+          "id": "D",
+          "text": "El Servicio de Informática"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 37. Adquisición por compra, página 286",
+      "id": "ugr-ppto-053"
+    },
+    {
+      "text": "¿Quién debe aceptar la donación antes de que los bienes sean incorporados al Inventario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El rector"
+        },
+        {
+          "id": "B",
+          "text": "El Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "C",
+          "text": "El decano de la facultad"
+        },
+        {
+          "id": "D",
+          "text": "El presidente de la Universidad de Granada"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 38. Adquisición por donación, página 286",
+      "id": "ugr-ppto-054"
+    },
+    {
+      "text": "¿Quién debe aceptar la cesión de los bienes antes de su incorporación al Inventario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El director del Servicio de Contratación"
+        },
+        {
+          "id": "B",
+          "text": "El rector"
+        },
+        {
+          "id": "C",
+          "text": "El jefe de la unidad patrimonial"
+        },
+        {
+          "id": "D",
+          "text": "El secretario general"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 39. Adquisición por cesión, página 286",
+      "id": "ugr-ppto-055"
+    },
+    {
+      "text": "¿Cuándo se anotarán los bienes adquiridos por arrendamiento en el Inventario de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Siempre que se vayan a utilizar por un período superior a dos años."
+        },
+        {
+          "id": "B",
+          "text": "Siempre que se vayan a utilizar por un período superior a un año."
+        },
+        {
+          "id": "C",
+          "text": "Siempre que se vayan a utilizar por un período inferior a un año."
+        },
+        {
+          "id": "D",
+          "text": "Siempre que se vayan a utilizar por un período inferior a dos años."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 40. Adquisición por arrendamiento, página 286",
+      "id": "ugr-ppto-056"
+    },
+    {
+      "text": "¿Quién es responsable de anotar las adquisiciones por permuta en el Inventario de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Departamento de Patrimonio"
+        },
+        {
+          "id": "B",
+          "text": "El Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "C",
+          "text": "El Servicio de Administración de Activos"
+        },
+        {
+          "id": "D",
+          "text": "El Servicio de Auditoría"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 41. Adquisición por permuta, página 287",
+      "id": "ugr-ppto-057"
+    },
+    {
+      "text": "¿A qué se refiere el término “modificaciones” en el contexto del presupuesto de la Universidad de Granada de 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Variaciones o cambios en los datos de los bienes dados de alta en Inventario a lo largo de toda su vida útil."
+        },
+        {
+          "id": "B",
+          "text": "Aumentos de presupuesto destinados a la adquisición de nuevos bienes muebles."
+        },
+        {
+          "id": "C",
+          "text": "Reducciones en el número de bienes muebles registrados en el inventario."
+        },
+        {
+          "id": "D",
+          "text": "Cambios en la clasificación de los bienes muebles según su uso actual."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 42. Concepto, página 287",
+      "id": "ugr-ppto-058"
+    },
+    {
+      "text": "¿Cuáles son los cambios de ubicación mencionados en el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Por traspaso, por traslado y por distribución geográfica de los centros"
+        },
+        {
+          "id": "B",
+          "text": "Por traspaso, por traslado y por transferencia"
+        },
+        {
+          "id": "C",
+          "text": "Por traspaso, por transferencia y por distribución geográfica de los centros"
+        },
+        {
+          "id": "D",
+          "text": "Por traspaso, por traslado y por transferencia de los centros"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 43. Procedimientos de modificación en Inventario, página 287",
+      "id": "ugr-ppto-059"
+    },
+    {
+      "text": "¿Cuál es el valor mínimo de una mejora para ser incluida en el inventario de la Universidad de Granada según el artículo 44 del presupuesto de 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "200 euros"
+        },
+        {
+          "id": "B",
+          "text": "300 euros"
+        },
+        {
+          "id": "C",
+          "text": "500 euros"
+        },
+        {
+          "id": "D",
+          "text": "1000 euros"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 44. Mejoras o subelementos, página 287",
+      "id": "ugr-ppto-060"
+    },
+    {
+      "text": "¿Cuál es el impreso que debe cumplimentar la Unidad Orgánica de origen en caso de traspaso de un bien inventariado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Impreso de venta"
+        },
+        {
+          "id": "B",
+          "text": "Impreso de donación"
+        },
+        {
+          "id": "C",
+          "text": "Impreso de traspaso"
+        },
+        {
+          "id": "D",
+          "text": "Impreso de adquisición"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 45. Cambio de ubicación por traspaso, página 287",
+      "id": "ugr-ppto-061"
+    },
+    {
+      "text": "¿Quién es responsable de realizar la modificación de la ubicación de un bien ya inventariado en el Programa Universitas XXI Económico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El responsable de la Unidad Administrativa"
+        },
+        {
+          "id": "B",
+          "text": "El responsable de la Unidad Orgánica"
+        },
+        {
+          "id": "C",
+          "text": "El responsable de la Unidad de Gestión"
+        },
+        {
+          "id": "D",
+          "text": "El responsable de la Unidad de Investigación"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 46. Cambio de ubicación por traslado, página 288",
+      "id": "ugr-ppto-062"
+    },
+    {
+      "text": "¿Cuál de las siguientes situaciones no es motivo para modificar la ubicación de un bien ya inventariado según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fusión de dos o más locales en uno."
+        },
+        {
+          "id": "B",
+          "text": "Adscripción de un local a otra unidad orgánica."
+        },
+        {
+          "id": "C",
+          "text": "Cambio de la dirección del rector de la universidad."
+        },
+        {
+          "id": "D",
+          "text": "Cambio de denominación o finalidad de un local."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 47. Cambio de ubicación por distribución geográfica de los Centros, página 288",
+      "id": "ugr-ppto-063"
+    },
+    {
+      "text": "Según el texto, qué procedimientos hay que distinguir en el inventario de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ampliación de edificios y reformas en equipamiento"
+        },
+        {
+          "id": "B",
+          "text": "Ampliación de edificios y reformas en equipamiento tecnológico"
+        },
+        {
+          "id": "C",
+          "text": "Ampliación de edificios y reformas en edificios"
+        },
+        {
+          "id": "D",
+          "text": "Ampliación de equipamiento y reformas en edificios"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 48. Procedimientos de modificación en Inventario, página 288",
+      "id": "ugr-ppto-064"
+    },
+    {
+      "text": "¿Qué documento debe cumplimentar el Centro, Departamento o Servicio afectado por una reforma en edificios ya existentes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Impreso “Reformas en edificios”"
+        },
+        {
+          "id": "B",
+          "text": "Impreso “Reformas en mobiliario”"
+        },
+        {
+          "id": "C",
+          "text": "Impreso “Reformas en equipamiento”"
+        },
+        {
+          "id": "D",
+          "text": "Impreso “Reformas en infraestructuras”"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 49. Reformas en edificios, página 288",
+      "id": "ugr-ppto-065"
+    },
+    {
+      "text": "¿Cuál es la entidad a la que debe enviar el Impreso “Ampliación de edificios” el Centro, Departamento o Servicio afectado por la ampliación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "B",
+          "text": "Oficina de Administración y Finanzas"
+        },
+        {
+          "id": "C",
+          "text": "Dirección de Infraestructuras"
+        },
+        {
+          "id": "D",
+          "text": "Unidad de Desarrollo Sostenible"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 50. Ampliación de edificios, página 288",
+      "id": "ugr-ppto-066"
+    },
+    {
+      "text": "¿Cuál de las siguientes opciones define correctamente una baja temporal de bienes en el inventario de la Universidad de Granada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Es irreversible y el bien no volverá a formar parte del patrimonio de la Universidad."
+        },
+        {
+          "id": "B",
+          "text": "Es transitoria y el bien puede volver a formar parte del patrimonio de la Universidad."
+        },
+        {
+          "id": "C",
+          "text": "Es definitiva y el bien puede volver a formar parte del patrimonio de la Universidad."
+        },
+        {
+          "id": "D",
+          "text": "Es transitoria pero el bien no volverá a formar parte del patrimonio de la Universidad."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 51. Concepto, página 288",
+      "id": "ugr-ppto-067"
+    },
+    {
+      "text": "¿Cuál es el impreso que debe cumplimentar el Centro, Departamento o Servicio afectado por una baja definitiva de bienes muebles?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Impreso de adquisición de bienes muebles"
+        },
+        {
+          "id": "B",
+          "text": "Impreso de baja de bienes muebles"
+        },
+        {
+          "id": "C",
+          "text": "Impreso de donación de bienes muebles"
+        },
+        {
+          "id": "D",
+          "text": "Impreso de venta de bienes muebles"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 52. Procedimientos de baja definitivos, página 289",
+      "id": "ugr-ppto-068"
+    },
+    {
+      "text": "¿Quién es responsable de anotar las bajas temporales por cesión o adscripción en el Inventario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Centro, Departamento o Servicio que hace la cesión o adscripción temporal del bien"
+        },
+        {
+          "id": "B",
+          "text": "El Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "C",
+          "text": "El Servicio de Recursos Humanos"
+        },
+        {
+          "id": "D",
+          "text": "El Departamento de Administración General"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 53. Procedimientos de baja temporales, página 289",
+      "id": "ugr-ppto-069"
+    },
+    {
+      "text": "¿Qué organismo es responsable de anotar las bajas definitivas en el Inventario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Departamento o Servicio afectado"
+        },
+        {
+          "id": "B",
+          "text": "El Centro o Departamento afectado"
+        },
+        {
+          "id": "C",
+          "text": "El Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "D",
+          "text": "El Servicio de Administración y Finanzas"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 54. Procedimientos de baja definitivos, página 289",
+      "id": "ugr-ppto-070"
+    },
+    {
+      "text": "¿Quién es responsable de anotar las bajas temporales por cesión o adscripción en el Inventario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Centro, Departamento o Servicio afectado"
+        },
+        {
+          "id": "B",
+          "text": "El Servicio de Contratación y Gestión Patrimonial"
+        },
+        {
+          "id": "C",
+          "text": "El Vicerrectorado de Recursos Humanos"
+        },
+        {
+          "id": "D",
+          "text": "El Servicio de Informática y Comunicaciones"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 55. Procedimientos de baja temporales, página 289",
+      "id": "ugr-ppto-071"
+    },
+    {
+      "text": "Según el Artículo 56 del Presupuesto de la Universidad de Granada 2026, la valoración de los bienes en el Inventario se ajustará a los criterios establecidos en:",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Plan General de Contabilidad Pública"
+        },
+        {
+          "id": "B",
+          "text": "El Anexo III del Presupuesto"
+        },
+        {
+          "id": "C",
+          "text": "El Plan General de Contabilidad Pública y el Anexo III del Presupuesto"
+        },
+        {
+          "id": "D",
+          "text": "El Plan General de Contabilidad Pública y el Anexo II del Presupuesto"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 56. Valoración del Inventario, página 290",
+      "id": "ugr-ppto-072"
+    }
+  ]
+}

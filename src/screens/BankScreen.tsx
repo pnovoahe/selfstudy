@@ -1,4 +1,4 @@
-import { banksIn, builtinBank, findBank, parseBank } from "../banks";
+import { banksIn, builtinBank, findBank, isBuiltinBank, parseBank } from "../banks";
 import { ScreenTitle } from "../icons";
 import { useApp } from "../context";
 import { downloadJson } from "../download";
@@ -60,8 +60,8 @@ export function BankScreen() {
                 if (!file) return;
                 try {
                   const imported = parseBank(JSON.parse(await file.text()) as unknown);
-                  if (imported.id === builtinBank.id) {
-                    setNotice("Ese identificador es el del banco incluido. Cambia el id del JSON.");
+                  if (isBuiltinBank(imported.id)) {
+                    setNotice("Ese identificador es el de un banco incluido. Cambia el id del JSON.");
                     return;
                   }
                   update((current) => ({
@@ -81,7 +81,7 @@ export function BankScreen() {
           <button type="button" onClick={() => downloadJson(`banco-${bank.id}.json`, bank)}>
             Descargar este banco
           </button>
-          {bank.id !== builtinBank.id && (
+          {!isBuiltinBank(bank.id) && (
             <button
               type="button"
               onClick={() => {
@@ -105,7 +105,7 @@ export function BankScreen() {
         <h2>Formato del JSON</h2>
         <p className="muted">
           El archivo es un objeto con id, title y questions. Cada pregunta tiene id, text, cuatro options con id A, B, C
-          y D, y correct con la letra de la respuesta.
+          y D, y correct con la letra de la respuesta. feedback es opcional: un texto que se muestra al corregir.
         </p>
         <pre className="sample">{`{
   "id": "mi-banco",
@@ -120,7 +120,8 @@ export function BankScreen() {
         { "id": "C", "text": "…" },
         { "id": "D", "text": "…" }
       ],
-      "correct": "C"
+      "correct": "C",
+      "feedback": "Pregunta 1, página 3"
     }
   ]
 }`}</pre>

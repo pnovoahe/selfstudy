@@ -1,0 +1,1927 @@
+{
+  "id": "ugr-rd822",
+  "title": "Real Decreto 822/2021, de organización de las enseñanzas universitarias",
+  "source": "TEMA 4 Real Decreto 822_2021, de 28 de septiembre, por el que se establece la organización de las enseñanzas universitarias y del procedimiento de aseguramiento de su calidad..pdf",
+  "questions": [
+    {
+      "text": "¿Cuál es el objetivo principal del Real Decreto 822/2021 según el artículo 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Establecer la organización y estructura de las enseñanzas universitarias."
+        },
+        {
+          "id": "B",
+          "text": "Reglamentar la formación continua para trabajadores."
+        },
+        {
+          "id": "C",
+          "text": "Definir los principios generales del Espacio Europeo de Educación Superior (EEES)."
+        },
+        {
+          "id": "D",
+          "text": "Fijar las condiciones para la obtención de títulos universitarios oficiales."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 1. Objeto, página 8",
+      "id": "ugr-rd822-001"
+    },
+    {
+      "text": "¿Qué requisito se establece para la acreditación inicial de los títulos universitarios oficiales según el artículo 1 del Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La superación de los planes de estudios."
+        },
+        {
+          "id": "B",
+          "text": "La inscripción en el Registro de Universidades, Centros y Títulos (RUCT)."
+        },
+        {
+          "id": "C",
+          "text": "La realización de prácticas académicas externas."
+        },
+        {
+          "id": "D",
+          "text": "La formación permanente en la universidad."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 1. Objeto, página 8",
+      "id": "ugr-rd822-002"
+    },
+    {
+      "text": "¿Cuáles son las enseñanzas universitarias incluidas en el ámbito de aplicación de este real decreto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grado, Máster Universitario y Doctorado"
+        },
+        {
+          "id": "B",
+          "text": "Grado, Máster Universitario, Doctorado y Formación Continua"
+        },
+        {
+          "id": "C",
+          "text": "Grado, Máster Universitario, Doctorado y Títulos Propios"
+        },
+        {
+          "id": "D",
+          "text": "Grado, Máster Universitario, Doctorado y Títulos Propios, así como la formación permanente universitaria"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 2. Ámbito de aplicación, página 9",
+      "id": "ugr-rd822-003"
+    },
+    {
+      "text": "Según el texto, cuántos créditos académicos del Sistema Europeo de Transferencia de Créditos (ECTS) tiene cada curso en los planes de estudios de los títulos universitarios oficiales de Grado y de Máster Universitario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "90"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 5. Planes de estudios de los títulos universitarios oficiales, página 10",
+      "id": "ugr-rd822-004"
+    },
+    {
+      "text": "Según el texto, quién o qué entidad es responsable de la presentación de la memoria en los diversos procedimientos de aseguramiento de la calidad en los planes de estudios conjuntos de títulos universitarios oficiales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "La universidad extranjera"
+        },
+        {
+          "id": "C",
+          "text": "La universidad coordinadora"
+        },
+        {
+          "id": "D",
+          "text": "El estudiantado matriculado"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 5. Planes de estudios de los títulos universitarios oficiales, página 10",
+      "id": "ugr-rd822-005"
+    },
+    {
+      "text": "¿Según el artículo 6 del Real Decreto 822/2021, qué normativa rigen los programas de Doctorado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Real Decreto 822/2021"
+        },
+        {
+          "id": "B",
+          "text": "Real Decreto 99/2011"
+        },
+        {
+          "id": "C",
+          "text": "Real Decreto 2021/822"
+        },
+        {
+          "id": "D",
+          "text": "Real Decreto 2021/99"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 6. Programas de Doctorado, página 11",
+      "id": "ugr-rd822-006"
+    },
+    {
+      "text": "¿Cómo podrán las universidades implantar los planes de estudios de las titulaciones universitarias oficiales según el artículo 7 del Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solo de forma simultánea para todos los cursos."
+        },
+        {
+          "id": "B",
+          "text": "Solo de forma progresiva curso a curso."
+        },
+        {
+          "id": "C",
+          "text": "De forma progresiva curso a curso o simultánea para varios o todos los cursos."
+        },
+        {
+          "id": "D",
+          "text": "Solo de forma simultánea para un curso específico"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 7. Implantación de los planes de estudios de nuevas enseñanzas, página 11",
+      "id": "ugr-rd822-007"
+    },
+    {
+      "text": "¿Quién o quiénes expiden los títulos universitarios oficiales en España?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Rey"
+        },
+        {
+          "id": "B",
+          "text": "El Ministro de Educación"
+        },
+        {
+          "id": "C",
+          "text": "La Rectora o el Rector de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "El Presidente de la Comisión Europea"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 8. Efectos académicos y la expedición de títulos universitarios oficiales, página 11",
+      "id": "ugr-rd822-008"
+    },
+    {
+      "text": "Según el texto, ¿qué sistema de calificaciones se debe seguir en los programas de Doctorado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El sistema europeo de créditos y el sistema de calificaciones de 2003"
+        },
+        {
+          "id": "B",
+          "text": "El sistema europeo de créditos y el sistema de calificaciones de 2011"
+        },
+        {
+          "id": "C",
+          "text": "El sistema de calificaciones establecido en el Real Decreto 1125/2003"
+        },
+        {
+          "id": "D",
+          "text": "El sistema de calificaciones establecido en el Real Decreto 822/2021"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 9. Contabilización y calificación del trabajo académico del estudiantado, página 11",
+      "id": "ugr-rd822-009"
+    },
+    {
+      "text": "¿Cuándo deberán estar disponibles las guías docentes para el estudiantado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Previo al periodo oficial de matrícula"
+        },
+        {
+          "id": "B",
+          "text": "Después del periodo oficial de matrícula"
+        },
+        {
+          "id": "C",
+          "text": "Previo al inicio del curso académico"
+        },
+        {
+          "id": "D",
+          "text": "Previo al final del curso académico"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 9. Contabilización y calificación del trabajo académico del estudiantado, página 11",
+      "id": "ugr-rd822-010"
+    },
+    {
+      "text": "Según el texto, qué porcentaje máximo de los créditos totales de un plan de estudios podrún ser reconocidos a partir de la experiencia profesional o laboral o de estudios universitarios no oficiales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "el 10 por ciento"
+        },
+        {
+          "id": "B",
+          "text": "el 15 por ciento"
+        },
+        {
+          "id": "C",
+          "text": "el 20 por ciento"
+        },
+        {
+          "id": "D",
+          "text": "el 25 por ciento"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 10. Procedimientos de reconocimiento y transferencias de créditos académicos en, página 12",
+      "id": "ugr-rd822-011"
+    },
+    {
+      "text": "Según el texto, qué tipo de actividades universitarias podrían ser objeto de reconocimiento de créditos académicos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "actividades relacionadas con la investigación científica"
+        },
+        {
+          "id": "B",
+          "text": "actividades de cooperación, solidarias, culturales, deportivas y de representación estudiantil"
+        },
+        {
+          "id": "C",
+          "text": "actividades de voluntariado comunitario"
+        },
+        {
+          "id": "D",
+          "text": "actividades de prácticas profesionales"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 10. Procedimientos de reconocimiento y transferencias de créditos académicos en, página 12",
+      "id": "ugr-rd822-012"
+    },
+    {
+      "text": "Según el texto, qué tipo de actividad son las prácticas académicas externas realizadas por estudiantes universitarios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Actividad laboral remunerada"
+        },
+        {
+          "id": "B",
+          "text": "Actividad formativa supervisada por la universidad"
+        },
+        {
+          "id": "C",
+          "text": "Actividad de voluntariado sin supervisión"
+        },
+        {
+          "id": "D",
+          "text": "Actividad de investigación científica"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 11. De las prácticas académicas externas, página 13",
+      "id": "ugr-rd822-013"
+    },
+    {
+      "text": "Según el texto, qué debe incluir la normativa de desarrollo de las prácticas académicas externas aprobada por los órganos de gobierno de la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las condiciones laborales de los estudiantes"
+        },
+        {
+          "id": "B",
+          "text": "El reconocimiento académico de las prácticas del estudiante"
+        },
+        {
+          "id": "C",
+          "text": "Las obligaciones legales de las entidades colaboradoras"
+        },
+        {
+          "id": "D",
+          "text": "El salario y las prestaciones sociales del estudiante"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 11. De las prácticas académicas externas, página 13",
+      "id": "ugr-rd822-014"
+    },
+    {
+      "text": "Según el texto, qué porcentaje mínimo de la carga de créditos totales de un título de Grado debe corresponder a una mención?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10%"
+        },
+        {
+          "id": "B",
+          "text": "15%"
+        },
+        {
+          "id": "C",
+          "text": "20%"
+        },
+        {
+          "id": "D",
+          "text": "25%"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 13. Objetivos y organización de las enseñanzas universitarias oficiales de Grado, página 13",
+      "id": "ugr-rd822-015"
+    },
+    {
+      "text": "Cuál es el nivel equivalente del MECES que tienen los títulos universitarios oficiales de Grado de manera general?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MECES 1"
+        },
+        {
+          "id": "B",
+          "text": "MECES 2"
+        },
+        {
+          "id": "C",
+          "text": "MECES 3"
+        },
+        {
+          "id": "D",
+          "text": "MECES 4"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 13. Objetivos y organización de las enseñanzas universitarias oficiales de Grado, página 13",
+      "id": "ugr-rd822-016"
+    },
+    {
+      "text": "¿Cuántos créditos ECTS deben tener los planes de estudios conducentes a la obtención de un título de Graduado o Graduada, salvo excepciones específicas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "180"
+        },
+        {
+          "id": "B",
+          "text": "240"
+        },
+        {
+          "id": "C",
+          "text": "300"
+        },
+        {
+          "id": "D",
+          "text": "360"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 14. Directrices generales para el diseño de los planes de estudios de las, página 14",
+      "id": "ugr-rd822-017"
+    },
+    {
+      "text": "¿Qué porcentaje máximo de créditos pueden representar las prácticas académicas externas curriculares en los planes de estudios de Grado de 240 créditos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15%"
+        },
+        {
+          "id": "B",
+          "text": "20%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "30%"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 14. Directrices generales para el diseño de los planes de estudios de las, página 14",
+      "id": "ugr-rd822-018"
+    },
+    {
+      "text": "¿Cuál es el objetivo principal de las enseñanzas oficiales de Máster Universitario según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Formación avanzada y especializada"
+        },
+        {
+          "id": "B",
+          "text": "Formación generalista"
+        },
+        {
+          "id": "C",
+          "text": "Formación en actividades investigadoras"
+        },
+        {
+          "id": "D",
+          "text": "Formación multidisciplinar"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 16. Objetivos y organización de las enseñanzas universitarias oficiales de Máster, página 16",
+      "id": "ugr-rd822-019"
+    },
+    {
+      "text": "Según el texto, ¿qué porcentaje máximo de los créditos ECTS puede conformar una Especialidad en un Máster Universitario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El 50%"
+        },
+        {
+          "id": "B",
+          "text": "El 60%"
+        },
+        {
+          "id": "C",
+          "text": "El 70%"
+        },
+        {
+          "id": "D",
+          "text": "El 80%"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 16. Objetivos y organización de las enseñanzas universitarias oficiales de Máster, página 16",
+      "id": "ugr-rd822-020"
+    },
+    {
+      "text": "¿Qué tipo de título es necesario para acceder a un Máster Universitario según el artículo 18 del Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Título de Bachillerato"
+        },
+        {
+          "id": "B",
+          "text": "Título de Licenciado"
+        },
+        {
+          "id": "C",
+          "text": "Título de Graduado Universitario"
+        },
+        {
+          "id": "D",
+          "text": "Título de Técnico Superior"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 18. Acceso y admisión a las enseñanzas oficiales de Máster Universitario, página 17",
+      "id": "ugr-rd822-021"
+    },
+    {
+      "text": "¿Qué porcentaje mínimo de plazas en los títulos universitarios oficiales de Máster Universitario deben reservarse para estudiantes con discapacidad o necesidades específicas de apoyo educativo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10%"
+        },
+        {
+          "id": "B",
+          "text": "15%"
+        },
+        {
+          "id": "C",
+          "text": "5%"
+        },
+        {
+          "id": "D",
+          "text": "20%"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 18. Acceso y admisión a las enseñanzas oficiales de Máster Universitario, página 17",
+      "id": "ugr-rd822-022"
+    },
+    {
+      "text": "¿Cuál es el nivel de la titulación oficial de Doctora o Doctor según el MECES?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MECES 1"
+        },
+        {
+          "id": "B",
+          "text": "MECES 3"
+        },
+        {
+          "id": "C",
+          "text": "MECES 4"
+        },
+        {
+          "id": "D",
+          "text": "MECES 5"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 19. Objetivos y organización de las enseñanzas universitarias oficiales de, página 18",
+      "id": "ugr-rd822-023"
+    },
+    {
+      "text": "¿Según el texto, qué tipo de enfoque se puede adoptar en los programas de Doctorado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un enfoque unidisciplinar"
+        },
+        {
+          "id": "B",
+          "text": "Un enfoque multidisciplinar"
+        },
+        {
+          "id": "C",
+          "text": "Un enfoque interdisciplinar"
+        },
+        {
+          "id": "D",
+          "text": "Un enfoque tridisciplinar"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 19. Objetivos y organización de las enseñanzas universitarias oficiales de, página 18",
+      "id": "ugr-rd822-024"
+    },
+    {
+      "text": "¿Según el artículo mencionado, qué norma establece los requisitos de acceso y criterios de admisión a las enseñanzas universitarias oficiales de Doctorado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Real Decreto 822/2021"
+        },
+        {
+          "id": "B",
+          "text": "Real Decreto 99/2011"
+        },
+        {
+          "id": "C",
+          "text": "Real Decreto 2021/99"
+        },
+        {
+          "id": "D",
+          "text": "Real Decreto 2011/822"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 20. Acceso y admisión a las enseñanzas universitarias oficiales de Doctorado, página 18",
+      "id": "ugr-rd822-025"
+    },
+    {
+      "text": "¿Qué tipo de estructuras curriculares pueden incorporar las universidades en sus planes de estudios según el artículo 21 del Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estructuras curriculares específicas"
+        },
+        {
+          "id": "B",
+          "text": "Estructuras curriculares generales"
+        },
+        {
+          "id": "C",
+          "text": "Estructuras curriculares internacionales"
+        },
+        {
+          "id": "D",
+          "text": "Estructuras curriculares nacionales"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 21. Estructuras curriculares específicas y de innovación docente, página 18",
+      "id": "ugr-rd822-026"
+    },
+    {
+      "text": "¿Qué tipo de iniciativas pueden ser reconocidas al estudiantado por la universidad mediante la emisión de un certificado u otro documento acreditativo específico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Docencia a través del aula invertida"
+        },
+        {
+          "id": "B",
+          "text": "Docencia a través de conferencias magistrales"
+        },
+        {
+          "id": "C",
+          "text": "Docencia a través de lecciones presenciales"
+        },
+        {
+          "id": "D",
+          "text": "Docencia a través de lecciones telemáticas"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 21. Estructuras curriculares específicas y de innovación docente, página 18",
+      "id": "ugr-rd822-027"
+    },
+    {
+      "text": "¿Cuál es el rango mínimo de créditos que debe tener un itinerario académico abierto según el artículo 23 del Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Entre 30 y 60 créditos"
+        },
+        {
+          "id": "B",
+          "text": "Entre 60 y 120 créditos"
+        },
+        {
+          "id": "C",
+          "text": "Entre 120 y 180 créditos"
+        },
+        {
+          "id": "D",
+          "text": "Entre 180 y 240 créditos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 23. Programas de enseñanzas de Grado con itinerario académico abierto, página 20",
+      "id": "ugr-rd822-028"
+    },
+    {
+      "text": "¿Qué porcentaje máximo de cupo de admisión para el estudiantado que desee seguir itinerarios abiertos puede establecer una universidad según el artículo 23 del Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El 5 por ciento del límite de plazas de nuevo ingreso más bajo"
+        },
+        {
+          "id": "B",
+          "text": "El 10 por ciento del límite de plazas de nuevo ingreso más bajo"
+        },
+        {
+          "id": "C",
+          "text": "El 15 por ciento del límite de plazas de nuevo ingreso más bajo"
+        },
+        {
+          "id": "D",
+          "text": "El 20 por ciento del límite de plazas de nuevo ingreso más bajo"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 23. Programas de enseñanzas de Grado con itinerario académico abierto, página 20",
+      "id": "ugr-rd822-029"
+    },
+    {
+      "text": "Según el texto, cuál es la máxima número de titulaciones que pueden incluirse en un programa académico de simultaneidad de dobles titulaciones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos"
+        },
+        {
+          "id": "B",
+          "text": "Tres"
+        },
+        {
+          "id": "C",
+          "text": "Cuatro"
+        },
+        {
+          "id": "D",
+          "text": "Cinco"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 24. Programas académicos de simultaneidad de dobles titulaciones con itinerario, página 21",
+      "id": "ugr-rd822-030"
+    },
+    {
+      "text": "Según el texto, cuál es la finalidad de los programas de simultaneidad de dobles titulaciones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obtener un título universitario adicional"
+        },
+        {
+          "id": "B",
+          "text": "Sumar sinergias formativas de títulos que se complementan desde el punto de vista educativo y profesional"
+        },
+        {
+          "id": "C",
+          "text": "Facilitar la obtención de un título de posgrado"
+        },
+        {
+          "id": "D",
+          "text": "Permitir la obtención de un título de grado y uno de posgrado simultáneamente"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 24. Programas académicos de simultaneidad de dobles titulaciones con itinerario, página 21",
+      "id": "ugr-rd822-031"
+    },
+    {
+      "text": "¿Quiénes son los órganos responsables de tramitar los procedimientos de aseguramiento de la calidad del sistema universitario español?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Ministerio de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "Las universidades"
+        },
+        {
+          "id": "C",
+          "text": "La Agencia Nacional de Evaluación de la Calidad y Acreditación (ANECA) y las agencias de calidad de las Comunidades Autónomas"
+        },
+        {
+          "id": "D",
+          "text": "Las universidades y las agencias de calidad de las Comunidades Autónomas"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 25. Aseguramiento de la calidad de las enseñanzas universitarias oficiales, página 21",
+      "id": "ugr-rd822-032"
+    },
+    {
+      "text": "¿Qué tipo de planes de estudios son objeto de los procedimientos de aseguramiento de la calidad según el artículo 25 del Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solo los planes de estudios de los títulos universitarios oficiales de grado"
+        },
+        {
+          "id": "B",
+          "text": "Solo los planes de estudios de los títulos universitarios oficiales de postgrado"
+        },
+        {
+          "id": "C",
+          "text": "Todos los planes de estudios de los títulos universitarios oficiales"
+        },
+        {
+          "id": "D",
+          "text": "Solo los planes de estudios de los títulos universitarios oficiales de máster"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 25. Aseguramiento de la calidad de las enseñanzas universitarias oficiales, página 21",
+      "id": "ugr-rd822-033"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para la verificación de planes de estudios en universidades con acreditación institucional?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seis meses"
+        },
+        {
+          "id": "B",
+          "text": "Cuatro meses"
+        },
+        {
+          "id": "C",
+          "text": "Dos meses"
+        },
+        {
+          "id": "D",
+          "text": "Un mes"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 26. Procedimiento de verificación de planes de estudios de las enseñanzas, página 22",
+      "id": "ugr-rd822-034"
+    },
+    {
+      "text": "¿Quién debe realizar el informe preceptivo sobre la necesidad y viabilidad académica y social de la implantación del título universitario oficial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Ministerio de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "La universidad solicitante"
+        },
+        {
+          "id": "C",
+          "text": "Las Comunidades Autónomas"
+        },
+        {
+          "id": "D",
+          "text": "La Secretaría General de Universidades"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 26. Procedimiento de verificación de planes de estudios de las enseñanzas, página 22",
+      "id": "ugr-rd822-035"
+    },
+    {
+      "text": "Según el artículo 27 del Real Decreto 822/2021, ¿quiénes ordenarán la publicación del plan de estudios en el Boletín Oficial del Estado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Ministros"
+        },
+        {
+          "id": "B",
+          "text": "El titular del Ministerio de Universidades"
+        },
+        {
+          "id": "C",
+          "text": "El Rector o la Rectora de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "El órgano competente de la Comunidad Autónoma"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 27. Carácter oficial e inscripción de los títulos universitarios oficiales en el Registro, página 24",
+      "id": "ugr-rd822-036"
+    },
+    {
+      "text": "¿Cuánto tiempo tiene la universidad para implantar e iniciar la docencia del título universitario oficial una vez que se produce su publicación oficial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un curso académico"
+        },
+        {
+          "id": "B",
+          "text": "Dos cursos académicos"
+        },
+        {
+          "id": "C",
+          "text": "Tres cursos académicos"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro cursos académicos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 27. Carácter oficial e inscripción de los títulos universitarios oficiales en el Registro, página 24",
+      "id": "ugr-rd822-037"
+    },
+    {
+      "text": "¿Quiénes desarrollarán el procedimiento de seguimiento de los títulos universitarios oficiales que se imparten en centros no acreditados institucionalmente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los estudiantes"
+        },
+        {
+          "id": "B",
+          "text": "Los profesores"
+        },
+        {
+          "id": "C",
+          "text": "Los centros"
+        },
+        {
+          "id": "D",
+          "text": "La agencia de calidad"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 28. Procedimiento de seguimiento de los títulos que se imparten en centros, página 24",
+      "id": "ugr-rd822-038"
+    },
+    {
+      "text": "¿Cuándo deberá elaborarse el primer informe de seguimiento de los títulos universitarios oficiales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al inicio del curso académico"
+        },
+        {
+          "id": "B",
+          "text": "Al finalizar la primera asignatura"
+        },
+        {
+          "id": "C",
+          "text": "Tras tres años de la implantación efectiva o renovación de la acreditación"
+        },
+        {
+          "id": "D",
+          "text": "Al finalizar el plan de estudios"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 28. Procedimiento de seguimiento de los títulos que se imparten en centros, página 24",
+      "id": "ugr-rd822-039"
+    },
+    {
+      "text": "¿Dónde se realiza el seguimiento de los títulos impartidos en centros universitarios acreditados institucionalmente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En el ámbito del seguimiento de los títulos universitarios"
+        },
+        {
+          "id": "B",
+          "text": "En el ámbito del seguimiento de dichos centros"
+        },
+        {
+          "id": "C",
+          "text": "En el ámbito del seguimiento de las universidades"
+        },
+        {
+          "id": "D",
+          "text": "En el ámbito del seguimiento de los estudiantes"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 29. Procedimiento de seguimiento de los títulos que se imparten en centros, página 25",
+      "id": "ugr-rd822-040"
+    },
+    {
+      "text": "¿Qué organismo debe notificar su resolución en el plazo de dos meses desde la recepción de la solicitud de modificación de los planes de estudios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La agencia de calidad competente"
+        },
+        {
+          "id": "B",
+          "text": "El Ministerio de Universidades"
+        },
+        {
+          "id": "C",
+          "text": "La Comunidad Autónoma"
+        },
+        {
+          "id": "D",
+          "text": "La universidad que propone la modificación"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 30. Procedimiento para la modificación no sustancial de los planes de estudios, página 25",
+      "id": "ugr-rd822-041"
+    },
+    {
+      "text": "Según el texto, qué debe hacer la universidad una vez que la agencia de calidad acepte la modificación del plan de estudios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Comunicar la modificación a la agencia competente"
+        },
+        {
+          "id": "B",
+          "text": "Enviar la modificación a la Comunidad Autónoma"
+        },
+        {
+          "id": "C",
+          "text": "Incorporar las modificaciones a la memoria del plan de estudios"
+        },
+        {
+          "id": "D",
+          "text": "Solicitar nuevamente la aprobación del organismo de gobierno universitario"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 30. Procedimiento para la modificación no sustancial de los planes de estudios, página 25",
+      "id": "ugr-rd822-042"
+    },
+    {
+      "text": "¿Quién debe emitir el informe favorable preceptivo y vinculante para la aprobación de las modificaciones no sustanciales de los planes de estudios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Ministerio de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "Las agencias de calidad"
+        },
+        {
+          "id": "C",
+          "text": "Los órganos de gobierno de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "La Comunidad Autónoma o Comunidades Autónomas correspondientes"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 31. Procedimiento para la modificación no sustancial de los planes de estudios, página 25",
+      "id": "ugr-rd822-043"
+    },
+    {
+      "text": "¿Qué organismo debe incorporar las modificaciones a la memoria del plan de estudios del título respectivo a través de la aplicación correspondiente del Ministerio de Universidades?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Ministerio de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "Las agencias de calidad"
+        },
+        {
+          "id": "C",
+          "text": "La universidad"
+        },
+        {
+          "id": "D",
+          "text": "La Comunidad Autónoma o Comunidades Autónomas correspondientes"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 31. Procedimiento para la modificación no sustancial de los planes de estudios, página 25",
+      "id": "ugr-rd822-044"
+    },
+    {
+      "text": "¿Quién puede proponer modificaciones sustanciales de los planes de estudios verificados en centros universitarios no acreditados institucionalmente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "Las agencias de calidad"
+        },
+        {
+          "id": "C",
+          "text": "Los centros universitarios no acreditados institucionalmente a través de su universidad"
+        },
+        {
+          "id": "D",
+          "text": "Las universidades sin necesidad de los centros universitarios"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 32. Procedimiento para la modificación sustancial de los planes de estudios, página 25",
+      "id": "ugr-rd822-045"
+    },
+    {
+      "text": "¿Qué sucede si la agencia de calidad considera que las modificaciones propuestas suponen el diseño de un nuevo título?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se aprueba la modificación sin cambios"
+        },
+        {
+          "id": "B",
+          "text": "Se solicita una nueva verificación del plan de estudios"
+        },
+        {
+          "id": "C",
+          "text": "Se emite un informe negativo y se insta a la verificación de un nuevo título"
+        },
+        {
+          "id": "D",
+          "text": "Se mantiene el título actual sin modificaciones"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 32. Procedimiento para la modificación sustancial de los planes de estudios, página 25",
+      "id": "ugr-rd822-046"
+    },
+    {
+      "text": "¿Quién debe realizar el informe motivado sobre la adecuación académica y normativa de la modificación sustancial propuesta por el centro universitario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "El Sistema Interno de Garantía de la Calidad del centro o de la universidad"
+        },
+        {
+          "id": "C",
+          "text": "El rector de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "El estudiante de la universidad"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 33. Procedimiento para la modificación sustancial de los planes de estudios, página 26",
+      "id": "ugr-rd822-047"
+    },
+    {
+      "text": "¿Qué sucede si las modificaciones aceptadas afectan a la denominación del título o a la estructura de las enseñanzas de manera significativa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se procederá a una nueva publicación del plan de estudios"
+        },
+        {
+          "id": "B",
+          "text": "Se realizará una nueva propuesta de modificación"
+        },
+        {
+          "id": "C",
+          "text": "Se mantendrá el plan de estudios sin cambios"
+        },
+        {
+          "id": "D",
+          "text": "Se solicitará una nueva acreditación del centro universitario"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 33. Procedimiento para la modificación sustancial de los planes de estudios, página 26",
+      "id": "ugr-rd822-048"
+    },
+    {
+      "text": "Según el texto, cuál es el plazo máximo para renovar la acreditación de los títulos universitarios oficiales de Grado que tengan 240 créditos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "cinco años"
+        },
+        {
+          "id": "B",
+          "text": "seis años"
+        },
+        {
+          "id": "C",
+          "text": "ocho años"
+        },
+        {
+          "id": "D",
+          "text": "diez años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 34. Procedimiento de renovación de la acreditación de los títulos impartidos en, página 26",
+      "id": "ugr-rd822-049"
+    },
+    {
+      "text": "Cuál es el plazo máximo para la duración del procedimiento de renovación de la acreditación de un título universitario oficial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "cinco meses"
+        },
+        {
+          "id": "B",
+          "text": "seis meses"
+        },
+        {
+          "id": "C",
+          "text": "ocho meses"
+        },
+        {
+          "id": "D",
+          "text": "diez meses"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 34. Procedimiento de renovación de la acreditación de los títulos impartidos en, página 26",
+      "id": "ugr-rd822-050"
+    },
+    {
+      "text": "¿Cuál es el organismo encargado de dictar la resolución de acreditación institucional para los centros universitarios acreditados institucionalmente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ministerio de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "Consejo de Universidades"
+        },
+        {
+          "id": "C",
+          "text": "Secretaría de Estado de Universidades"
+        },
+        {
+          "id": "D",
+          "text": "Consejo Social de la Universidad"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 35. Procedimiento de renovación de la acreditación de los títulos que se imparten, página 28",
+      "id": "ugr-rd822-051"
+    },
+    {
+      "text": "¿Qué establece el Real Decreto 822/2021 sobre la denominación de los títulos propios universitarios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No pueden confundirse con los títulos universitarios oficiales."
+        },
+        {
+          "id": "B",
+          "text": "Deben ser similares a los títulos universitarios oficiales."
+        },
+        {
+          "id": "C",
+          "text": "Pueden ser idénticos a los títulos universitarios oficiales."
+        },
+        {
+          "id": "D",
+          "text": "Deben ser más prestigiosos que los títulos universitarios oficiales."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 36. Las enseñanzas propias universitarias, página 28",
+      "id": "ugr-rd822-052"
+    },
+    {
+      "text": "¿Quién es el encargado de proponer al Gobierno para que ordene la inscripción en RUCT y la publicación en el “Boletín Oficial del Estado” del título universitario verificado por el Consejo de Universidades?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Ministerio de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Ministros"
+        },
+        {
+          "id": "C",
+          "text": "La agencia de calidad correspondiente"
+        },
+        {
+          "id": "D",
+          "text": "El titular del Ministerio de Universidades"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Disposición adicional cuarta. Universidades Concordatarias de la Iglesia Católica, página 30",
+      "id": "ugr-rd822-053"
+    },
+    {
+      "text": "Según el texto, mediante qué instrumentos se podrán reconocer expresamente como equivalentes a títulos universitarios oficiales españoles a los títulos universitarios emitidos por universidades extranjeras?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acuerdos bilaterales"
+        },
+        {
+          "id": "B",
+          "text": "Acuerdos multilaterales"
+        },
+        {
+          "id": "C",
+          "text": "Acuerdos bilaterales o multilaterales"
+        },
+        {
+          "id": "D",
+          "text": "Acuerdos unilaterales"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional segunda. Aplicación de convenios internacionales en materia de, página 30",
+      "id": "ugr-rd822-054"
+    },
+    {
+      "text": "¿A qué Administración se refieren las menciones en este real decreto para la UNED y la UIMP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al Ministerio de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "Al Ministerio de Educación"
+        },
+        {
+          "id": "C",
+          "text": "A las Comunidades Autónomas"
+        },
+        {
+          "id": "D",
+          "text": "A la Administración General del Estado"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional tercera. Universidades y Centros dependientes del Estado, página 30",
+      "id": "ugr-rd822-055"
+    },
+    {
+      "text": "¿Qué establece el artículo 1 del Real Decreto 822/2021 en relación con los títulos universitarios y los títulos de especialistas en ciencias de la salud?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los títulos universitarios pueden confundirse con los títulos de especialistas en ciencias de la salud."
+        },
+        {
+          "id": "B",
+          "text": "Los títulos universitarios no pueden confundirse con los títulos de especialistas en ciencias de la salud."
+        },
+        {
+          "id": "C",
+          "text": "Los títulos universitarios deben incluir los títulos de especialistas en ciencias de la salud."
+        },
+        {
+          "id": "D",
+          "text": "Los títulos universitarios son equivalentes a los títulos de especialistas en ciencias de la salud."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional quinta. Títulos de Especialistas en Ciencias de la Salud, página 31",
+      "id": "ugr-rd822-056"
+    },
+    {
+      "text": "¿Cuál de las siguientes afirmaciones es correcta según el artículo 1 del Real Decreto 822/2021, en relación con los informes de evaluación emitidos por órganos de evaluación inscritos en el Registro Europeo de Agencias de Aseguramiento de la Calidad en la Educación Superior (EQAR)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Son necesarios para todas las titulaciones universitarias conjuntas internacionales."
+        },
+        {
+          "id": "B",
+          "text": "Son reconocidos por las agencias de calidad españolas a efectos de emisión del informe previsto en el artículo 26."
+        },
+        {
+          "id": "C",
+          "text": "Son emitidos por las universidades españolas y extranjeras sin necesidad de agencias de evaluación."
+        },
+        {
+          "id": "D",
+          "text": "Son únicamente válidos para titulaciones universitarias conjuntas con países miembros de la UE."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional sexta. Titulaciones universitarias conjuntas internacionales, página 31",
+      "id": "ugr-rd822-057"
+    },
+    {
+      "text": "Según el artículo 4 del Real Decreto 822/2021, ¿qué es necesario para la autorización de un título universitario conjunto de Grado con una carga crediticia diferente de la establecida por este real decreto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Disponer de un informe favorable de ANECA o de la agencia de evaluación de la Comunidad Autónoma donde radique la universidad española solicitante."
+        },
+        {
+          "id": "B",
+          "text": "Obtener la aprobación del Ministerio de Educación sin necesidad de informes adicionales."
+        },
+        {
+          "id": "C",
+          "text": "Presentar un informe favorable del organismo de evaluación de la universidad extranjera."
+        },
+        {
+          "id": "D",
+          "text": "Solicitar la aprobación de la Comisión Europea antes de la autorización."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional sexta. Titulaciones universitarias conjuntas internacionales, página 31",
+      "id": "ugr-rd822-058"
+    },
+    {
+      "text": "¿Cuántos créditos mínimos de nivel de Máster deben incluir los títulos de Grado para poder obtener la adscripción al Nivel 3 (Máster) del MECES?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "70"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional décima. Adscripción al Nivel 3 (Máster) del MECES de, página 33",
+      "id": "ugr-rd822-059"
+    },
+    {
+      "text": "¿Qué órgano debe emitir la resolución para que un título de Grado obtenga la adscripción al Nivel 3 (Máster) del MECES?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Ministerio de Educación"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Universidades"
+        },
+        {
+          "id": "C",
+          "text": "La Secretaría General de Universidades"
+        },
+        {
+          "id": "D",
+          "text": "La unidad tramitadora competente de la Secretaría General de Universidades"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional décima. Adscripción al Nivel 3 (Máster) del MECES de, página 33",
+      "id": "ugr-rd822-060"
+    },
+    {
+      "text": "¿Qué tipo de programas académicos pueden ofertar las universidades como experiencia docente piloto según el Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Programas académicos con recorridos sucesivos de un título de Grado y un título de Máster Universitario orientado a la especialización profesional."
+        },
+        {
+          "id": "B",
+          "text": "Programas académicos con recorridos sucesivos de un título de Grado y un título de Máster Universitario orientado a la investigación."
+        },
+        {
+          "id": "C",
+          "text": "Programas académicos con recorridos sucesivos de un título de Grado y un título de Doctorado."
+        },
+        {
+          "id": "D",
+          "text": "Programas académicos con recorridos sucesivos de un título de Grado y un título de Licenciatura."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional novena. Programas académicos con recorridos sucesivos en el, página 33",
+      "id": "ugr-rd822-061"
+    },
+    {
+      "text": "¿Qué estudiantes tendrán prioridad en la matrícula en el Máster Universitario vinculado en los programas académicos con recorridos sucesivos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los estudiantes que dispongan del título universitario oficial de Grado."
+        },
+        {
+          "id": "B",
+          "text": "Los estudiantes que estén cursando el último año del Grado."
+        },
+        {
+          "id": "C",
+          "text": "Los estudiantes que estén cursando el TFG."
+        },
+        {
+          "id": "D",
+          "text": "Los estudiantes que estén cursando el Máster Universitario."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional novena. Programas académicos con recorridos sucesivos en el, página 33",
+      "id": "ugr-rd822-062"
+    },
+    {
+      "text": "¿Qué organismo debe recibir el expediente para emitir la resolución de acuerdo con lo dispuesto en el artículo 26?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Ministerio de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Universidades"
+        },
+        {
+          "id": "C",
+          "text": "La Comisión Europea"
+        },
+        {
+          "id": "D",
+          "text": "La universidad solicitante"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional octava. Procedimiento de verificación y de renovación de la, página 33",
+      "id": "ugr-rd822-063"
+    },
+    {
+      "text": "Según el texto, si concluye el plazo de vigencia del sello Erasmus Mundus sin renovación, ¿qué deberán hacer las universidades que deseen continuar impartiendo el plan de estudios de dicha titulación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solicitar la renovación del sello Erasmus Mundus"
+        },
+        {
+          "id": "B",
+          "text": "Solicitar la modificación sustancial del plan de estudios sin la calificación de Erasmus Mundus"
+        },
+        {
+          "id": "C",
+          "text": "Solicitar la acreditación de la titulación a la Comisión Europea"
+        },
+        {
+          "id": "D",
+          "text": "Solicitar la inscripción del título en el RUCT"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional octava. Procedimiento de verificación y de renovación de la, página 33",
+      "id": "ugr-rd822-064"
+    },
+    {
+      "text": "¿Cuál es el plazo para solicitar la modificación del plan de estudios de los Grados de 180 créditos ECTS a 240 créditos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un año"
+        },
+        {
+          "id": "B",
+          "text": "Dos años"
+        },
+        {
+          "id": "C",
+          "text": "Tres años"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria primera. Grados de 180 créditos, página 35",
+      "id": "ugr-rd822-065"
+    },
+    {
+      "text": "¿Qué estudiantes podrán finalizar sus estudios con la duración iniciada en su plan de estudios, de forma excepcional?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Todos los estudiantes matriculados en Grados de 180 créditos ECTS"
+        },
+        {
+          "id": "B",
+          "text": "Los estudiantes matriculados en Grados de 180 créditos ECTS en la entrada en vigor del real decreto"
+        },
+        {
+          "id": "C",
+          "text": "Los estudiantes matriculados en Grados de 240 créditos ECTS"
+        },
+        {
+          "id": "D",
+          "text": "Los estudiantes matriculados en Grados de 180 créditos ECTS antes de la entrada en vigor del real decreto"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria primera. Grados de 180 créditos, página 35",
+      "id": "ugr-rd822-066"
+    },
+    {
+      "text": "¿Qué ocurre con los títulos universitarios oficiales de Grado o de Máster Universitario que se encuentran en proceso de verificación o establecimiento al entrar en vigor el Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deben modificarse para adaptarse a los nuevos ámbitos del conocimiento."
+        },
+        {
+          "id": "B",
+          "text": "Mantienen su adscripción a las ramas de conocimiento sin necesidad de modificar la memoria en evaluación."
+        },
+        {
+          "id": "C",
+          "text": "Se les otorga un plazo de un año para adaptarse a los cambios."
+        },
+        {
+          "id": "D",
+          "text": "Se eliminan y se crean nuevos títulos en línea con los nuevos ámbitos del conocimiento."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria segunda. Títulos en proceso de verificación o de establecimiento, página 35",
+      "id": "ugr-rd822-067"
+    },
+    {
+      "text": "¿Cuánto tiempo tienen las agencias de calidad de las Comunidades Autónomas para inscribirse en el EQAR si aún no lo están?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos años"
+        },
+        {
+          "id": "B",
+          "text": "Tres años"
+        },
+        {
+          "id": "C",
+          "text": "Cuatro años"
+        },
+        {
+          "id": "D",
+          "text": "Cinco años"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición transitoria cuarta. Agencias de aseguramiento de la calidad en proceso de, página 36",
+      "id": "ugr-rd822-068"
+    },
+    {
+      "text": "¿Qué deben solicitar los títulos universitarios oficiales de Grado y de Máster con reconocimiento Dual a la entrada en vigor del Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una modificación de su plan de estudios para adaptarse a los requisitos del artículo 22 del real decreto"
+        },
+        {
+          "id": "B",
+          "text": "Una modificación de su plan de estudios para adaptarse a los requisitos del artículo 21 del real decreto"
+        },
+        {
+          "id": "C",
+          "text": "Una modificación de su plan de estudios para adaptarse a los requisitos del artículo 23 del real decreto"
+        },
+        {
+          "id": "D",
+          "text": "Una modificación de su plan de estudios para adaptarse a los requisitos del artículo 24 del real decreto"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición transitoria octava. Enseñanzas universitarias oficiales que cuenten con un, página 36",
+      "id": "ugr-rd822-069"
+    },
+    {
+      "text": "¿Cuándo deben los títulos universitarios oficiales adscribirse a un campo de estudio según el Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En el plazo máximo de dos años a contar desde la entrada en vigor del real decreto."
+        },
+        {
+          "id": "B",
+          "text": "En el plazo máximo de cuatro años a contar desde la entrada en vigor del real decreto."
+        },
+        {
+          "id": "C",
+          "text": "En el plazo máximo de cinco años a contar desde la entrada en vigor del real decreto."
+        },
+        {
+          "id": "D",
+          "text": "En el plazo máximo de tres años a contar desde la entrada en vigor del real decreto."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria quinta. Adaptación de la adscripción a los campos de estudio y de, página 36",
+      "id": "ugr-rd822-070"
+    },
+    {
+      "text": "¿Cuánto tiempo tienen los Másteres Universitarios oficiales con una duración diferente a la establecida en el Real Decreto para adaptarse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos años"
+        },
+        {
+          "id": "B",
+          "text": "Tres años"
+        },
+        {
+          "id": "C",
+          "text": "Cuatro años"
+        },
+        {
+          "id": "D",
+          "text": "Cinco años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria sexta. Másteres oficiales con una duración diferente a la, página 36",
+      "id": "ugr-rd822-071"
+    },
+    {
+      "text": "¿Cuánto tiempo tienen los Másteres propios de las universidades para adaptar su denominación al formato establecido en el artículo 37 desde la entrada en vigor de la norma?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un año"
+        },
+        {
+          "id": "B",
+          "text": "Dos años"
+        },
+        {
+          "id": "C",
+          "text": "Tres años"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria séptima. Denominación de los Másteres propios de las, página 36",
+      "id": "ugr-rd822-072"
+    },
+    {
+      "text": "¿Cuánto tiempo tienen las titulaciones universitarias para adaptarse a los nuevos intervalos de créditos establecidos en el Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "hasta dos años"
+        },
+        {
+          "id": "B",
+          "text": "hasta tres años"
+        },
+        {
+          "id": "C",
+          "text": "hasta cuatro años"
+        },
+        {
+          "id": "D",
+          "text": "hasta cinco años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria tercera. Adaptación de las titulaciones al formato de las, página 36",
+      "id": "ugr-rd822-073"
+    },
+    {
+      "text": "¿Qué norma es derogada por el Real Decreto 822/2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Real Decreto 1393/2007, de 29 de octubre"
+        },
+        {
+          "id": "B",
+          "text": "Real Decreto 1393/2008, de 29 de octubre"
+        },
+        {
+          "id": "C",
+          "text": "Real Decreto 1393/2007, de 28 de octubre"
+        },
+        {
+          "id": "D",
+          "text": "Real Decreto 1393/2006, de 29 de octubre"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición derogatoria única. Derogación normativa, página 37",
+      "id": "ugr-rd822-074"
+    },
+    {
+      "text": "Según el texto, ¿cuál es la denominación que se utilizará cuando el concierto se refiera al hospital en su conjunto o abarque el 75 por ciento de sus servicios o unidades asistenciales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hospital asociado a la universidad"
+        },
+        {
+          "id": "B",
+          "text": "Hospital universitario"
+        },
+        {
+          "id": "C",
+          "text": "Centro de Atención Primaria"
+        },
+        {
+          "id": "D",
+          "text": "Institución sanitaria"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final primera. Modificación del Real Decreto 1558/1986, de 28 de junio, por el, página 37",
+      "id": "ugr-rd822-075"
+    },
+    {
+      "text": "¿Qué se indica en el párrafo b) del artículo 15.1 del Real Decreto 1509/2008, de 12 de septiembre, por el que se regula el Registro de Universidades, Centros y Títulos, en relación con los títulos de Grado y Máster?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El nombre del centro que los imparte."
+        },
+        {
+          "id": "B",
+          "text": "El ámbito de conocimiento al que están adscritos."
+        },
+        {
+          "id": "C",
+          "text": "La duración del curso académico."
+        },
+        {
+          "id": "D",
+          "text": "El idioma en que se imparte el título."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final segunda. Modificación del Real Decreto 1509/2008, de 12 de, página 37",
+      "id": "ugr-rd822-076"
+    },
+    {
+      "text": "¿Qué texto legal se modifica en el apartado uno del Real Decreto 822/2021, de organización de las enseñanzas universitarias?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Real Decreto 1002/2010, de 5 de agosto, sobre expedición de títulos universitarios oficiales"
+        },
+        {
+          "id": "B",
+          "text": "Real Decreto 99/2011, de 28 de enero, sobre cotutela de tesis doctorales"
+        },
+        {
+          "id": "C",
+          "text": "Real Decreto 822/2021, de organización de las enseñanzas universitarias"
+        },
+        {
+          "id": "D",
+          "text": "Real Decreto 1002/2010, de 5 de agosto, sobre cotutela de tesis doctorales"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición final tercera. Modificación del Real Decreto 1002/2010, de 5 de agosto, sobre, página 37",
+      "id": "ugr-rd822-077"
+    },
+    {
+      "text": "¿Cuál es la competencia exclusiva del Estado según el artículo 149.1.1.ª de la Constitución Española?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Regulación de las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos y en el cumplimiento de los deberes constitucionales."
+        },
+        {
+          "id": "B",
+          "text": "Regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales."
+        },
+        {
+          "id": "C",
+          "text": "Ambas anteriores."
+        },
+        {
+          "id": "D",
+          "text": "Regulación de las condiciones de obtención de títulos académicos y profesionales y las normas básicas para el desarrollo del artículo 27 de la Constitución."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición final cuarta. Título competencial, página 38",
+      "id": "ugr-rd822-078"
+    },
+    {
+      "text": "¿Quién está habilitado para dictar las disposiciones necesarias para el desarrollo y aplicación de este real decreto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Presidente de la República"
+        },
+        {
+          "id": "B",
+          "text": "La persona titular del Ministerio de Universidades"
+        },
+        {
+          "id": "C",
+          "text": "El Presidente del Congreso de los Diputados"
+        },
+        {
+          "id": "D",
+          "text": "El Rey de España"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final quinta. Habilitación para el desarrollo reglamentario, página 38",
+      "id": "ugr-rd822-079"
+    },
+    {
+      "text": "¿Cuándo entrará en vigor el Real Decreto 822/2021 según la norma?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A los 10 días de su publicación en el «Boletín Oficial del Estado»"
+        },
+        {
+          "id": "B",
+          "text": "A los 20 días de su publicación en el «Boletín Oficial del Estado»"
+        },
+        {
+          "id": "C",
+          "text": "A los 30 días de su publicación en el «Boletín Oficial del Estado»"
+        },
+        {
+          "id": "D",
+          "text": "A los 40 días de su publicación en el «Boletín Oficial del Estado»"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final sexta. Entrada en vigor, página 38",
+      "id": "ugr-rd822-080"
+    }
+  ]
+}

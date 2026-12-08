@@ -16,7 +16,8 @@ ROOT = Path(__file__).resolve().parent.parent
 QUESTION_RE = re.compile(r"^\s*(\d+)\.\s+(.*)$")
 OPTION_RE = re.compile(r"^\s*([ABCD])\)\s*(.*)$")
 ANSWER_RE = re.compile(r"^\s*Respuesta Correcta:\s*([ABCD])\s*$")
-FOOTER_RE = re.compile(r"^\s*Página\s+\d+\s+de\s+\d+\s*$")
+FOOTER_RE = re.compile(r"^\s*Página\s+(\d+)\s+de\s+\d+\s*$")
+PAGE_MARK = re.compile(r"^\x00PAGE (\d+)$")
 LETTERS = ("A", "B", "C", "D")
 
 # Respuestas leídas del PDF para comprobar que el corte de página no desalinea.
@@ -29,6 +30,7 @@ KNOWN = {
     299: "C",
     300: "D",
 }
+KNOWN_PAGES = {1: 1, 300: 85}
 
 
 def find_pdf() -> Path:
@@ -64,24 +66,31 @@ def collapse(parts: list[str]) -> str:
 
 
 def parse_questions(cleaned: str) -> list[dict]:
-    blocks: list[tuple[str, list[str]]] = []
+    blocks: list[tuple[str, int, list[str]]] = []
     current_number: str | None = None
+    current_page = 0
+    question_page = 0
     current_lines: list[str] = []
 
     for line in cleaned.splitlines():
+        page_mark = PAGE_MARK.match(line)
+        if page_mark:
+            current_page = int(page_mark.group(1))
+            continue
         match = QUESTION_RE.match(line)
         if match:
             if current_number is not None:
-                blocks.append((current_number, current_lines))
+                blocks.append((current_number, question_page, current_lines))
             current_number = match.group(1)
+            question_page = current_page
             current_lines = [match.group(2)]
         elif current_number is not None:
             current_lines.append(line)
     if current_number is not None:
-        blocks.append((current_number, current_lines))
+        blocks.append((current_number, question_page, current_lines))
 
     questions = []
-    for number_text, lines in blocks:
+    for number_text, page, lines in blocks:
         number = int(number_text)
         stem: list[str] = []
         options: dict[str, list[str]] = {}
@@ -110,6 +119,7 @@ def parse_questions(cleaned: str) -> list[dict]:
         questions.append(
             {
                 "number": number,
+                "page": page,
                 "text": text,
                 "options": rendered,
                 "correct": answer,
@@ -138,6 +148,11 @@ def validate(questions: list[dict]) -> None:
             for token in forbidden:
                 if token in option or token in question["text"]:
                     sys.exit(f"La pregunta {number} conserva texto de cabecera o pie ({token}).")
+        if question["page"] < 1:
+            sys.exit(f"La pregunta {number} no tiene página del PDF.")
+        expected_page = KNOWN_PAGES.get(number)
+        if expected_page and question["page"] != expected_page:
+            sys.exit(f"La pregunta {number} quedó en la página {question['page']}, se esperaba {expected_page}.")
         expected = KNOWN.get(number)
         if expected and question["correct"] != expected:
             sys.exit(
@@ -158,6 +173,7 @@ def to_bank(questions: list[dict]) -> dict:
                     {"id": letter, "text": question["options"][letter]} for letter in LETTERS
                 ],
                 "correct": question["correct"],
+                "feedback": f"Pregunta {question['number']}, página {question['page']} del repertorio",
             }
             for question in questions
         ],
@@ -167,7 +183,14 @@ def to_bank(questions: list[dict]) -> dict:
 def main() -> None:
     pdf = find_pdf()
     extracted = subprocess.check_output(["pdftotext", "-layout", str(pdf), "-"], text=True)
-    cleaned = "\n".join(clean_page(page) for page in extracted.split("\f"))
+    parts: list[str] = []
+    for page in extracted.split("\f"):
+        footer = next((FOOTER_RE.match(line) for line in page.splitlines() if FOOTER_RE.match(line)), None)
+        cleaned = clean_page(page)
+        if not cleaned.strip() or footer is None:
+            continue
+        parts.append(f"\x00PAGE {footer.group(1)}\n{cleaned}")
+    cleaned = "\n".join(parts)
     questions = parse_questions(cleaned)
     validate(questions)
     bank = to_bank(questions)

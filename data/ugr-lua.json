@@ -1,0 +1,5287 @@
+{
+  "id": "ugr-lua",
+  "title": "Ley 1/2026, Universitaria para Andalucía",
+  "source": "TEMA 3 Ley 1_2026, de 20 de febrero, Universitaria para Andalucía..pdf",
+  "questions": [
+    {
+      "text": "¿Cuál es el objetivo principal de la Ley 1/2026, Universitaria para Andalucía, según el artículo 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La ordenación y coordinación del sistema universitario andaluz."
+        },
+        {
+          "id": "B",
+          "text": "La regulación de las actividades de investigación realizadas en Andalucía."
+        },
+        {
+          "id": "C",
+          "text": "La promoción de la cooperación entre universidades andaluzas y extranjeras."
+        },
+        {
+          "id": "D",
+          "text": "La mejora de la infraestructura universitaria en Andalucía."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 1. Objeto, página 13",
+      "id": "ugr-lua-001"
+    },
+    {
+      "text": "¿Qué entidades integran el sistema universitario andaluz según el artículo 2 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sólo universidades públicas"
+        },
+        {
+          "id": "B",
+          "text": "Sólo universidades privadas"
+        },
+        {
+          "id": "C",
+          "text": "Universidades públicas y privadas, y sus centros y estructuras"
+        },
+        {
+          "id": "D",
+          "text": "Sólo centros y estructuras de las universidades"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 2. Sistema universitario andaluz, página 13",
+      "id": "ugr-lua-002"
+    },
+    {
+      "text": "Según el texto, cuál es el principio que garantiza la igualdad en la comunidad universitaria andaluza?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La autonomía universitaria"
+        },
+        {
+          "id": "B",
+          "text": "La participación activa en la vida universitaria"
+        },
+        {
+          "id": "C",
+          "text": "La igualdad, que garantice el principio de equidad para las personas que componen la comunidad universitaria"
+        },
+        {
+          "id": "D",
+          "text": "La prestación del servicio público"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 3. Principios informadores del sistema universitario andaluz, página 13",
+      "id": "ugr-lua-003"
+    },
+    {
+      "text": "¿Cuál es una de las potestades de las universidades públicas andaluzas según el artículo 6 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La potestad de reglamentación de su propio funcionamiento y organización."
+        },
+        {
+          "id": "B",
+          "text": "La potestad de establecer y explotar obras y servicios."
+        },
+        {
+          "id": "C",
+          "text": "La potestad de obligarse ante cualquier órgano administrativo."
+        },
+        {
+          "id": "D",
+          "text": "La potestad de obligarse ante cualquier órgano judicial."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 6. Prerrogativas y potestades de las universidades públicas de Andalucía, página 14",
+      "id": "ugr-lua-004"
+    },
+    {
+      "text": "¿Qué derechos tienen las universidades públicas andaluzas en relación con sus bienes según el artículo 6 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La imprescriptibilidad de sus derechos en los términos previstos en las leyes."
+        },
+        {
+          "id": "B",
+          "text": "La inembargabilidad de sus bienes y la imprescriptibilidad de sus derechos en los términos previstos en las leyes."
+        },
+        {
+          "id": "C",
+          "text": "La imprescriptibilidad de sus bienes y la inembargabilidad de sus derechos en los términos previstos en las leyes."
+        },
+        {
+          "id": "D",
+          "text": "La imprescriptibilidad de sus bienes y derechos en los términos previstos en las leyes, sin importar las leyes específicas."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 6. Prerrogativas y potestades de las universidades públicas de Andalucía, página 14",
+      "id": "ugr-lua-005"
+    },
+    {
+      "text": "¿Qué tipo de programas universitarios establecerán los contratos programa del modelo de financiación universitaria según el artículo 7 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Programas orientados a favorecer el desarrollo de la docencia, la investigación y la transferencia del conocimiento."
+        },
+        {
+          "id": "B",
+          "text": "Programas destinados a desarrollar iniciativas en favor del desarrollo económico y social de España."
+        },
+        {
+          "id": "C",
+          "text": "Programas enfocados en la formación de estudiantes de universidades extranjeras."
+        },
+        {
+          "id": "D",
+          "text": "Programas que promuevan la investigación en medicina y biotecnología."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 7. Docencia, investigación y transferencia de conocimiento, página 15",
+      "id": "ugr-lua-006"
+    },
+    {
+      "text": "Según el artículo 7 de la Ley Universitaria para Andalucía, ¿qué tipo de investigación reconocerá la Comunidad Autónoma de Andalucía como de especial valor y de financiación preferente en sus planes de investigación, innovación y desarrollo tecnológico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La investigación encaminada a dar solución a los retos de la sociedad."
+        },
+        {
+          "id": "B",
+          "text": "La investigación en medicina y biotecnología."
+        },
+        {
+          "id": "C",
+          "text": "La investigación en física y matemáticas."
+        },
+        {
+          "id": "D",
+          "text": "La investigación en ciencias sociales y humanidades."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 7. Docencia, investigación y transferencia de conocimiento, página 15",
+      "id": "ugr-lua-007"
+    },
+    {
+      "text": "¿Qué tipo de formación deberá impulsar la universidad según el artículo 9 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Formación inicial y continuada de todo su profesorado"
+        },
+        {
+          "id": "B",
+          "text": "Formación inicial y continua para estudiantes"
+        },
+        {
+          "id": "C",
+          "text": "Formación inicial para nuevos profesores y formación continuada para administrativos"
+        },
+        {
+          "id": "D",
+          "text": "Formación inicial para profesores jubilados"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 9. Formación docente, página 15",
+      "id": "ugr-lua-008"
+    },
+    {
+      "text": "¿Quién determinará el contenido mínimo del programa de garantía de la calidad docente en el sistema universitario andaluz?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Junta de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "La ACCUA"
+        },
+        {
+          "id": "C",
+          "text": "El Consejo de Rectores de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "El Ministerio de Educación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 10. Evaluación de la docencia, página 16",
+      "id": "ugr-lua-009"
+    },
+    {
+      "text": "¿Según el artículo 11 de la Ley Universitaria para Andalucía, quién debe emitir un informe previo favorable sobre la adecuación de los planes de estudios a los objetivos y criterios establecidos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "La Comisión Académica y de Programación del Consejo Andaluz de Coordinación Universitaria"
+        },
+        {
+          "id": "C",
+          "text": "La Consejería competente en materia de universidades"
+        },
+        {
+          "id": "D",
+          "text": "La Junta de Andalucía"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 11. Enseñanzas y planes de estudios, página 16",
+      "id": "ugr-lua-010"
+    },
+    {
+      "text": "¿Qué órgano establece el porcentaje de contenidos mínimos comunes para títulos similares impartidos por diferentes universidades públicas andaluzas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Universidades"
+        },
+        {
+          "id": "B",
+          "text": "La Comisión Académica y de Programación del Consejo Andaluz de Coordinación Universitaria"
+        },
+        {
+          "id": "C",
+          "text": "La Consejería competente en materia de universidades"
+        },
+        {
+          "id": "D",
+          "text": "La Junta de Andalucía"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 11. Enseñanzas y planes de estudios, página 16",
+      "id": "ugr-lua-011"
+    },
+    {
+      "text": "Según el texto, qué nivel mínimo de conocimiento de lengua extranjera debe alcanzar el estudiantado a la finalización de sus estudios universitarios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nivel A2"
+        },
+        {
+          "id": "B",
+          "text": "Nivel B1"
+        },
+        {
+          "id": "C",
+          "text": "Nivel B2"
+        },
+        {
+          "id": "D",
+          "text": "Nivel C1"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 13. Competencia lingüística, página 17",
+      "id": "ugr-lua-012"
+    },
+    {
+      "text": "Según el texto, qué figura académica requiere un nivel suficiente de conocimiento de una lengua extranjera como requisito necesario para su incorporación a una universidad pública?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ayudante de enseñanza"
+        },
+        {
+          "id": "B",
+          "text": "Profesor asociado"
+        },
+        {
+          "id": "C",
+          "text": "Ayudante doctor"
+        },
+        {
+          "id": "D",
+          "text": "Profesor titular"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 13. Competencia lingüística, página 17",
+      "id": "ugr-lua-013"
+    },
+    {
+      "text": "¿Quién o qué organismo debe autorizar la implantación y supresión de títulos universitarios oficiales en las universidades andaluzas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "El Ministerio de Educación Nacional"
+        },
+        {
+          "id": "C",
+          "text": "El Consejo de Gobierno de las universidades andaluzas"
+        },
+        {
+          "id": "D",
+          "text": "El Patronato de la Universidad Internacional de Andalucía"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 14. Implantación y supresión de títulos universitarios oficiales, página 17",
+      "id": "ugr-lua-014"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para resolver el procedimiento de implantación o supresión de títulos universitarios oficiales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos meses"
+        },
+        {
+          "id": "B",
+          "text": "Tres meses"
+        },
+        {
+          "id": "C",
+          "text": "Cuatro meses"
+        },
+        {
+          "id": "D",
+          "text": "Un mes"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 14. Implantación y supresión de títulos universitarios oficiales, página 17",
+      "id": "ugr-lua-015"
+    },
+    {
+      "text": "¿Quién aprueba los títulos propios en las universidades privadas de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Gobierno"
+        },
+        {
+          "id": "B",
+          "text": "El rectorado"
+        },
+        {
+          "id": "C",
+          "text": "La Junta de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "El Ministerio de Educación"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 15. Títulos universitarios propios, página 17",
+      "id": "ugr-lua-016"
+    },
+    {
+      "text": "Según el texto, ¿qué entidad debe garantizar la calidad de los títulos propios en las universidades andaluzas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Junta de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "El Ministerio de Educación"
+        },
+        {
+          "id": "C",
+          "text": "La ACCUA"
+        },
+        {
+          "id": "D",
+          "text": "La universidad que imparte el título"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 15. Títulos universitarios propios, página 17",
+      "id": "ugr-lua-017"
+    },
+    {
+      "text": "¿Cuál es el porcentaje mínimo del presupuesto que las universidades andaluzas deben dedicar a programas propios de investigación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3%"
+        },
+        {
+          "id": "B",
+          "text": "4%"
+        },
+        {
+          "id": "C",
+          "text": "5%"
+        },
+        {
+          "id": "D",
+          "text": "6%"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 17. Investigación, página 18",
+      "id": "ugr-lua-018"
+    },
+    {
+      "text": "¿Qué órgano independiente se encarga de coordinar la integridad científica y el comportamiento responsable en la actividad investigadora universitaria en Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Rectores de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "El órgano colegiado independiente competente en materia de integridad científica y de investigación responsable definido en la normativa autonómica vigente en materia de ciencia, tecnología e innovación"
+        },
+        {
+          "id": "C",
+          "text": "El Ministerio de Ciencia e Innovación"
+        },
+        {
+          "id": "D",
+          "text": "La Agencia Andaluza de Investigación y Tecnología"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 17. Investigación, página 18",
+      "id": "ugr-lua-019"
+    },
+    {
+      "text": "¿Según el artículo 18 de la Ley 1/2026, Universitaria para Andalucía, qué deben atender las estructuras de investigación universitarias?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La normativa existente en materia de ciencia, tecnología e innovación"
+        },
+        {
+          "id": "B",
+          "text": "La normativa reguladora de la clasificación, acreditación y registro de los agentes del Sistema Andaluz del Conocimiento"
+        },
+        {
+          "id": "C",
+          "text": "Ambas opciones anteriores"
+        },
+        {
+          "id": "D",
+          "text": "La normativa existente en materia de ciencia, tecnología e innovación y la normativa reguladora de la clasificación, acreditación y registro de los agentes del Sistema Andaluz del Conocimiento"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 18. Estructuras de investigación, página 19",
+      "id": "ugr-lua-020"
+    },
+    {
+      "text": "¿Cuál es la duración del contrato laboral específico para el personal investigador en formación según la normativa de aplicación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Indeterminada"
+        },
+        {
+          "id": "B",
+          "text": "Establecida por la universidad"
+        },
+        {
+          "id": "C",
+          "text": "Determinada"
+        },
+        {
+          "id": "D",
+          "text": "Establecida en la normativa de aplicación"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 20. Personal investigador en formación, página 20",
+      "id": "ugr-lua-021"
+    },
+    {
+      "text": "¿Qué tipo de formación debe contar el personal investigador en formación para realizar el programa de doctorado con oportunidades nacionales e internacionales de empleabilidad y desarrollo profesional?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Académica"
+        },
+        {
+          "id": "B",
+          "text": "Práctica"
+        },
+        {
+          "id": "C",
+          "text": "Académica y práctica"
+        },
+        {
+          "id": "D",
+          "text": "Académica o práctica"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 20. Personal investigador en formación, página 20",
+      "id": "ugr-lua-022"
+    },
+    {
+      "text": "¿Según el artículo 21 de la Ley 1/2026, Universitaria para Andalucía, qué aspecto es evaluado en la acreditación de las figuras del profesorado universitario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La investigación científica"
+        },
+        {
+          "id": "B",
+          "text": "La transferencia e intercambio del conocimiento e innovación"
+        },
+        {
+          "id": "C",
+          "text": "La participación en proyectos internacionales"
+        },
+        {
+          "id": "D",
+          "text": "La formación de estudiantes de grado"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 21. Transferencia e intercambio del conocimiento e innovación, página 20",
+      "id": "ugr-lua-023"
+    },
+    {
+      "text": "¿Qué tipo de acuerdos promueve la Consejería competente en materia de universidades para facilitar la transferencia con pymes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acuerdos de colaboración y licencia"
+        },
+        {
+          "id": "B",
+          "text": "Acuerdos de formación y desarrollo"
+        },
+        {
+          "id": "C",
+          "text": "Acuerdos de cooperación internacional"
+        },
+        {
+          "id": "D",
+          "text": "Acuerdos de investigación conjunta"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 21. Transferencia e intercambio del conocimiento e innovación, página 20",
+      "id": "ugr-lua-024"
+    },
+    {
+      "text": "¿Según el artículo 22 de la Ley 1/2026, Universitaria para Andalucía, qué entidad debe autorizar la exención de incompatibilidad para el personal al servicio de las Administraciones públicas que participe en empresas del conocimiento?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La persona titular de la Consejería competente en materia de universidades"
+        },
+        {
+          "id": "B",
+          "text": "El rector de la universidad"
+        },
+        {
+          "id": "C",
+          "text": "El presidente de la Junta de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "El director general de universidades"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 22. Entidades o empresas basadas en el conocimiento, página 21",
+      "id": "ugr-lua-025"
+    },
+    {
+      "text": "¿Según el artículo 22 de la Ley 1/2026, Universitaria para Andalucía, qué órgano debe emitir un informe previo a la aprobación de las normas de organización de las universidades privadas para las entidades o empresas basadas en el conocimiento?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo Social"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno de la universidad"
+        },
+        {
+          "id": "C",
+          "text": "El órgano de gobierno de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "El órgano de dirección de la universidad"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 22. Entidades o empresas basadas en el conocimiento, página 21",
+      "id": "ugr-lua-026"
+    },
+    {
+      "text": "¿Qué tipo de repositorio se creará en Andalucía según la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un repositorio institucional abierto de carácter nacional"
+        },
+        {
+          "id": "B",
+          "text": "Un repositorio institucional abierto de carácter autonómico"
+        },
+        {
+          "id": "C",
+          "text": "Un repositorio institucional cerrado de carácter autonómico"
+        },
+        {
+          "id": "D",
+          "text": "Un repositorio institucional abierto de carácter internacional"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 23. Ciencia abierta y ciudadana, página 21",
+      "id": "ugr-lua-027"
+    },
+    {
+      "text": "Según la Ley 1/2026, Universitaria para Andalucía, ¿qué tipo de interacción debe proporcionar el repositorio institucional con el sector productivo y la sociedad andaluza?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interacción manual"
+        },
+        {
+          "id": "B",
+          "text": "Interacción automática"
+        },
+        {
+          "id": "C",
+          "text": "Interacción semiautomática"
+        },
+        {
+          "id": "D",
+          "text": "Interacción de carácter cerrado"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 23. Ciencia abierta y ciudadana, página 21",
+      "id": "ugr-lua-028"
+    },
+    {
+      "text": "¿Qué entidad es responsable de facilitar la participación del sistema universitario público andaluz en las compras públicas de innovación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Junta de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "El Ministerio de Ciencia e Innovación"
+        },
+        {
+          "id": "C",
+          "text": "La Comunidad Autónoma de Madrid"
+        },
+        {
+          "id": "D",
+          "text": "La Universidad de Granada"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 24. Participación del sistema público universitario andaluz en la compra pública de, página 21",
+      "id": "ugr-lua-029"
+    },
+    {
+      "text": "¿Quiénes forman parte de la comunidad universitaria andaluza según el artículo 25 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Personal docente e investigador, personal técnico y estudiantado"
+        },
+        {
+          "id": "B",
+          "text": "Personal docente e investigador, personal técnico, de gestión, de administración y de servicios, y estudiantado"
+        },
+        {
+          "id": "C",
+          "text": "Personal docente e investigador, personal técnico y de administración y servicios"
+        },
+        {
+          "id": "D",
+          "text": "Personal docente e investigador, personal de gestión y estudiantado"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 25. Composición de la comunidad universitaria, página 21",
+      "id": "ugr-lua-030"
+    },
+    {
+      "text": "¿Qué valores promoverán las universidades andaluzas entre sus integrantes según el artículo 26 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La responsabilidad individual, la igualdad, la inclusión y la cultura emprendedora"
+        },
+        {
+          "id": "B",
+          "text": "La libertad, la fraternidad, la igualdad y el pluralismo político"
+        },
+        {
+          "id": "C",
+          "text": "La unidad, la justicia, la igualdad y el voluntariado"
+        },
+        {
+          "id": "D",
+          "text": "La fraternidad, la cooperación al desarrollo, la cultura emprendedora y la justicia"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 26. Fomento de una comunidad en valores, página 21",
+      "id": "ugr-lua-031"
+    },
+    {
+      "text": "¿Qué deben garantizar las universidades andaluzas con el apoyo de las consejerías competentes para el estudiantado y demás miembros con discapacidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La igualdad de oportunidades eliminando cualquier forma de discriminación"
+        },
+        {
+          "id": "B",
+          "text": "El acceso a estudios universitarios adaptados a sus capacidades"
+        },
+        {
+          "id": "C",
+          "text": "Las adaptaciones curriculares necesarias para culminar sus estudios"
+        },
+        {
+          "id": "D",
+          "text": "La reserva de plazas para personas con discapacidad en empleo público"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 28. Comunidad universitaria con discapacidad, página 22",
+      "id": "ugr-lua-032"
+    },
+    {
+      "text": "¿Qué deberán aplicar las universidades andaluzas, la consejería competente en materia de personas con discapacidad y la consejería competente en materia de universidades con respecto a los datos personales necesarios para la finalidad de garantizar la igualdad real y efectiva de oportunidades?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Medidas técnicas y organizativas que garanticen su seguridad y confidencialidad"
+        },
+        {
+          "id": "B",
+          "text": "Adaptaciones curriculares necesarias para culminar sus estudios"
+        },
+        {
+          "id": "C",
+          "text": "Estudios propios adaptados a sus capacidades"
+        },
+        {
+          "id": "D",
+          "text": "Reservas de plazas para personas con discapacidad en empleo público"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 28. Comunidad universitaria con discapacidad, página 22",
+      "id": "ugr-lua-033"
+    },
+    {
+      "text": "¿Qué tipo de actuaciones pueden realizar las universidades andaluzas en cooperación con la Administración de la Junta de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Realizar actividades culturales en Andalucía."
+        },
+        {
+          "id": "B",
+          "text": "Colaborar en proyectos de investigación científica."
+        },
+        {
+          "id": "C",
+          "text": "Realizar actuaciones de cooperación internacional para el desarrollo."
+        },
+        {
+          "id": "D",
+          "text": "Realizar programas de formación en competencias digitales."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 30. Cooperación al desarrollo, página 23",
+      "id": "ugr-lua-034"
+    },
+    {
+      "text": "¿Según la Ley 1/2026, Universitaria para Andalucía, qué papel tienen las universidades andaluzas en materia de cooperación al desarrollo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Son responsables de la planificación de la cooperación al desarrollo."
+        },
+        {
+          "id": "B",
+          "text": "Son interlocutores de la Administración de la Junta de Andalucía."
+        },
+        {
+          "id": "C",
+          "text": "Son encargados de la ejecución de proyectos de cooperación al desarrollo."
+        },
+        {
+          "id": "D",
+          "text": "Son gestores de fondos destinados a la cooperación al desarrollo."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 30. Cooperación al desarrollo, página 23",
+      "id": "ugr-lua-035"
+    },
+    {
+      "text": "¿Quiénes desarrollarán estrategias de coordinación de las actividades orientadas al emprendimiento según el artículo 31 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las universidades andaluzas en colaboración con las Administraciones públicas autonómica y local."
+        },
+        {
+          "id": "B",
+          "text": "Las universidades andaluzas en colaboración con las Administraciones públicas autonómica y local, así como con los agentes económicos y sociales."
+        },
+        {
+          "id": "C",
+          "text": "Las universidades andaluzas en colaboración con las Administraciones públicas estatal y autonómica."
+        },
+        {
+          "id": "D",
+          "text": "Las universidades andaluzas en colaboración con las Administraciones públicas estatal y local."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 31. Emprendimiento universitario, página 23",
+      "id": "ugr-lua-036"
+    },
+    {
+      "text": "¿Quién aprueba el reglamento del régimen disciplinario del estudiantado universitario en las universidades públicas andaluzas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Consejería competente en materia de universidades"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo Andaluz de Coordinación Universitaria"
+        },
+        {
+          "id": "C",
+          "text": "El rector de cada universidad"
+        },
+        {
+          "id": "D",
+          "text": "El estudiantado universitario"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 32. Convivencia universitaria, página 23",
+      "id": "ugr-lua-037"
+    },
+    {
+      "text": "¿Qué tipo de colaboración podrán desarrollar las universidades públicas con las Administraciones públicas y los agentes económicos y sociales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estrategias de coordinación conjuntas de atención al envejecimiento activo"
+        },
+        {
+          "id": "B",
+          "text": "Programas de formación en tecnologías de la información"
+        },
+        {
+          "id": "C",
+          "text": "Proyectos de investigación en medicina preventiva"
+        },
+        {
+          "id": "D",
+          "text": "Campamentos de verano para estudiantes universitarios"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 33. Envejecimiento activo, página 23",
+      "id": "ugr-lua-038"
+    },
+    {
+      "text": "Según el texto, el estudiantado tiene derecho a un servicio público de educación superior de calidad independientemente de su situación económica y social. ¿Cuál es el derecho mencionado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un servicio público de educación superior de calidad independientemente de su situación económica y social."
+        },
+        {
+          "id": "B",
+          "text": "Un servicio público de educación superior de calidad independientemente de su situación académica."
+        },
+        {
+          "id": "C",
+          "text": "Un servicio público de educación superior de calidad independientemente de su situación laboral."
+        },
+        {
+          "id": "D",
+          "text": "Un servicio público de educación superior de calidad independientemente de su situación familiar."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 34. Derechos del estudiantado, página 24",
+      "id": "ugr-lua-039"
+    },
+    {
+      "text": "¿Cuál es el derecho del estudiantado relacionado con la igualdad de oportunidades en el acceso y la libre elección de los estudios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La igualdad de oportunidades en el acceso y la libre elección de los estudios, de acuerdo con la capacidad del sistema universitario público andaluz."
+        },
+        {
+          "id": "B",
+          "text": "La igualdad de oportunidades en el acceso y la libre elección de los estudios, de acuerdo con la capacidad del sistema universitario público estatal."
+        },
+        {
+          "id": "C",
+          "text": "La igualdad de oportunidades en el acceso y la libre elección de los estudios, de acuerdo con la capacidad del sistema universitario público europeo."
+        },
+        {
+          "id": "D",
+          "text": "La igualdad de oportunidades en el acceso y la libre elección de los estudios, de acuerdo con la capacidad del sistema universitario público internacional."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 34. Derechos del estudiantado, página 24",
+      "id": "ugr-lua-040"
+    },
+    {
+      "text": "¿Quién debe emitir un informe previo al ejercicio del paro académico según el artículo 35 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo Andaluz de Coordinación Universitaria"
+        },
+        {
+          "id": "B",
+          "text": "El Ministerio de Educación"
+        },
+        {
+          "id": "C",
+          "text": "La Federación Andaluza de Estudiantes"
+        },
+        {
+          "id": "D",
+          "text": "La Asamblea de Andalucía"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 35. Paro académico, página 25",
+      "id": "ugr-lua-041"
+    },
+    {
+      "text": "¿Cuál es la obligación del estudiantado universitario en relación con los estatutos y demás normas reglamentarias de la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Conocerlos y cumplirlos"
+        },
+        {
+          "id": "B",
+          "text": "Estudiarlos"
+        },
+        {
+          "id": "C",
+          "text": "Proporcionarlos"
+        },
+        {
+          "id": "D",
+          "text": "Ignorarlos"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 36. Deberes del estudiantado, página 26",
+      "id": "ugr-lua-042"
+    },
+    {
+      "text": "¿Qué porcentaje mínimo del presupuesto deben destinar las universidades y centros adscritos privados al establecimiento del programa de becas y ayudas al estudio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un 2%"
+        },
+        {
+          "id": "B",
+          "text": "Un 3%"
+        },
+        {
+          "id": "C",
+          "text": "Un 4%"
+        },
+        {
+          "id": "D",
+          "text": "Un 5%"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 37. Becas y ayudas al estudio, página 26",
+      "id": "ugr-lua-043"
+    },
+    {
+      "text": "¿Qué medidas adoptará la Consejería competente en materia de vivienda para gestionar el parque público de residencias y alojamientos para el estudiantado universitario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ampliar y gestionar el parque público de residencias a precios regulados."
+        },
+        {
+          "id": "B",
+          "text": "Ampliar y gestionar el parque público de residencias a precios regulados y asequibles."
+        },
+        {
+          "id": "C",
+          "text": "Ampliar y gestionar el parque público de residencias a precios regulados, asequibles y promoverlo."
+        },
+        {
+          "id": "D",
+          "text": "Ampliar, gestionar y promover el parque público de residencias a precios regulados y asequibles."
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 37. Becas y ayudas al estudio, página 26",
+      "id": "ugr-lua-044"
+    },
+    {
+      "text": "¿Qué tipo de planificación estratégica deben establecer las universidades públicas andaluzas según el artículo 39 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anual de dotación de plazas de personal docente e investigador"
+        },
+        {
+          "id": "B",
+          "text": "Plurianual de dotación de plazas de personal docente e investigador"
+        },
+        {
+          "id": "C",
+          "text": "Plurianual de dotación de plazas de personal administrativo"
+        },
+        {
+          "id": "D",
+          "text": "Anual de dotación de plazas de personal de servicios generales"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 39. Gestión de plantillas, página 27",
+      "id": "ugr-lua-045"
+    },
+    {
+      "text": "¿Quién aprueba las ofertas de empleo público y las convocatorias remitidas por las universidades públicas andaluzas según el artículo 39 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El rector de cada universidad"
+        },
+        {
+          "id": "B",
+          "text": "La persona titular de la Consejería competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "El presidente de la comunidad autónoma"
+        },
+        {
+          "id": "D",
+          "text": "El consejo de gobierno de cada universidad"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 39. Gestión de plantillas, página 27",
+      "id": "ugr-lua-046"
+    },
+    {
+      "text": "¿Qué tipo de personal docente e investigador de las universidades públicas andaluzas puede realizar tareas de dirección de centros públicos de investigación ajenos a su universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Personal docente e investigador funcionario y contratado a tiempo completo"
+        },
+        {
+          "id": "B",
+          "text": "Personal docente e investigador funcionario"
+        },
+        {
+          "id": "C",
+          "text": "Personal docente e investigador contratado a tiempo completo"
+        },
+        {
+          "id": "D",
+          "text": "Personal docente e investigador a tiempo parcial"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 41. Colaboración del personal docente e investigador con agentes del, página 28",
+      "id": "ugr-lua-047"
+    },
+    {
+      "text": "¿Qué organismo debe informar favorablemente de las condiciones de la adscripción y el complemento económico antes de que se establezcan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Dirección General de Presupuestos"
+        },
+        {
+          "id": "B",
+          "text": "La Dirección General de Investigación"
+        },
+        {
+          "id": "C",
+          "text": "La Dirección General de Personal"
+        },
+        {
+          "id": "D",
+          "text": "La Dirección General de Finanzas"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 41. Colaboración del personal docente e investigador con agentes del, página 28",
+      "id": "ugr-lua-048"
+    },
+    {
+      "text": "¿Cómo se realiza el acceso a las plazas de profesor titular y de catedrático de acuerdo con el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Por concurso con convocatoria privada"
+        },
+        {
+          "id": "B",
+          "text": "Por concurso con convocatoria pública"
+        },
+        {
+          "id": "C",
+          "text": "Por concurso sin convocatoria"
+        },
+        {
+          "id": "D",
+          "text": "Por concurso con convocatoria pública basada en los principios de igualdad, mérito, capacidad y publicidad"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 42. Selección y concursos de los cuerpos docentes universitarios, página 29",
+      "id": "ugr-lua-049"
+    },
+    {
+      "text": "Según el texto, ¿qué medio de publicación deberá incluirse las convocatorias de plazas de profesorado funcionario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En el Boletín Oficial del Estado"
+        },
+        {
+          "id": "B",
+          "text": "En el Boletín Oficial de la Comunidad Autónoma de Andalucía"
+        },
+        {
+          "id": "C",
+          "text": "En la plataforma EURAXESS de la Comisión Europea"
+        },
+        {
+          "id": "D",
+          "text": "En el Boletín Oficial de la Junta de Andalucía y en la plataforma EURAXESS para aquellas plazas que deban desarrollar labores de investigación"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 42. Selección y concursos de los cuerpos docentes universitarios, página 29",
+      "id": "ugr-lua-050"
+    },
+    {
+      "text": "¿Según el artículo 43 de la Ley 1/2026, Universitaria para Andalucía, quién puede establecer la asignación singular e individualizada de los complementos retributivos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "El Ministerio de Educación"
+        },
+        {
+          "id": "C",
+          "text": "La Agencia Nacional de Evaluación de la Calidad y Acreditación (ANECA)"
+        },
+        {
+          "id": "D",
+          "text": "La Universidad de Granada"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 43. Régimen retributivo de los cuerpos docentes universitarios, página 29",
+      "id": "ugr-lua-051"
+    },
+    {
+      "text": "¿Según el artículo 43 de la Ley 1/2026, Universitaria para Andalucía, qué tipo de actividad está ligada a la asignación de complementos retributivos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Actividad docente"
+        },
+        {
+          "id": "B",
+          "text": "Actividad de investigación"
+        },
+        {
+          "id": "C",
+          "text": "Gestión universitaria"
+        },
+        {
+          "id": "D",
+          "text": "Actividad docente, investigación y gestión"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 43. Régimen retributivo de los cuerpos docentes universitarios, página 29",
+      "id": "ugr-lua-052"
+    },
+    {
+      "text": "¿Qué tipo de programas conjuntos impulsarán las universidades andaluzas para fomentar la formación del personal docente e investigador?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Programas de formación continua y movilidad."
+        },
+        {
+          "id": "B",
+          "text": "Programas de formación técnica y lingüística."
+        },
+        {
+          "id": "C",
+          "text": "Programas de formación en competencias digitales."
+        },
+        {
+          "id": "D",
+          "text": "Programas de formación en habilidades directivas."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 44. Formación, licencias y movilidad, página 29",
+      "id": "ugr-lua-053"
+    },
+    {
+      "text": "¿Qué tipo de licencias establece el artículo para permitir el intercambio académico del personal docente e investigador?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Licencias anuales."
+        },
+        {
+          "id": "B",
+          "text": "Licencias semestrales."
+        },
+        {
+          "id": "C",
+          "text": "Licencias septenales."
+        },
+        {
+          "id": "D",
+          "text": "Licencias decenales."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 44. Formación, licencias y movilidad, página 29",
+      "id": "ugr-lua-054"
+    },
+    {
+      "text": "¿Según el artículo 45 de la Ley Universitaria para Andalucía, qué tipo de contratación pueden realizar las universidades públicas en régimen laboral?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solo contratación de personal administrativo"
+        },
+        {
+          "id": "B",
+          "text": "Contratación de profesorado y personal investigador"
+        },
+        {
+          "id": "C",
+          "text": "Contratación de personal docente sin investigador"
+        },
+        {
+          "id": "D",
+          "text": "Contratación de personal de limpieza y mantenimiento"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 45. Modalidades de contratación, página 30",
+      "id": "ugr-lua-055"
+    },
+    {
+      "text": "¿Qué legislación se menciona en el artículo 45 de la Ley Universitaria para Andalucía como base para la contratación de personal investigador?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Ley Orgánica 2/2023 de 22 de marzo"
+        },
+        {
+          "id": "B",
+          "text": "La Ley 14/2011 de 1 de junio"
+        },
+        {
+          "id": "C",
+          "text": "La Ley de Presupuestos Generales del Estado"
+        },
+        {
+          "id": "D",
+          "text": "La Ley de Ciencia y Tecnología"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 45. Modalidades de contratación, página 30",
+      "id": "ugr-lua-056"
+    },
+    {
+      "text": "¿Cuál es la duración máxima del contrato de profesorado ayudante según la Ley Universitaria para Andalucía de 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos años"
+        },
+        {
+          "id": "B",
+          "text": "Tres años"
+        },
+        {
+          "id": "C",
+          "text": "Cuatro años"
+        },
+        {
+          "id": "D",
+          "text": "Cinco años"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 46. Profesorado ayudante, página 30",
+      "id": "ugr-lua-057"
+    },
+    {
+      "text": "¿Para qué tipo de universidades está previsto el contrato de profesorado ayudante doctor según la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Privadas"
+        },
+        {
+          "id": "B",
+          "text": "Públicas"
+        },
+        {
+          "id": "C",
+          "text": "Internacionales"
+        },
+        {
+          "id": "D",
+          "text": "Comunitarias"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 47. Profesorado ayudante doctor, página 30",
+      "id": "ugr-lua-058"
+    },
+    {
+      "text": "¿Cuál es la agencia encargada de la acreditación para el profesorado permanente laboral según la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ACCUA"
+        },
+        {
+          "id": "B",
+          "text": "ANECA"
+        },
+        {
+          "id": "C",
+          "text": "Agencia Andaluza de Evaluación"
+        },
+        {
+          "id": "D",
+          "text": "Agencia Nacional de Evaluación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 48. Profesorado permanente laboral, página 30",
+      "id": "ugr-lua-059"
+    },
+    {
+      "text": "¿Quién puede ser contratado como profesorado singular invitado según el artículo 51 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Profesores universitarios de reconocido prestigio"
+        },
+        {
+          "id": "B",
+          "text": "Profesionales de singular prestigio y muy destacado reconocimiento en el mundo académico, cultural o empresarial"
+        },
+        {
+          "id": "C",
+          "text": "Investigadores de cualquier nivel de reconocimiento"
+        },
+        {
+          "id": "D",
+          "text": "Docentes de cualquier universidad pública o privada"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 51. Profesorado visitante y profesorado singular invitado, página 31",
+      "id": "ugr-lua-060"
+    },
+    {
+      "text": "¿Cuál es una de las funciones del profesorado visitante según el artículo 51 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Realizar tareas de transferencia e innovación"
+        },
+        {
+          "id": "B",
+          "text": "Realizar tareas de transferencia e intercambio de conocimiento"
+        },
+        {
+          "id": "C",
+          "text": "Realizar tareas de transferencia e intercambio de conocimiento e innovación"
+        },
+        {
+          "id": "D",
+          "text": "Realizar tareas de transferencia e innovación sin intercambio de conocimiento"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 51. Profesorado visitante y profesorado singular invitado, página 31",
+      "id": "ugr-lua-061"
+    },
+    {
+      "text": "¿Según el artículo 53 de la Ley Universitaria para Andalucía, qué entidad puede evaluar el curriculum vitae de las candidaturas al profesorado distinguido?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La universidad solicitante"
+        },
+        {
+          "id": "B",
+          "text": "La ACCUA"
+        },
+        {
+          "id": "C",
+          "text": "El Ministerio de Educación"
+        },
+        {
+          "id": "D",
+          "text": "La Junta de Andalucía"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 53. Profesorado distinguido, página 32",
+      "id": "ugr-lua-062"
+    },
+    {
+      "text": "¿Cuál es la adscripción principal del profesorado contratado según el artículo 54 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A un departamento o instituto universitario de investigación"
+        },
+        {
+          "id": "B",
+          "text": "A un centro de investigación externo"
+        },
+        {
+          "id": "C",
+          "text": "A una facultad o escuela"
+        },
+        {
+          "id": "D",
+          "text": "A un consejo de dirección universitaria"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 54. Adscripción del profesorado y personal científico e investigador contratado, página 32",
+      "id": "ugr-lua-063"
+    },
+    {
+      "text": "¿Según el artículo 55 de la Ley Universitaria para Andalucía, qué figura de profesorado está excluida de la contratación mediante concurso público?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Profesor visitante"
+        },
+        {
+          "id": "B",
+          "text": "Profesor asociado"
+        },
+        {
+          "id": "C",
+          "text": "Profesor emérito"
+        },
+        {
+          "id": "D",
+          "text": "Profesor distinguido"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 55. Selección del profesorado contratado, página 32",
+      "id": "ugr-lua-064"
+    },
+    {
+      "text": "¿Según el artículo 55 de la Ley Universitaria para Andalucía, qué órgano debe aprobar las convocatorias de plazas de profesorado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Consejería competente en materia de universidades"
+        },
+        {
+          "id": "B",
+          "text": "El rectorado de la universidad"
+        },
+        {
+          "id": "C",
+          "text": "El consejo de gobierno de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "El tribunal de selección de profesorado"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 55. Selección del profesorado contratado, página 32",
+      "id": "ugr-lua-065"
+    },
+    {
+      "text": "¿Quién regulará el régimen retributivo del personal docente e investigador contratado en las universidades públicas de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Gobierno de la universidad"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo Social"
+        },
+        {
+          "id": "C",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "La ACCUA"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 56. Régimen retributivo del personal docente e investigador laboral, página 33",
+      "id": "ugr-lua-066"
+    },
+    {
+      "text": "¿Qué organismo debe emitir un informe favorable para que el Consejo Social pueda acordar la asignación de complementos retributivos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Gobierno de la universidad"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "C",
+          "text": "La ACCUA"
+        },
+        {
+          "id": "D",
+          "text": "El Consejo Social"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 56. Régimen retributivo del personal docente e investigador laboral, página 33",
+      "id": "ugr-lua-067"
+    },
+    {
+      "text": "¿Según el artículo 57 de la Ley Universitaria para Andalucía, qué tipo de personal debe llevar a cabo la gestión administrativa universitaria con el objetivo de alcanzar la máxima profesionalización?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Personal docente"
+        },
+        {
+          "id": "B",
+          "text": "Personal técnico, de gestión y de administración y servicios"
+        },
+        {
+          "id": "C",
+          "text": "Personal investigador"
+        },
+        {
+          "id": "D",
+          "text": "Personal de apoyo"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 57. Principios de organización y funcionamiento de los servicios de las, página 33",
+      "id": "ugr-lua-068"
+    },
+    {
+      "text": "¿Cuál es la formación del personal técnico, de gestión y de administración y servicios de las universidades andaluzas según la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Personal laboral y de confianza"
+        },
+        {
+          "id": "B",
+          "text": "Personal interno y externo"
+        },
+        {
+          "id": "C",
+          "text": "Personal funcionario y laboral"
+        },
+        {
+          "id": "D",
+          "text": "Personal docente y no docente"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 58. Clases de personal, página 33",
+      "id": "ugr-lua-069"
+    },
+    {
+      "text": "¿Quién debe desempeñar las funciones de certificación en la universidad pública andaluza?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Personal laboral"
+        },
+        {
+          "id": "B",
+          "text": "Personal técnico"
+        },
+        {
+          "id": "C",
+          "text": "Personal funcionario"
+        },
+        {
+          "id": "D",
+          "text": "Personal académico"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 59. Funciones generales, página 34",
+      "id": "ugr-lua-070"
+    },
+    {
+      "text": "¿Qué tipo de funciones pueden ser desempeñadas por personal laboral según el artículo 59 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Funciones propias del personal funcionario"
+        },
+        {
+          "id": "B",
+          "text": "Funciones de certificación"
+        },
+        {
+          "id": "C",
+          "text": "Funciones recogidas para las categorías contempladas en el convenio colectivo vigente de aplicación al personal laboral de las universidades públicas de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "Funciones de salvaguardia de los intereses generales de la universidad"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 59. Funciones generales, página 34",
+      "id": "ugr-lua-071"
+    },
+    {
+      "text": "¿Qué organismo debe emitir un informe favorable para la aprobación de la carrera profesional del personal técnico, de gestión y de administración y servicios en las universidades públicas de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Consejería competente en materia de educación"
+        },
+        {
+          "id": "B",
+          "text": "La Consejería competente en materia de hacienda"
+        },
+        {
+          "id": "C",
+          "text": "La Consejería competente en materia de cultura"
+        },
+        {
+          "id": "D",
+          "text": "La Consejería competente en materia de empleo"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 60. Carrera profesional, página 34",
+      "id": "ugr-lua-072"
+    },
+    {
+      "text": "¿Según el artículo 62.1 de la Ley 1/2026, Universitaria para Andalucía, qué legislación regirá al personal técnico, de gestión y de administración y servicios en defecto de legislación específica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Ley Orgánica 2/2023, de 22 de marzo"
+        },
+        {
+          "id": "B",
+          "text": "La Ley Orgánica 2/2023, de 22 de marzo, el texto refundido de la Ley del Estatuto Básico del Empleado Público y la Ley 5/2023, de 7 de junio"
+        },
+        {
+          "id": "C",
+          "text": "La Ley Orgánica 2/2023, de 22 de marzo, el texto refundido de la Ley del Estatuto Básico del Empleado Público, la Ley 5/2023, de 7 de junio y la legislación laboral"
+        },
+        {
+          "id": "D",
+          "text": "La Ley Orgánica 2/2023, de 22 de marzo, el texto refundido de la Ley del Estatuto Básico del Empleado Público, la Ley 5/2023, de 7 de junio, la legislación laboral y los convenios colectivos aplicables"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 62. Régimen jurídico y régimen retributivo, página 35",
+      "id": "ugr-lua-073"
+    },
+    {
+      "text": "¿Según el artículo 62.2 de la Ley 1/2026, Universitaria para Andalucía, quién establecerá los límites máximos para el régimen retributivo del personal técnico, de gestión y de administración y servicios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Comunidad Autónoma de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "El Estado"
+        },
+        {
+          "id": "C",
+          "text": "Las universidades"
+        },
+        {
+          "id": "D",
+          "text": "La Ley Orgánica 2/2023, de 22 de marzo"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 62. Régimen jurídico y régimen retributivo, página 35",
+      "id": "ugr-lua-074"
+    },
+    {
+      "text": "¿Según el artículo 63 de la Ley 1/2026, Universitaria para Andalucía, qué publicaciones se requieren para garantizar la publicidad de las convocatorias de empleo público en las universidades de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Boletín Oficial del Estado y Boletín Oficial de la Junta de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "Boletín Oficial de la Junta de Andalucía y Boletín Oficial de la Provincia"
+        },
+        {
+          "id": "C",
+          "text": "Boletín Oficial del Estado y Boletín Oficial de la Provincia"
+        },
+        {
+          "id": "D",
+          "text": "Boletín Oficial de la Provincia y Boletín Oficial de la Comunidad Autónoma"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 63. Creación de escalas y selección, página 35",
+      "id": "ugr-lua-075"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para que la Consejería competente en materia de universidades apruebe las relaciones de puestos de trabajo y ofertas de empleo público una vez recibida la solicitud en el Registro Electrónico Único de la Administración de la Junta de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "dos meses"
+        },
+        {
+          "id": "B",
+          "text": "tres meses"
+        },
+        {
+          "id": "C",
+          "text": "cuatro meses"
+        },
+        {
+          "id": "D",
+          "text": "cinco meses"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 63. Creación de escalas y selección, página 35",
+      "id": "ugr-lua-076"
+    },
+    {
+      "text": "¿Qué tipo de plazas debe incluir la planificación estratégica de personal según el artículo 64 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Personal docente e investigador"
+        },
+        {
+          "id": "B",
+          "text": "Personal técnico, de gestión y de administración y servicios"
+        },
+        {
+          "id": "C",
+          "text": "Personal de investigación"
+        },
+        {
+          "id": "D",
+          "text": "Personal de apoyo académico"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 64. Planificación estratégica de personal, página 36",
+      "id": "ugr-lua-077"
+    },
+    {
+      "text": "¿Cuál es la competencia de la Administración de la Junta de Andalucía en materia universitaria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Coordinar la política universitaria y el sistema universitario andaluz."
+        },
+        {
+          "id": "B",
+          "text": "Gestionar las becas y ayudas económicas para estudiantes."
+        },
+        {
+          "id": "C",
+          "text": "Dictar las normas académicas para todas las universidades andaluzas."
+        },
+        {
+          "id": "D",
+          "text": "Asignar presupuestos específicos para cada facultad de la comunidad."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 65. Competencias, página 36",
+      "id": "ugr-lua-078"
+    },
+    {
+      "text": "Según el artículo 66 de la Ley 1/2026, Universitaria para Andalucía, ¿cuál es uno de los objetivos de la coordinación de la política universitaria andaluza?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La planificación del sistema universitario andaluz."
+        },
+        {
+          "id": "B",
+          "text": "La mejora de la calidad y excelencia docente, investigadora, de transferencia y de gestión, mediante la fijación de criterios comunes de evaluación de la eficacia, eficiencia y rendimiento de las actividades, estructuras y servicios universitarios."
+        },
+        {
+          "id": "C",
+          "text": "La obtención de una programación académica coherente y que dé respuesta a las demandas de la sociedad andaluza."
+        },
+        {
+          "id": "D",
+          "text": "La creación de universidades privadas en Andalucía."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 66. Objetivos y fines, página 36",
+      "id": "ugr-lua-079"
+    },
+    {
+      "text": "¿Cuál es el órgano administrativo colegiado de participación administrativa y social en materia de universidades en Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo Andaluz de Coordinación Universitaria"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo Superior de Investigaciones Científicas"
+        },
+        {
+          "id": "C",
+          "text": "El Ministerio de Universidades"
+        },
+        {
+          "id": "D",
+          "text": "La Federación Andaluza de Universidades"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 67. Definición y adscripción, página 37",
+      "id": "ugr-lua-080"
+    },
+    {
+      "text": "¿Cuáles son las comisiones permanentes establecidas en el Consejo Andaluz de Coordinación Universitaria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Académica y de Programación, del Sistema Público Universitario"
+        },
+        {
+          "id": "B",
+          "text": "Académica y de Programación, de Investigación"
+        },
+        {
+          "id": "C",
+          "text": "Académica y de Programación, de Innovación"
+        },
+        {
+          "id": "D",
+          "text": "Académica y de Programación, de Investigación y de Innovación"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 68. Funcionamiento, página 37",
+      "id": "ugr-lua-081"
+    },
+    {
+      "text": "¿Quién preside el Pleno del Consejo Andaluz de Coordinación Universitaria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La persona titular de la Secretaría General competente en materia de universidades"
+        },
+        {
+          "id": "B",
+          "text": "La persona titular de la Dirección General competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "La persona titular de la Consejería competente en materia de universidades"
+        },
+        {
+          "id": "D",
+          "text": "El rector de la Universidad de Granada"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 69. Composición y funciones del Pleno, página 37",
+      "id": "ugr-lua-082"
+    },
+    {
+      "text": "¿Cuál es la duración máxima del mandato de los representantes del estudiantado universitario en el Pleno del Consejo Andaluz de Coordinación Universitaria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un año"
+        },
+        {
+          "id": "B",
+          "text": "Dos años"
+        },
+        {
+          "id": "C",
+          "text": "Tres años"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 69. Composición y funciones del Pleno, página 37",
+      "id": "ugr-lua-083"
+    },
+    {
+      "text": "¿Quién presidirá la Comisión Académica y de Programación según el artículo 70 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El rector de la Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "La persona titular de la Dirección General competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "La persona titular de la Consejería competente en materia de universidades"
+        },
+        {
+          "id": "D",
+          "text": "El presidente del Consejo Andaluz de Coordinación Universitaria"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 70. Comisión Académica y de Programación, página 38",
+      "id": "ugr-lua-084"
+    },
+    {
+      "text": "¿Cuántos presidentes de los Consejos Sociales forman parte de la Comisión Académica y de Programación según el artículo 70 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos"
+        },
+        {
+          "id": "B",
+          "text": "Tres"
+        },
+        {
+          "id": "C",
+          "text": "Cuatro"
+        },
+        {
+          "id": "D",
+          "text": "Cinco"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 70. Comisión Académica y de Programación, página 38",
+      "id": "ugr-lua-085"
+    },
+    {
+      "text": "¿Quién preside la Comisión del Sistema Público Universitario según el artículo 71 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La persona titular de la Dirección General competente en materia de universidades"
+        },
+        {
+          "id": "B",
+          "text": "La persona titular de la Secretaría General competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "El rector o la rectora de las universidades públicas andaluzas"
+        },
+        {
+          "id": "D",
+          "text": "La persona titular de la Consejería competente en materia de universidades"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 71. Comisión del Sistema Público Universitario, página 39",
+      "id": "ugr-lua-086"
+    },
+    {
+      "text": "¿Qué función tiene la Comisión del Sistema Público Universitario según el artículo 71 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nombrar representantes del estudiantado universitario en otros órganos y entidades de la Administración pública"
+        },
+        {
+          "id": "B",
+          "text": "Proporcionar asesoramiento sobre la aprobación, desarrollo y aplicación del modelo de financiación de las universidades públicas andaluzas"
+        },
+        {
+          "id": "C",
+          "text": "Elegir los rectores y las rectoras de las universidades públicas andaluzas"
+        },
+        {
+          "id": "D",
+          "text": "Establecer los criterios generales para la elaboración del plan estratégico por cada universidad y nombrar representantes del estudiantado universitario"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 71. Comisión del Sistema Público Universitario, página 39",
+      "id": "ugr-lua-087"
+    },
+    {
+      "text": "¿Cuál es el órgano al que el Consejo Asesor de Estudiantes de las Universidades Públicas de Andalucía se adscribe orgánicamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "La Universidad de Sevilla"
+        },
+        {
+          "id": "C",
+          "text": "La Consejería competente en materia de universidades de la Junta de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "El Ministerio de Educación"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 72. Definición y funciones, página 40",
+      "id": "ugr-lua-088"
+    },
+    {
+      "text": "¿Qué función tiene el Consejo Asesor de Estudiantes de las Universidades Públicas de Andalucía en relación con las iniciativas y propuestas en materia de universidades que afecten al estudiantado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Representar a las universidades privadas"
+        },
+        {
+          "id": "B",
+          "text": "Informar las iniciativas y propuestas a instancia de la Consejería competente"
+        },
+        {
+          "id": "C",
+          "text": "Asesorar a las universidades privadas"
+        },
+        {
+          "id": "D",
+          "text": "Colaborar con las universidades extranjeras"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 72. Definición y funciones, página 40",
+      "id": "ugr-lua-089"
+    },
+    {
+      "text": "¿Quién es el encargado de desempeñar la presidencia del Consejo Asesor de Estudiantes de las Universidades Públicas de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El vicerrector de las universidades andaluzas"
+        },
+        {
+          "id": "B",
+          "text": "La persona titular de la Dirección General competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "El representante estudiantil"
+        },
+        {
+          "id": "D",
+          "text": "El presidente de la Junta de Andalucía"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 73. Composición y funcionamiento, página 41",
+      "id": "ugr-lua-090"
+    },
+    {
+      "text": "¿Cuántas vocalías por cada universidad pública de Andalucía están integradas en el Consejo Asesor de Estudiantes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una"
+        },
+        {
+          "id": "B",
+          "text": "Dos"
+        },
+        {
+          "id": "C",
+          "text": "Tres"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 73. Composición y funcionamiento, página 41",
+      "id": "ugr-lua-091"
+    },
+    {
+      "text": "¿Cuántos años tiene un periodo de programación universitaria según el artículo 74 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos años"
+        },
+        {
+          "id": "B",
+          "text": "Tres años"
+        },
+        {
+          "id": "C",
+          "text": "Cuatro años"
+        },
+        {
+          "id": "D",
+          "text": "Cinco años"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 74. Programación universitaria docente plurianual de la Junta de Andalucía, página 42",
+      "id": "ugr-lua-092"
+    },
+    {
+      "text": "¿Quién es responsable de la elaboración de la programación universitaria según el artículo 74 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo Andaluz de Coordinación Universitaria"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "C",
+          "text": "La Consejería competente en materia de universidades"
+        },
+        {
+          "id": "D",
+          "text": "Las universidades andaluzas"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 74. Programación universitaria docente plurianual de la Junta de Andalucía, página 42",
+      "id": "ugr-lua-093"
+    },
+    {
+      "text": "¿Qué organismo de la Junta de Andalucía se encargará de poner en marcha el Comité de Ciberseguridad con las universidades andaluzas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El organismo con competencias en materia de seguridad ciudadana"
+        },
+        {
+          "id": "B",
+          "text": "El organismo con competencias en materia de ciberseguridad"
+        },
+        {
+          "id": "C",
+          "text": "El organismo con competencias en materia de educación"
+        },
+        {
+          "id": "D",
+          "text": "El organismo con competencias en materia de investigación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 76. Modelo de ciberseguridad de las universidades públicas andaluzas con la Junta, página 43",
+      "id": "ugr-lua-094"
+    },
+    {
+      "text": "¿Cuál es la finalidad de la Comisión del Distrito Único Universitario de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Realizar actividades relacionadas con la admisión en los centros universitarios."
+        },
+        {
+          "id": "B",
+          "text": "Establecer el número de plazas disponibles para cada universidad."
+        },
+        {
+          "id": "C",
+          "text": "Determinar las directrices de la Conferencia General de Política Universitaria."
+        },
+        {
+          "id": "D",
+          "text": "Fijar el plazo máximo para la admisión en los estudios universitarios oficiales."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 77. Distrito único universitario, página 43",
+      "id": "ugr-lua-095"
+    },
+    {
+      "text": "¿Quién presidirá la Comisión del Distrito Único Universitario de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La persona titular de la Dirección General competente en materia de universidades."
+        },
+        {
+          "id": "B",
+          "text": "El rector o la rectora de la universidad."
+        },
+        {
+          "id": "C",
+          "text": "Un vicerrector o vicerrectora de cada universidad."
+        },
+        {
+          "id": "D",
+          "text": "La persona que ostente la secretaría del órgano."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 77. Distrito único universitario, página 43",
+      "id": "ugr-lua-096"
+    },
+    {
+      "text": "¿Cuál es el objetivo prioritario de la política universitaria de Andalucía según el artículo 78 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La creación de nuevas universidades"
+        },
+        {
+          "id": "B",
+          "text": "La homologación y plena inserción de la actividad universitaria en el espacio español y europeo de enseñanza superior"
+        },
+        {
+          "id": "C",
+          "text": "El incremento de la matrícula de estudiantes"
+        },
+        {
+          "id": "D",
+          "text": "La reducción de costos en la enseñanza universitaria"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 78. Internacionalización del sistema universitario andaluz, página 44",
+      "id": "ugr-lua-097"
+    },
+    {
+      "text": "Según el artículo 78 de la Ley 1/2026, Universitaria para Andalucía, ¿qué entidad es responsable de acordar medidas adicionales para la movilidad del estudiantado y otras personas tituladas en el Espacio Europeo de Educación Superior?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Ministerio de Educación Nacional"
+        },
+        {
+          "id": "B",
+          "text": "La Comunidad Autónoma de Andalucía"
+        },
+        {
+          "id": "C",
+          "text": "La Universidad de Granada"
+        },
+        {
+          "id": "D",
+          "text": "La Unión Europea"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 78. Internacionalización del sistema universitario andaluz, página 44",
+      "id": "ugr-lua-098"
+    },
+    {
+      "text": "¿Qué tipo de planes deben incluir las universidades andaluzas según el artículo 79 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "planes anuales de internacionalización"
+        },
+        {
+          "id": "B",
+          "text": "planes plurianuales de internacionalización"
+        },
+        {
+          "id": "C",
+          "text": "planes de investigación"
+        },
+        {
+          "id": "D",
+          "text": "planes de formación docente"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 79. Instrumentos de internacionalización, página 44",
+      "id": "ugr-lua-099"
+    },
+    {
+      "text": "¿Qué considera el sistema universitario andaluz como una de sus prioridades según el artículo 79 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "la colaboración con universidades latinoamericanas"
+        },
+        {
+          "id": "B",
+          "text": "la colaboración con universidades europeas"
+        },
+        {
+          "id": "C",
+          "text": "el desarrollo de programas de investigación"
+        },
+        {
+          "id": "D",
+          "text": "el incremento de la matrícula de estudiantes extranjeros"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 79. Instrumentos de internacionalización, página 44",
+      "id": "ugr-lua-100"
+    },
+    {
+      "text": "¿Cuál es la función principal de la Universidad Internacional de Andalucía según el artículo 80 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Impulsar la participación de las universidades andaluzas en ferias y encuentros internacionales."
+        },
+        {
+          "id": "B",
+          "text": "Gestionar la financiación de las universidades públicas andaluzas."
+        },
+        {
+          "id": "C",
+          "text": "Promover la investigación científica en las universidades andaluzas."
+        },
+        {
+          "id": "D",
+          "text": "Coordinar las actividades académicas entre universidades privadas y públicas de Andalucía."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 80. La Universidad Internacional de Andalucía como elemento de coordinación de, página 44",
+      "id": "ugr-lua-101"
+    },
+    {
+      "text": "Según el texto, quién o qué organismo debe informar favorablemente antes de que la universidad presente una propuesta para la creación, modificación o supresión de facultades y escuelas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo Andaluz de Coordinación Universitaria"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo Social"
+        },
+        {
+          "id": "C",
+          "text": "El Ministerio de Universidades"
+        },
+        {
+          "id": "D",
+          "text": "El Registro de Universidades, Centros y Títulos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 82. Facultades y escuelas, página 45",
+      "id": "ugr-lua-102"
+    },
+    {
+      "text": "Según el texto, cuál es el plazo máximo para dictar y publicar las resoluciones correspondientes a las solicitudes de creación, modificación o supresión de facultades y escuelas desde la fecha en que la solicitud haya tenido entrada en el Registro Electrónico único de la Administración de la Junta de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos meses"
+        },
+        {
+          "id": "B",
+          "text": "Tres meses"
+        },
+        {
+          "id": "C",
+          "text": "Cuatro meses"
+        },
+        {
+          "id": "D",
+          "text": "Un mes"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 82. Facultades y escuelas, página 45",
+      "id": "ugr-lua-103"
+    },
+    {
+      "text": "¿Qué tipo de unidades son los departamentos según la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unidades de docencia, investigación y transferencia del conocimiento."
+        },
+        {
+          "id": "B",
+          "text": "Unidades de investigación y transferencia del conocimiento."
+        },
+        {
+          "id": "C",
+          "text": "Unidades de docencia e investigación."
+        },
+        {
+          "id": "D",
+          "text": "Unidades de docencia y transferencia del conocimiento."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 83. Departamentos, página 46",
+      "id": "ugr-lua-104"
+    },
+    {
+      "text": "¿Cuál es el requisito mínimo para la constitución de un departamento según la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al menos 15 miembros deben tener la condición de profesorado doctor con vinculación permanente."
+        },
+        {
+          "id": "B",
+          "text": "Al menos 20 miembros deben tener la condición de profesorado doctor con vinculación permanente."
+        },
+        {
+          "id": "C",
+          "text": "Al menos 25 miembros deben tener la condición de profesorado doctor con vinculación permanente."
+        },
+        {
+          "id": "D",
+          "text": "Al menos 10 miembros deben tener la condición de profesorado doctor con vinculación permanente."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 83. Departamentos, página 46",
+      "id": "ugr-lua-105"
+    },
+    {
+      "text": "¿Quién o quiénes nombrarán al director o directora de la Escuela de Doctorado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El rector o rectora de la universidad"
+        },
+        {
+          "id": "B",
+          "text": "El rector o rectora de la universidad, siendo nombrado por consenso de las rectoras o rectores cuando se establezca por agregación de varias universidades"
+        },
+        {
+          "id": "C",
+          "text": "El consejo de gobierno de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "El consejo de dirección de la Escuela de Doctorado"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 84. Escuelas de Doctorado, página 46",
+      "id": "ugr-lua-106"
+    },
+    {
+      "text": "¿Qué tipo de experiencia debe tener el director o directora de la Escuela de Doctorado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Debe tener experiencia en la dirección de tesis doctorales con indicadores de calidad contrastables"
+        },
+        {
+          "id": "B",
+          "text": "Debe tener experiencia en la dirección de tesis doctorales con indicadores de calidad contrastables y un mínimo de tres periodos de actividad investigadora reconocidos"
+        },
+        {
+          "id": "C",
+          "text": "Debe tener experiencia en la dirección de tesis doctorales con indicadores de calidad contrastables y un mínimo de dos periodos de actividad investigadora reconocidos"
+        },
+        {
+          "id": "D",
+          "text": "Debe tener experiencia en la dirección de tesis doctorales con indicadores de calidad contrastables y un mínimo de cuatro periodos de actividad investigadora reconocidos"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 84. Escuelas de Doctorado, página 46",
+      "id": "ugr-lua-107"
+    },
+    {
+      "text": "¿Según el artículo 85 de la Ley Universitaria para Andalucía, qué tipo de universidades podrán organizarse a través de campus universitarios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las universidades privadas con sede única."
+        },
+        {
+          "id": "B",
+          "text": "Las universidades públicas con organización territorial en varios municipios."
+        },
+        {
+          "id": "C",
+          "text": "Las universidades públicas con un solo campus."
+        },
+        {
+          "id": "D",
+          "text": "Las universidades privadas con campus en diferentes ciudades."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 85. Campus universitarios, página 47",
+      "id": "ugr-lua-108"
+    },
+    {
+      "text": "¿Qué debe estar identificada en los campus universitarios según el artículo 85 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La sede principal de la universidad."
+        },
+        {
+          "id": "B",
+          "text": "La sede principal del campus."
+        },
+        {
+          "id": "C",
+          "text": "La sede principal de la comunidad universitaria."
+        },
+        {
+          "id": "D",
+          "text": "La sede principal del consejo social."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 85. Campus universitarios, página 47",
+      "id": "ugr-lua-109"
+    },
+    {
+      "text": "¿Cuál es el máximo número de miembros que puede tener la Defensoría universitaria según el artículo 86 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "cinco"
+        },
+        {
+          "id": "B",
+          "text": "cuatro"
+        },
+        {
+          "id": "C",
+          "text": "tres"
+        },
+        {
+          "id": "D",
+          "text": "dos"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 86. Unidades básicas, página 47",
+      "id": "ugr-lua-110"
+    },
+    {
+      "text": "Según el texto, qué tipo de bienes no podrán aportarse a la entidad universitaria más que en el formato de concesión o cesión de uso?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bienes de dominio privado universitario"
+        },
+        {
+          "id": "B",
+          "text": "Bienes de dominio público universitario"
+        },
+        {
+          "id": "C",
+          "text": "Bienes de dominio comunitario"
+        },
+        {
+          "id": "D",
+          "text": "Bienes de dominio público estatal"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 87. Criterios para su dotación fundacional o aportaciones al capital social, página 47",
+      "id": "ugr-lua-111"
+    },
+    {
+      "text": "Según el texto, qué entidad debe recibir la comunicación de la creación o participación en el capital o fondo social de las entidades creadas o participadas por las universidades públicas andaluzas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Consejería competente en materia de hacienda"
+        },
+        {
+          "id": "B",
+          "text": "El Ministerio de Educación"
+        },
+        {
+          "id": "C",
+          "text": "El Consejo Social de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "La Dirección General de Universidades"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 87. Criterios para su dotación fundacional o aportaciones al capital social, página 47",
+      "id": "ugr-lua-112"
+    },
+    {
+      "text": "¿Cuál es el porcentaje mínimo de representación del estudiantado en el Claustro Universitario según el artículo 88 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un mínimo del veinte por ciento"
+        },
+        {
+          "id": "B",
+          "text": "Un mínimo del veinticinco por ciento"
+        },
+        {
+          "id": "C",
+          "text": "Un mínimo del treinta por ciento"
+        },
+        {
+          "id": "D",
+          "text": "Un mínimo del cuarenta por ciento"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 88. Claustro Universitario, página 48",
+      "id": "ugr-lua-113"
+    },
+    {
+      "text": "¿Cuál es la duración máxima del mandato de los miembros del Claustro Universitario que representan al estudiantado según el artículo 88 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un máximo de cuatro años"
+        },
+        {
+          "id": "B",
+          "text": "Un máximo de seis años"
+        },
+        {
+          "id": "C",
+          "text": "Un máximo de ocho años"
+        },
+        {
+          "id": "D",
+          "text": "Un máximo de dos años"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 88. Claustro Universitario, página 48",
+      "id": "ugr-lua-114"
+    },
+    {
+      "text": "¿Cuál es la consideración del rector o rectora si es profesorado universitario funcionario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Funcionario de carrera"
+        },
+        {
+          "id": "B",
+          "text": "Alto cargo"
+        },
+        {
+          "id": "C",
+          "text": "Personal laboral"
+        },
+        {
+          "id": "D",
+          "text": "Personal eventual"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 90. Órganos unipersonales universitarios, página 49",
+      "id": "ugr-lua-115"
+    },
+    {
+      "text": "¿Quién o quiénes nombran a la persona titular de la Gerencia de la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El rector o la rectora"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "C",
+          "text": "El Consejo Social"
+        },
+        {
+          "id": "D",
+          "text": "El Consejo de Gobierno de la universidad"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 90. Órganos unipersonales universitarios, página 49",
+      "id": "ugr-lua-116"
+    },
+    {
+      "text": "¿Cuánto dura el mandato del rector o rectora según el artículo 91 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos años"
+        },
+        {
+          "id": "B",
+          "text": "Cuatro años"
+        },
+        {
+          "id": "C",
+          "text": "Seis años"
+        },
+        {
+          "id": "D",
+          "text": "Ocho años"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 91. Elecciones a rector o rectora, página 50",
+      "id": "ugr-lua-117"
+    },
+    {
+      "text": "¿Qué porcentaje mínimo de representatividad debe tener el personal de los cuerpos docentes universitarios funcionarios y del profesorado permanente laboral en las elecciones a rector o rectora?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cincuenta por ciento"
+        },
+        {
+          "id": "B",
+          "text": "Cincuenta y uno por ciento"
+        },
+        {
+          "id": "C",
+          "text": "Cincuenta y dos por ciento"
+        },
+        {
+          "id": "D",
+          "text": "Cincuenta y tres por ciento"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 91. Elecciones a rector o rectora, página 50",
+      "id": "ugr-lua-118"
+    },
+    {
+      "text": "¿Cuál es la excepción en la creación de un Consejo Social en las universidades andaluzas según el artículo 92 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "Universidad Internacional de Andalucía"
+        },
+        {
+          "id": "C",
+          "text": "Universidad de Málaga"
+        },
+        {
+          "id": "D",
+          "text": "Universidad de Córdoba"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 92. Naturaleza, página 50",
+      "id": "ugr-lua-119"
+    },
+    {
+      "text": "¿Qué principio guía las relaciones entre el Consejo Social y los demás órganos de gobernanza de la universidad según el artículo 92 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Coordinación"
+        },
+        {
+          "id": "B",
+          "text": "Colaboración"
+        },
+        {
+          "id": "C",
+          "text": "Lealtad"
+        },
+        {
+          "id": "D",
+          "text": "Coordinación, colaboración y lealtad"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 92. Naturaleza, página 50",
+      "id": "ugr-lua-120"
+    },
+    {
+      "text": "¿Cuál es la función del Consejo Social en relación con la creación de nuevas enseñanzas conducentes a la obtención de títulos universitarios oficiales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Promover la creación sin necesidad de informe"
+        },
+        {
+          "id": "B",
+          "text": "Emitir informe previo a la creación"
+        },
+        {
+          "id": "C",
+          "text": "Aprobar sin necesidad de informe"
+        },
+        {
+          "id": "D",
+          "text": "Informar después de la creación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 93. Funciones, página 50",
+      "id": "ugr-lua-121"
+    },
+    {
+      "text": "¿Qué tipo de planes aprueba el Consejo Social en relación con la promoción de las relaciones de la universidad con el entorno?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Planes anuales de formación"
+        },
+        {
+          "id": "B",
+          "text": "Planes de investigación"
+        },
+        {
+          "id": "C",
+          "text": "Planes sobre las actuaciones de la universidad en su conjunto"
+        },
+        {
+          "id": "D",
+          "text": "Planes de desarrollo tecnológico"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 93. Funciones, página 50",
+      "id": "ugr-lua-122"
+    },
+    {
+      "text": "¿Quién propone la presidencia del Consejo Social de la universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El rector o la rectora"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "C",
+          "text": "El Parlamento de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "El Consejo de Estudiantes"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 94. Composición, página 52",
+      "id": "ugr-lua-123"
+    },
+    {
+      "text": "¿Cuántos miembros del Consejo Social son propuestos por el Parlamento de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuatro"
+        },
+        {
+          "id": "B",
+          "text": "Seis"
+        },
+        {
+          "id": "C",
+          "text": "Diecisiete"
+        },
+        {
+          "id": "D",
+          "text": "Tres"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 94. Composición, página 52",
+      "id": "ugr-lua-124"
+    },
+    {
+      "text": "¿Cuál de las siguientes situaciones no conlleva la pérdida de la condición de miembro del Consejo Social?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Incumplimiento reiterado de los deberes inherentes a su cargo."
+        },
+        {
+          "id": "B",
+          "text": "Ausencia injustificada a dos plenos consecutivos."
+        },
+        {
+          "id": "C",
+          "text": "Designación por un órgano o entidad competente."
+        },
+        {
+          "id": "D",
+          "text": "Pérdida de la condición que motivó su designación."
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 95. Ceses y vacantes, página 53",
+      "id": "ugr-lua-125"
+    },
+    {
+      "text": "¿Qué artículo de la Ley Universitaria para Andalucía establece la aprobación y modificación del reglamento de organización y funcionamiento?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Artículo 96"
+        },
+        {
+          "id": "B",
+          "text": "Artículo 129.6"
+        },
+        {
+          "id": "C",
+          "text": "Artículo 100"
+        },
+        {
+          "id": "D",
+          "text": "Artículo 130"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 96. Reglamento de organización y funcionamiento, página 53",
+      "id": "ugr-lua-126"
+    },
+    {
+      "text": "¿Cuál de las siguientes leyes no se aplica en lo no previsto en la normativa específica para el régimen jurídico de las actuaciones del Consejo Social?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ley Orgánica 2/2023"
+        },
+        {
+          "id": "B",
+          "text": "Ley 39/2015"
+        },
+        {
+          "id": "C",
+          "text": "Ley 40/2015"
+        },
+        {
+          "id": "D",
+          "text": "Ley 38/2015"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 97. Régimen jurídico de las actuaciones del Consejo Social, página 53",
+      "id": "ugr-lua-127"
+    },
+    {
+      "text": "¿Qué tipo de recurso es potestativo de reposición ante el mismo órgano que adoptó el acuerdo del Pleno del Consejo Social?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recurso de apelación"
+        },
+        {
+          "id": "B",
+          "text": "Recurso de casación"
+        },
+        {
+          "id": "C",
+          "text": "Recurso de reposición"
+        },
+        {
+          "id": "D",
+          "text": "Recurso de instancia"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 97. Régimen jurídico de las actuaciones del Consejo Social, página 53",
+      "id": "ugr-lua-128"
+    },
+    {
+      "text": "¿Según el artículo 99 de la Ley Universitaria para Andalucía, qué tipo de presupuesto debe contar el Consejo Social de las universidades?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Presupuesto compartido con el rectorado"
+        },
+        {
+          "id": "B",
+          "text": "Presupuesto propio y gestión económico-presupuestaria autónoma"
+        },
+        {
+          "id": "C",
+          "text": "Presupuesto asignado por el Ministerio de Educación"
+        },
+        {
+          "id": "D",
+          "text": "Presupuesto gestionado por el Consejo de Gobierno de la universidad"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 99. Presupuesto y medios, página 54",
+      "id": "ugr-lua-129"
+    },
+    {
+      "text": "¿Cuál de las siguientes afirmaciones es correcta según el artículo 102 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las universidades públicas de Andalucía no pueden beneficiarse de las expropiaciones forzosas realizadas por las Administraciones públicas."
+        },
+        {
+          "id": "B",
+          "text": "Las universidades públicas de Andalucía son beneficiarias de las expropiaciones forzosas para la instalación, ampliación o mejora de sus servicios y equipamientos."
+        },
+        {
+          "id": "C",
+          "text": "Las universidades públicas de Andalucía son consideradas de utilidad pública pero no de interés social para la expropiación forzosa."
+        },
+        {
+          "id": "D",
+          "text": "Las universidades públicas de Andalucía no tienen proyectos de obras para la instalación de servicios y equipamientos universitarios."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 102. Expropiación, página 55",
+      "id": "ugr-lua-130"
+    },
+    {
+      "text": "¿Qué deberán hacer las universidades que dispongan de bienes catalogados como históricos según la normativa vigente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Conservarlos y difundirlos"
+        },
+        {
+          "id": "B",
+          "text": "Venderlos"
+        },
+        {
+          "id": "C",
+          "text": "Alquilarlos"
+        },
+        {
+          "id": "D",
+          "text": "Donarlos"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 103. Patrimonio histórico, página 55",
+      "id": "ugr-lua-131"
+    },
+    {
+      "text": "Según el texto, qué porcentaje de financiación debe obtenerse a través de recursos propios por las universidades andaluzas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "al menos el veinte por ciento"
+        },
+        {
+          "id": "B",
+          "text": "al menos el veinticinco por ciento"
+        },
+        {
+          "id": "C",
+          "text": "al menos el treinta por ciento"
+        },
+        {
+          "id": "D",
+          "text": "al menos el cuarenta por ciento"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 104. Principios, página 55",
+      "id": "ugr-lua-132"
+    },
+    {
+      "text": "Según el texto, cuál es el plazo revisión del modelo de financiación de las universidades andaluzas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "cada tres años"
+        },
+        {
+          "id": "B",
+          "text": "cada cuatro años"
+        },
+        {
+          "id": "C",
+          "text": "cada cinco años"
+        },
+        {
+          "id": "D",
+          "text": "cada seis años"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 104. Principios, página 55",
+      "id": "ugr-lua-133"
+    },
+    {
+      "text": "¿Qué tipo de autorización es necesaria para que las universidades públicas puedan crear un fondo propio con remanentes de tesorería?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Previo acuerdo con el Ministerio de Educación"
+        },
+        {
+          "id": "B",
+          "text": "Previo acuerdo con el Ministerio de Hacienda"
+        },
+        {
+          "id": "C",
+          "text": "Previo acuerdo con la Consejería competente en materia de hacienda"
+        },
+        {
+          "id": "D",
+          "text": "Previo acuerdo con el Tribunal Superior de Justicia de Andalucía"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 105. Uso de remanentes no afectados, página 57",
+      "id": "ugr-lua-134"
+    },
+    {
+      "text": "¿Qué puede incorporarse al fondo de remanentes según el artículo 105 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ingresos obtenidos como resultado de donaciones y mecenazgo siempre que su finalidad sea genérica o adecuada a los objetivos del fondo"
+        },
+        {
+          "id": "B",
+          "text": "Ingresos obtenidos como resultado de donaciones y mecenazgo sin importar su finalidad"
+        },
+        {
+          "id": "C",
+          "text": "Ingresos obtenidos como resultado de subvenciones del Estado"
+        },
+        {
+          "id": "D",
+          "text": "Ingresos obtenidos como resultado de impuestos locales"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 105. Uso de remanentes no afectados, página 57",
+      "id": "ugr-lua-135"
+    },
+    {
+      "text": "¿Qué tipo de documentos podrán aprobar las universidades andaluzas para establecer ayudas a programas universitarios orientados a favorecer la consecución de los objetivos de los planes estratégicos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "planes operativos de mejora de calidad"
+        },
+        {
+          "id": "B",
+          "text": "contratos programa"
+        },
+        {
+          "id": "C",
+          "text": "programas de financiación universitaria condicionada"
+        },
+        {
+          "id": "D",
+          "text": "programas de mejora de la docencia"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 106. Planificación estratégica y contratos programa, página 57",
+      "id": "ugr-lua-136"
+    },
+    {
+      "text": "¿Qué incluirán los convenios y contratos programa estratégicos según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "objetivos y programas de mejora de la docencia"
+        },
+        {
+          "id": "B",
+          "text": "objetivos y criterios para la evaluación del cumplimiento"
+        },
+        {
+          "id": "C",
+          "text": "planes operativos de mejora de calidad"
+        },
+        {
+          "id": "D",
+          "text": "programas de financiación universitaria condicionada"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 106. Planificación estratégica y contratos programa, página 57",
+      "id": "ugr-lua-137"
+    },
+    {
+      "text": "¿Quién establecerá el régimen presupuestario y el sistema contable de las universidades públicas andaluzas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Comisión del Sistema Público Universitario"
+        },
+        {
+          "id": "B",
+          "text": "La Consejería competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "La Consejería competente en materia de hacienda"
+        },
+        {
+          "id": "D",
+          "text": "El órgano responsable de control interno"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 107. Presupuesto de las universidades públicas, página 57",
+      "id": "ugr-lua-138"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para que las universidades públicas andaluzas remitan sus presupuestos al Parlamento de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un mes desde su aprobación"
+        },
+        {
+          "id": "B",
+          "text": "Dos meses desde su aprobación"
+        },
+        {
+          "id": "C",
+          "text": "Un trimestre desde su aprobación"
+        },
+        {
+          "id": "D",
+          "text": "Un semestre desde su aprobación"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 107. Presupuesto de las universidades públicas, página 57",
+      "id": "ugr-lua-139"
+    },
+    {
+      "text": "¿Quién debe fijar el límite de endeudamiento anual para las universidades públicas andaluzas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Consejería competente en materia de hacienda"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo Andaluz de Coordinación Universitaria"
+        },
+        {
+          "id": "C",
+          "text": "El rector de cada universidad"
+        },
+        {
+          "id": "D",
+          "text": "El Ministerio de Educación Nacional"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 108. Endeudamiento, página 59",
+      "id": "ugr-lua-140"
+    },
+    {
+      "text": "¿Qué porcentaje del monto de la transferencia para gastos corrientes no puede ser superado por las operaciones destinadas a cubrir necesidades transitorias de tesorería?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El diez por ciento"
+        },
+        {
+          "id": "B",
+          "text": "El quince por ciento"
+        },
+        {
+          "id": "C",
+          "text": "El veinte por ciento"
+        },
+        {
+          "id": "D",
+          "text": "El veinticinco por ciento"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 108. Endeudamiento, página 59",
+      "id": "ugr-lua-141"
+    },
+    {
+      "text": "¿Según el artículo 110 de la Ley Universitaria para Andalucía, qué tipo de sistema contable deben tener las universidades públicas andaluzas y sus centros privados adscritos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un sistema de contabilidad analítica o equivalente"
+        },
+        {
+          "id": "B",
+          "text": "Un sistema de contabilidad general"
+        },
+        {
+          "id": "C",
+          "text": "Un sistema de contabilidad de costes"
+        },
+        {
+          "id": "D",
+          "text": "Un sistema de contabilidad de inventarios"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 110. Contabilidad analítica, página 60",
+      "id": "ugr-lua-142"
+    },
+    {
+      "text": "¿Qué deberán aprobar las universidades y centros adscritos para minimizar o eliminar los riesgos de incumplimiento de las normas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un código ético y un plan de buenas prácticas"
+        },
+        {
+          "id": "B",
+          "text": "Una normativa que regule los regalos protocolarios"
+        },
+        {
+          "id": "C",
+          "text": "Un plan que minimice o elimine los riesgos de incumplimiento"
+        },
+        {
+          "id": "D",
+          "text": "Un canal de denuncias obligatorio"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 112. Integridad, página 60",
+      "id": "ugr-lua-143"
+    },
+    {
+      "text": "¿Qué deberán abstenerse de intervenir los órganos unipersonales y todas las personas integrantes de los órganos colegiados en los asuntos en que proceda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En aquellos asuntos en que no proceda"
+        },
+        {
+          "id": "B",
+          "text": "En aquellos asuntos en que no estén involucrados"
+        },
+        {
+          "id": "C",
+          "text": "En aquellos asuntos en que no sean miembros de la comunidad universitaria"
+        },
+        {
+          "id": "D",
+          "text": "En aquellos asuntos en que proceda, conforme a lo establecido en el artículo 23 de la Ley 40/2015, de 1 de octubre"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 112. Integridad, página 60",
+      "id": "ugr-lua-144"
+    },
+    {
+      "text": "¿Quién preside el Consejo de Integridad en las universidades públicas de Andalucía según la Ley 1/2026 Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El vicerrector o vicerrectora"
+        },
+        {
+          "id": "B",
+          "text": "El rector o rectora"
+        },
+        {
+          "id": "C",
+          "text": "El presidente del Parlamento de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "El consejero de Educación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 113. Consejo de Integridad, página 60",
+      "id": "ugr-lua-145"
+    },
+    {
+      "text": "Según el texto, ºnula prohibición afecta a la publicidad de las enseñanzas universitarias que no hayan obtenido la autorización administrativa correspondiente de la Comunidad Autónoma de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sí, se aplica a todas las enseñanzas universitarias."
+        },
+        {
+          "id": "B",
+          "text": "Sí, se aplica a las enseñanzas conducentes a la obtención de títulos extranjeros sin la autorización administrativa."
+        },
+        {
+          "id": "C",
+          "text": "No, la prohibición no afecta a ninguna enseñanza universitaria."
+        },
+        {
+          "id": "D",
+          "text": "No, solo afecta a las enseñanzas conducentes a títulos nacionales."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 114. Publicidad, página 61",
+      "id": "ugr-lua-146"
+    },
+    {
+      "text": "Según el texto, ¿qué debe incluir la publicidad de los títulos universitarios no oficiales para evitar la confusión con los títulos oficiales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Debe incluir la clave registral del título."
+        },
+        {
+          "id": "B",
+          "text": "Debe indicar que el título es oficial."
+        },
+        {
+          "id": "C",
+          "text": "Debe evitar cualquier mención a la validez profesional del título."
+        },
+        {
+          "id": "D",
+          "text": "Debe evitar la publicidad que pueda inducir a confusión con los títulos oficiales."
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 114. Publicidad, página 61",
+      "id": "ugr-lua-147"
+    },
+    {
+      "text": "¿Quién debe resolver de forma expresa mediante orden la solicitud de reconocimiento de una universidad en Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Parlamento de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "La Conferencia General de Política Universitaria"
+        },
+        {
+          "id": "C",
+          "text": "La ACCUA"
+        },
+        {
+          "id": "D",
+          "text": "La persona titular de la Consejería competente en materia de universidades"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 115. Procedimiento de creación y reconocimiento, página 62",
+      "id": "ugr-lua-148"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para resolver y notificar la orden correspondiente a la solicitud de creación o de reconocimiento de una universidad en Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos meses"
+        },
+        {
+          "id": "B",
+          "text": "Seis meses"
+        },
+        {
+          "id": "C",
+          "text": "Doce meses"
+        },
+        {
+          "id": "D",
+          "text": "Veinte meses"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 115. Procedimiento de creación y reconocimiento, página 62",
+      "id": "ugr-lua-149"
+    },
+    {
+      "text": "Según el artículo 116 de la Ley 1/2026, Universitaria para Andalucía, ¿cuál es uno de los requisitos para la creación y reconocimiento de universidades en Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acreditar la aportación de valor añadido al sistema universitario andaluz tanto de la nueva universidad como de la oferta académica propuesta y su proyecto de investigación."
+        },
+        {
+          "id": "B",
+          "text": "Contar con un mínimo de diez profesores o profesoras doctorados en la plantilla."
+        },
+        {
+          "id": "C",
+          "text": "Disponer de instalaciones y equipamientos docentes, de investigación y de transferencia, pero no de servicios y gestión."
+        },
+        {
+          "id": "D",
+          "text": "Estar afectado al uso universitario el terreno y edificio en los que se instale la universidad, sin posibilidad de cambio de emplazamiento."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 116. Requisitos generales, página 62",
+      "id": "ugr-lua-150"
+    },
+    {
+      "text": "Según el texto, qué porcentaje del presupuesto de la universidad privada debe destinarse a programas de becas y ayudas al estudio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al menos el uno por ciento"
+        },
+        {
+          "id": "B",
+          "text": "Al menos el dos por ciento"
+        },
+        {
+          "id": "C",
+          "text": "Al menos el tres por ciento"
+        },
+        {
+          "id": "D",
+          "text": "Al menos el cuatro por ciento"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 117. Requisitos específicos para las universidades privadas, página 63",
+      "id": "ugr-lua-151"
+    },
+    {
+      "text": "Según el texto, qué tipo de contratación debe tener el profesorado en las universidades privadas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Funcionario"
+        },
+        {
+          "id": "B",
+          "text": "Laboral"
+        },
+        {
+          "id": "C",
+          "text": "Contrato de obra"
+        },
+        {
+          "id": "D",
+          "text": "Contrato de servicios"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 117. Requisitos específicos para las universidades privadas, página 63",
+      "id": "ugr-lua-152"
+    },
+    {
+      "text": "¿Qué tipo de memoria justificativa debe presentar la persona o entidad promotora al solicitar la creación de una universidad privada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memoria justificativa con objetivos y programas de investigación de las áreas científicas relacionadas con las titulaciones oficiales."
+        },
+        {
+          "id": "B",
+          "text": "Memoria justificativa con un plan de finalización o cierre de la universidad privada."
+        },
+        {
+          "id": "C",
+          "text": "Memoria justificativa con la descripción de la plantilla de personal docente e investigador."
+        },
+        {
+          "id": "D",
+          "text": "Memoria justificativa con la descripción de la plantilla de personal técnico, de gestión y de administración y servicios."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 118. Solicitud y documentación adjunta para universidades privadas, página 65",
+      "id": "ugr-lua-153"
+    },
+    {
+      "text": "¿Qué información debe incluirse en el plan de finalización o cierre de la universidad privada según el artículo 118 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El régimen de responsabilidades frente a su incumplimiento, incluyendo, en su caso, la habilitación para acordar medidas de naturaleza económico-financiera."
+        },
+        {
+          "id": "B",
+          "text": "La descripción de las enseñanzas a impartir y el número de centros y sedes con las que contará la nueva universidad."
+        },
+        {
+          "id": "C",
+          "text": "La plantilla de personal docente e investigador necesaria para el inicio de las actividades."
+        },
+        {
+          "id": "D",
+          "text": "La descripción de los edificios e instalaciones existentes o proyectados."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 118. Solicitud y documentación adjunta para universidades privadas, página 65",
+      "id": "ugr-lua-154"
+    },
+    {
+      "text": "¿Quién debe autorizar cualquier modificación de las condiciones incluidas en el expediente de creación o reconocimiento de las universidades?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "La Consejería competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "El Registro Electrónico Único de la Administración de la Junta de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "La universidad privada que solicita la modificación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 119. Autorizaciones para el inicio de las actividades y conformidades, página 65",
+      "id": "ugr-lua-155"
+    },
+    {
+      "text": "¿Qué órgano emite la autorización para el inicio de las actividades de una nueva universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "La Consejería competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "El Registro Electrónico Único de la Administración de la Junta de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "El Tribunal Superior de Justicia de Andalucía"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 119. Autorizaciones para el inicio de las actividades y conformidades, página 65",
+      "id": "ugr-lua-156"
+    },
+    {
+      "text": "¿Quién es responsable de velar por el cumplimiento de los requisitos exigidos por los artículos 116 y 117 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La inspección universitaria de la Junta de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "El rector de la universidad"
+        },
+        {
+          "id": "C",
+          "text": "El consejo de gobierno de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "El ministerio de educación"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 120. Control del cumplimiento de los requisitos y revocación de la autorización, página 66",
+      "id": "ugr-lua-157"
+    },
+    {
+      "text": "¿Qué organismo es competente para revocar la autorización para el inicio de la actividad universitaria en caso de incumplimiento de los requisitos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El consejo de gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "El rectorado de la universidad"
+        },
+        {
+          "id": "C",
+          "text": "El tribunal de justicia de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "El consejo de universidades de España"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 120. Control del cumplimiento de los requisitos y revocación de la autorización, página 66",
+      "id": "ugr-lua-158"
+    },
+    {
+      "text": "¿Cuál es la finalidad esencial de la adscripción de centros docentes a las universidades de Andalucía según el artículo 121 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Asegurar la diversidad de los títulos universitarios."
+        },
+        {
+          "id": "B",
+          "text": "Garantizar la homogeneidad de los títulos universitarios y su articulación con los de la universidad de adscripción."
+        },
+        {
+          "id": "C",
+          "text": "Facilitar la transferencia de conocimiento entre universidades."
+        },
+        {
+          "id": "D",
+          "text": "Promover la investigación en centros docentes privados."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 121. Finalidad, página 66",
+      "id": "ugr-lua-159"
+    },
+    {
+      "text": "¿Qué tipo de convenio se suscribe para la adscripción de centros docentes a las universidades de Andalucía según el artículo 121 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un convenio suscrito entre el rector o rectora de la universidad de adscripción y el presidente de la comunidad autónoma."
+        },
+        {
+          "id": "B",
+          "text": "Un convenio suscrito entre la persona representante legal de la persona titular del centro a adscribir y el rector o rectora de la universidad de adscripción."
+        },
+        {
+          "id": "C",
+          "text": "Un convenio suscrito entre el rector o rectora de la universidad de adscripción y el ministro de Educación."
+        },
+        {
+          "id": "D",
+          "text": "Un convenio suscrito entre el presidente de la comunidad autónoma y el ministro de Educación."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 121. Finalidad, página 66",
+      "id": "ugr-lua-160"
+    },
+    {
+      "text": "Según el artículo 122 de la Ley 1/2026, Universitaria para Andalucía, ¿qué porcentaje máximo de la plantilla docente del centro universitario puede estar formado por personal docente e investigador con contrato laboral temporal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "treinta por ciento"
+        },
+        {
+          "id": "B",
+          "text": "cincuenta por ciento"
+        },
+        {
+          "id": "C",
+          "text": "cuarenta por ciento"
+        },
+        {
+          "id": "D",
+          "text": "veinte por ciento"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 122. Contenido del convenio de adscripción, página 67",
+      "id": "ugr-lua-161"
+    },
+    {
+      "text": "De acuerdo con el artículo 122 de la Ley 1/2026, Universitaria para Andalucía, ¿qué porcentaje mínimo del presupuesto debe destinarse a programas de becas y ayudas al estudio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "cinco por ciento"
+        },
+        {
+          "id": "B",
+          "text": "dos por ciento"
+        },
+        {
+          "id": "C",
+          "text": "tres por ciento"
+        },
+        {
+          "id": "D",
+          "text": "cuatro por ciento"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 122. Contenido del convenio de adscripción, página 67",
+      "id": "ugr-lua-162"
+    },
+    {
+      "text": "¿Quién o qué organismo debe autorizar el inicio de la actividad de los centros adscritos a una universidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo Social de la universidad"
+        },
+        {
+          "id": "C",
+          "text": "El Consejo Andaluz de Coordinación Universitaria"
+        },
+        {
+          "id": "D",
+          "text": "La persona titular de la Consejería competente en materia de universidades"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 123. Autorización de adscripción, página 67",
+      "id": "ugr-lua-163"
+    },
+    {
+      "text": "¿Qué órgano acuerda la regularización de la adscripción en caso de incumplimiento manifiesto de las obligaciones legales y de los compromisos adquiridos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La universidad de adscripción"
+        },
+        {
+          "id": "B",
+          "text": "La Consejería competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "Los órganos competentes de la comunidad autónoma"
+        },
+        {
+          "id": "D",
+          "text": "El titular del centro adscrito"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 124. Regularización de la adscripción, página 68",
+      "id": "ugr-lua-164"
+    },
+    {
+      "text": "Según el texto, qué ocurre si una vez finalizado el plazo de regularización no se subsanan las irregularidades que originaron la adscripción?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se produce la desadscripción por acuerdo de las partes"
+        },
+        {
+          "id": "B",
+          "text": "Se produce la revocación de la adscripción"
+        },
+        {
+          "id": "C",
+          "text": "La universidad debe solicitar la desadscripción"
+        },
+        {
+          "id": "D",
+          "text": "La universidad debe solicitar la revocación"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 125. Revocación de la adscripción y desadscripción, página 68",
+      "id": "ugr-lua-165"
+    },
+    {
+      "text": "Según el texto, qué debe incluir el convenio de desadscripción?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Las partes firmantes, su capacidad y representación"
+        },
+        {
+          "id": "B",
+          "text": "Las enseñanzas universitarias oficiales a impartir durante el proceso de extinción"
+        },
+        {
+          "id": "C",
+          "text": "La custodia de los expedientes y certificaciones académicas"
+        },
+        {
+          "id": "D",
+          "text": "Todos los anteriores"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 125. Revocación de la adscripción y desadscripción, página 68",
+      "id": "ugr-lua-166"
+    },
+    {
+      "text": "¿Quién debe autorizar la creación y supresión de centros privados que impartan enseñanzas no oficiales y de nivel similar al universitario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El rector de la universidad más cercana"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "C",
+          "text": "El Ministerio de Educación"
+        },
+        {
+          "id": "D",
+          "text": "El ayuntamiento donde estén ubicados los centros"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 126. Creación y supresión de los centros privados de enseñanza no oficiales y de, página 69",
+      "id": "ugr-lua-167"
+    },
+    {
+      "text": "¿Cuáles son los ámbitos incluidos en la definición de calidad del sistema universitario andaluz según el artículo 127 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Docente, investigador, de innovación y de transferencia y gestión del conocimiento"
+        },
+        {
+          "id": "B",
+          "text": "Docente, investigador, de innovación y de transferencia de tecnología"
+        },
+        {
+          "id": "C",
+          "text": "Docente, investigador, de innovación y de transferencia de conocimiento"
+        },
+        {
+          "id": "D",
+          "text": "Docente, investigador, de innovación y de gestión del conocimiento"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 127. Objetivos de la calidad universitaria, página 69",
+      "id": "ugr-lua-168"
+    },
+    {
+      "text": "¿Qué es obligatorio para las universidades andaluzas según el artículo 127 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La formación del personal docente e investigador, así como del personal técnico, de gestión y de administración y servicios"
+        },
+        {
+          "id": "B",
+          "text": "La formación del personal docente e investigador, así como del personal de gestión y de administración"
+        },
+        {
+          "id": "C",
+          "text": "La formación del personal docente e investigador, así como del personal técnico y de administración"
+        },
+        {
+          "id": "D",
+          "text": "La formación del personal docente e investigador, así como del personal técnico, de gestión y de servicios"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 127. Objetivos de la calidad universitaria, página 69",
+      "id": "ugr-lua-169"
+    },
+    {
+      "text": "¿Quién establecerá los criterios para un sistema de información homogéneo en las universidades andaluzas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Consejería competente en materia de universidades"
+        },
+        {
+          "id": "B",
+          "text": "El Consejo Andaluz de Coordinación Universitaria"
+        },
+        {
+          "id": "C",
+          "text": "La Asociación de Centros de Cooperación Universitaria Andaluza (ACCUA)"
+        },
+        {
+          "id": "D",
+          "text": "Las universidades andaluzas"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 128. Evaluación de la calidad, página 69",
+      "id": "ugr-lua-170"
+    },
+    {
+      "text": "¿Qué elementos mínimos debe incluir la evaluación de la calidad de la actividad universitaria según el texto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Docencia, investigación y transferencia del conocimiento"
+        },
+        {
+          "id": "B",
+          "text": "Docencia, investigación y servicios de apoyo"
+        },
+        {
+          "id": "C",
+          "text": "Docencia, transferencia del conocimiento y servicios de apoyo"
+        },
+        {
+          "id": "D",
+          "text": "Investigación, transferencia del conocimiento y servicios de apoyo"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 128. Evaluación de la calidad, página 69",
+      "id": "ugr-lua-171"
+    },
+    {
+      "text": "¿Qué tipo de evaluación deben realizar las universidades públicas de Andalucía antes de dictar sus normas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Impacto económico, presupuestario y social."
+        },
+        {
+          "id": "B",
+          "text": "Impacto jurídico, económico, presupuestario, social y medioambiental."
+        },
+        {
+          "id": "C",
+          "text": "Impacto de género y protección de datos personales."
+        },
+        {
+          "id": "D",
+          "text": "Impacto medioambiental y protección de datos personales."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 129. Calidad normativa de las universidades públicas andaluzas, página 70",
+      "id": "ugr-lua-172"
+    },
+    {
+      "text": "¿Qué órgano debe aprobar la propuesta de estatutos de las universidades públicas andaluzas, excepto la Universidad Internacional de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Claustro Universitario."
+        },
+        {
+          "id": "B",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía."
+        },
+        {
+          "id": "C",
+          "text": "El Consejo Social."
+        },
+        {
+          "id": "D",
+          "text": "El Gabinete Jurídico de la Junta de Andalucía."
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 129. Calidad normativa de las universidades públicas andaluzas, página 70",
+      "id": "ugr-lua-173"
+    },
+    {
+      "text": "¿Cuál es el grupo de funcionarios que integran la inspección universitaria de la Junta de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Personal funcionario de carrera del Cuerpo Superior de Administración, clasificado en el grupo A, subgrupo A1"
+        },
+        {
+          "id": "B",
+          "text": "Personal funcionario de carrera del Cuerpo Superior de Administración, clasificado en el grupo A, subgrupo A2"
+        },
+        {
+          "id": "C",
+          "text": "Personal funcionario de carrera del Cuerpo Superior de Administración, clasificado en el grupo B, subgrupo B1"
+        },
+        {
+          "id": "D",
+          "text": "Personal funcionario de carrera del Cuerpo Superior de Administración, clasificado en el grupo B, subgrupo B2"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 130. Funciones y composición de la inspección universitaria de la Junta de, página 71",
+      "id": "ugr-lua-174"
+    },
+    {
+      "text": "¿Qué condición tienen las personas que integran la inspección universitaria de la Junta de Andalucía al realizar sus funciones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tienen la condición de agente de la autoridad"
+        },
+        {
+          "id": "B",
+          "text": "Tienen la condición de funcionario de la administración"
+        },
+        {
+          "id": "C",
+          "text": "Tienen la condición de representante de la universidad"
+        },
+        {
+          "id": "D",
+          "text": "Tienen la condición de inspector de la comunidad autónoma"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 130. Funciones y composición de la inspección universitaria de la Junta de, página 71",
+      "id": "ugr-lua-175"
+    },
+    {
+      "text": "¿Cuál es la obligación de las universidades y otras entidades según el artículo 131 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prestar colaboración con la Administración de la Junta de Andalucía en actividades no relacionadas con la inspección universitaria."
+        },
+        {
+          "id": "B",
+          "text": "Suministrar información y permitir el acceso a dependencias y documentación para la realización de actividades de inspección universitaria."
+        },
+        {
+          "id": "C",
+          "text": "Realizar inspecciones en materias de competencia de otros órganos administrativos."
+        },
+        {
+          "id": "D",
+          "text": "Detectar infracciones administrativas y comunicarlas a la inspección universitaria de la Junta de Andalucía."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 131. Colaboración en el ejercicio de la potestad de inspección, página 71",
+      "id": "ugr-lua-176"
+    },
+    {
+      "text": "Según el artículo 131 de la Ley Universitaria para Andalucía, ¿qué ocurre cuando la inspección universitaria detecta posibles infracciones administrativas en materias de competencia de otros órganos administrativos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Otros órganos administrativos comunican las infracciones a la inspección universitaria para que las investigue."
+        },
+        {
+          "id": "B",
+          "text": "La inspección universitaria comunica las infracciones a otros órganos administrativos para que las investiguen."
+        },
+        {
+          "id": "C",
+          "text": "La inspección universitaria realiza la investigación sin comunicar a otros órganos administrativos."
+        },
+        {
+          "id": "D",
+          "text": "Otros órganos administrativos realizan la investigación sin comunicar a la inspección universitaria."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 131. Colaboración en el ejercicio de la potestad de inspección, página 71",
+      "id": "ugr-lua-177"
+    },
+    {
+      "text": "¿Qué tipo de infracciones se clasifican según la naturaleza de la contravención, su trascendencia y repercusiones y en su caso, la reincidencia en las mismas conductas sancionables?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Leves"
+        },
+        {
+          "id": "B",
+          "text": "Graves"
+        },
+        {
+          "id": "C",
+          "text": "Muy graves"
+        },
+        {
+          "id": "D",
+          "text": "Leves, graves y muy graves"
+        }
+      ],
+      "correct": "D",
+      "feedback": "Artículo 134. Infracciones administrativas, página 72",
+      "id": "ugr-lua-178"
+    },
+    {
+      "text": "¿Qué puede introducir la normativa reglamentaria de desarrollo sin constituir nuevas infracciones o sanciones ni alterar la naturaleza o límites de las que la ley contempla?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nuevas infracciones"
+        },
+        {
+          "id": "B",
+          "text": "Nuevas sanciones"
+        },
+        {
+          "id": "C",
+          "text": "Especificaciones o graduaciones al cuadro de las infracciones o sanciones"
+        },
+        {
+          "id": "D",
+          "text": "Nuevos tipos de infracciones"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 134. Infracciones administrativas, página 72",
+      "id": "ugr-lua-179"
+    },
+    {
+      "text": "Según el Artículo 135 de la Ley 1/2026, Universitaria para Andalucía, cuál de las siguientes situaciones se considera una infracción leve?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La impartición de enseñanzas universitarias sin la autorización de la Administración pública una vez que esté publicada la norma que lo autorice."
+        },
+        {
+          "id": "B",
+          "text": "El incumplimiento de las obligaciones en materia de publicidad de los precios referidos al servicio de educación universitaria, siempre que no forme parte de una conducta constitutiva de infracción grave o muy grave."
+        },
+        {
+          "id": "C",
+          "text": "No disponer de hojas de reclamaciones o la negativa a facilitarlas a quienes no sean personas usuarias del servicio de educación universitaria."
+        },
+        {
+          "id": "D",
+          "text": "Cualesquiera otras infracciones de las obligaciones expresamente previstas en la normativa estatal aplicable y en la normativa autonómica en materia de universidades que tengan la consideración de graves o muy graves."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 135. Infracciones leves, página 73",
+      "id": "ugr-lua-180"
+    },
+    {
+      "text": "¿Cuál de las siguientes infracciones es considerada grave según el artículo 136 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Impartir enseñanzas universitarias sin cumplir los trámites necesarios para ello."
+        },
+        {
+          "id": "B",
+          "text": "Publicar información que no sea conforme al artículo 114 de la misma ley."
+        },
+        {
+          "id": "C",
+          "text": "Incumplir las condiciones de emplazamiento de las sedes o instalaciones necesarias de autorización."
+        },
+        {
+          "id": "D",
+          "text": "Realizar cobros a las personas usuarias del servicio de educación universitaria por debajo de los precios publicitados."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 136. Infracciones graves, página 73",
+      "id": "ugr-lua-181"
+    },
+    {
+      "text": "¿Cuál de las siguientes infracciones es considerada muy grave según el artículo 137 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Impartir enseñanzas universitarias sin la autorización requerida"
+        },
+        {
+          "id": "B",
+          "text": "Realizar actividades sin haber obtenido la autorización administrativa"
+        },
+        {
+          "id": "C",
+          "text": "Incumplir los requisitos exigidos por el ordenamiento jurídico"
+        },
+        {
+          "id": "D",
+          "text": "Falta de veracidad en la documentación presentada"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Artículo 137. Infracciones muy graves, página 73",
+      "id": "ugr-lua-182"
+    },
+    {
+      "text": "¿Cuál es el límite superior de la multa para las infracciones muy graves según el artículo 138 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30.000 euros"
+        },
+        {
+          "id": "B",
+          "text": "600.000 euros"
+        },
+        {
+          "id": "C",
+          "text": "1.000.000 euros"
+        },
+        {
+          "id": "D",
+          "text": "500.000 euros"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 138. Sanciones administrativas, página 74",
+      "id": "ugr-lua-183"
+    },
+    {
+      "text": "¿Cuál es la consecuencia más grave que puede derivarse de la comisión de una infracción muy grave según el artículo 138 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El cierre total o parcial de las instalaciones durante un plazo máximo de cinco años"
+        },
+        {
+          "id": "B",
+          "text": "La revocación de la autorización o la suspensión de la actividad durante un plazo máximo de cinco años"
+        },
+        {
+          "id": "C",
+          "text": "La inhabilitación total o parcial para el desarrollo de funciones y actividades similares durante el periodo de tiempo que se determine"
+        },
+        {
+          "id": "D",
+          "text": "La pérdida de la posibilidad de obtener subvenciones en materia universitaria de la Administración de la Junta de Andalucía"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 138. Sanciones administrativas, página 74",
+      "id": "ugr-lua-184"
+    },
+    {
+      "text": "¿Cuáles de los siguientes criterios no se tienen en cuenta para la graduación de la sanción según el artículo 139 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La trascendencia social de la infracción"
+        },
+        {
+          "id": "B",
+          "text": "El incumplimiento de requerimientos de la Administración"
+        },
+        {
+          "id": "C",
+          "text": "La reincidencia en infracciones de la misma naturaleza"
+        },
+        {
+          "id": "D",
+          "text": "Las repercusiones negativas para el sistema universitario andaluz"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 139. Graduación de sanciones, página 75",
+      "id": "ugr-lua-185"
+    },
+    {
+      "text": "¿Cuál es el plazo para realizar el abono de la indemnización en caso de no haberla realizado en el plazo establecido según el artículo 139 de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos meses"
+        },
+        {
+          "id": "B",
+          "text": "Un mes"
+        },
+        {
+          "id": "C",
+          "text": "Tres meses"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro meses"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 139. Graduación de sanciones, página 75",
+      "id": "ugr-lua-186"
+    },
+    {
+      "text": "¿Cuántos años prescriben las infracciones muy graves según el artículo 140 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos años"
+        },
+        {
+          "id": "B",
+          "text": "Tres años"
+        },
+        {
+          "id": "C",
+          "text": "Cinco años"
+        },
+        {
+          "id": "D",
+          "text": "Siete años"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 140. Prescripción de infracciones y sanciones, página 75",
+      "id": "ugr-lua-187"
+    },
+    {
+      "text": "¿Qué sucede con las medidas de carácter provisional si no se inicia el procedimiento sancionador dentro del plazo establecido?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se mantienen vigentes"
+        },
+        {
+          "id": "B",
+          "text": "Se modifican"
+        },
+        {
+          "id": "C",
+          "text": "Quedan sin efecto"
+        },
+        {
+          "id": "D",
+          "text": "Se confirman"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 141. Medidas provisionales, página 75",
+      "id": "ugr-lua-188"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para notificar la resolución del procedimiento sancionador en materia universitaria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos años desde su inicio"
+        },
+        {
+          "id": "B",
+          "text": "Un año desde su inicio"
+        },
+        {
+          "id": "C",
+          "text": "Nueve meses desde su inicio"
+        },
+        {
+          "id": "D",
+          "text": "Tres meses desde su inicio"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Artículo 142. Obligación de resolver, página 76",
+      "id": "ugr-lua-189"
+    },
+    {
+      "text": "¿A qué órgano corresponde la imposición de sanciones por infracciones graves o muy graves según el artículo 143 de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Secretaría General competente en materia de universidades"
+        },
+        {
+          "id": "B",
+          "text": "Vicerrectorado de Estudiantes"
+        },
+        {
+          "id": "C",
+          "text": "Consejería competente en materia de universidades"
+        },
+        {
+          "id": "D",
+          "text": "Facultad de Derecho"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Artículo 143. Órganos competentes para imponer sanciones, página 76",
+      "id": "ugr-lua-190"
+    },
+    {
+      "text": "¿Según la disposición adicional primera de la Ley 1/2026, Universitaria para Andalucía, qué entidad se encargará de la publicación y actualización periódica del catálogo de las entidades que conforman el sistema universitario andaluz?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La web de la Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "La web de la Junta de Andalucía"
+        },
+        {
+          "id": "C",
+          "text": "La web de la Consejería competente en materia de universidades"
+        },
+        {
+          "id": "D",
+          "text": "La web del Ministerio de Educación"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional primera. Publicidad del sistema universitario andaluz, página 76",
+      "id": "ugr-lua-191"
+    },
+    {
+      "text": "¿Cuál es el periodo de nombramiento del rector o rectora de la Universidad Internacional de Andalucía según la disposición adicional segunda de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos años"
+        },
+        {
+          "id": "B",
+          "text": "Cuatro años"
+        },
+        {
+          "id": "C",
+          "text": "Cinco años"
+        },
+        {
+          "id": "D",
+          "text": "Seis años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional segunda. Universidad Internacional de Andalucía, página 76",
+      "id": "ugr-lua-192"
+    },
+    {
+      "text": "¿Quién propone al rector o rectora de la Universidad Internacional de Andalucía para su nombramiento según la disposición adicional segunda de la Ley Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo Andaluz de Coordinación Universitaria"
+        },
+        {
+          "id": "B",
+          "text": "La persona titular de la Consejería competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "El Patronato de la Universidad Internacional de Andalucía"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional segunda. Universidad Internacional de Andalucía, página 76",
+      "id": "ugr-lua-193"
+    },
+    {
+      "text": "¿Qué tipo de profesorado puede estar vinculado con plazas asistenciales de instituciones sanitarias según la ley universitaria andaluza?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sólo profesorado de los cuerpos docentes universitarios"
+        },
+        {
+          "id": "B",
+          "text": "Sólo profesorado en régimen laboral"
+        },
+        {
+          "id": "C",
+          "text": "Profesorado de los cuerpos docentes universitarios o en régimen laboral"
+        },
+        {
+          "id": "D",
+          "text": "Sólo profesorado asociado"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional cuarta. Plazas de profesionales sanitarios, página 77",
+      "id": "ugr-lua-194"
+    },
+    {
+      "text": "¿Cuánto tiempo tiene la Comisión de seguimiento para emitir su primer informe desde la entrada en vigor de la ley universitaria de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un año"
+        },
+        {
+          "id": "B",
+          "text": "Dos años"
+        },
+        {
+          "id": "C",
+          "text": "Tres años"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional novena. Evaluación ex post de la ley, página 77",
+      "id": "ugr-lua-195"
+    },
+    {
+      "text": "¿Quién tiene derecho al sufragio activo en las elecciones a órganos unipersonales de las universidades andaluzas según la ley 1/2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Personal en activo y estudiantado"
+        },
+        {
+          "id": "B",
+          "text": "Personal en activo"
+        },
+        {
+          "id": "C",
+          "text": "Personal jubilado"
+        },
+        {
+          "id": "D",
+          "text": "Estudiantado"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional octava. Derecho de sufragio activo en elecciones a órganos, página 77",
+      "id": "ugr-lua-196"
+    },
+    {
+      "text": "¿Según la Disposición adicional quinta de la Ley 1/2026, Universitaria para Andalucía, quién es responsable de establecer el procedimiento para el registro de los centros docentes de educación superior universitaria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "La Consejería competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "El Ministerio de Educación"
+        },
+        {
+          "id": "D",
+          "text": "El Registro Civil"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional quinta. Registro de centros docentes de educación superior, página 77",
+      "id": "ugr-lua-197"
+    },
+    {
+      "text": "¿Según la disposición adicional sexta de la Ley 1/2026, Universitaria para Andalucía, qué forman parte del sistema universitario andaluz?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los campus de Ceuta y Melilla pertenecientes a la Universidad de Granada"
+        },
+        {
+          "id": "B",
+          "text": "Los campus de Ceuta y Melilla pertenecientes a la Universidad de Córdoba"
+        },
+        {
+          "id": "C",
+          "text": "Los campus de Ceuta y Melilla pertenecientes a la Universidad de Sevilla"
+        },
+        {
+          "id": "D",
+          "text": "Los campus de Ceuta y Melilla pertenecientes a la Universidad de Málaga"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición adicional sexta. Campus de la Universidad de Granada en Ceuta y Melilla, página 77",
+      "id": "ugr-lua-198"
+    },
+    {
+      "text": "¿A qué órgano deben comunicarse las aportaciones económicas que sean de la competencia de órganos distintos a la Consejería competente en materia de universidades?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al Departamento de Economía"
+        },
+        {
+          "id": "B",
+          "text": "A la Secretaría General competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "Al Ministerio de Educación"
+        },
+        {
+          "id": "D",
+          "text": "A la Dirección General de Universidades"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional séptima. Comunicación de actuaciones en materia de universidades, página 77",
+      "id": "ugr-lua-199"
+    },
+    {
+      "text": "¿Cuáles de las referencias normativas al texto refundido de la Ley Andaluza de Universidades se entenderán efectuadas a los preceptos de qué ley?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ley de Universidades de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "Ley Orgánica de Universidades"
+        },
+        {
+          "id": "C",
+          "text": "Ley Universitaria para Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "Ley General de Universidades"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición adicional tercera. Remisiones normativas, página 77",
+      "id": "ugr-lua-200"
+    },
+    {
+      "text": "Según la disposición adicional décima, ¿qué tipo de acuerdo deben establecer las universidades con las empresas u organismos equiparados para garantizar el acceso de los estudiantes a la formación en empresa u organismo equiparado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Contratos laborales"
+        },
+        {
+          "id": "B",
+          "text": "Acuerdos de colaboración"
+        },
+        {
+          "id": "C",
+          "text": "Acuerdos de patrocinio"
+        },
+        {
+          "id": "D",
+          "text": "Acuerdos de inversión"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional décima. Formación en empresas u organismos equiparados, página 78",
+      "id": "ugr-lua-201"
+    },
+    {
+      "text": "¿Qué tipo de universidades pueden estar vinculadas a través de un convenio con instituciones sanitarias según la disposición adicional undécima?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sólo universidades privadas"
+        },
+        {
+          "id": "B",
+          "text": "Sólo universidades públicas"
+        },
+        {
+          "id": "C",
+          "text": "Ambas, públicas y privadas"
+        },
+        {
+          "id": "D",
+          "text": "Ninguna universidad puede estar vinculada"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición adicional décima. Formación en empresas u organismos equiparados, página 78",
+      "id": "ugr-lua-202"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para que las universidades y centros universitarios autorizados adapten sus requisitos a la nueva ley?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un año"
+        },
+        {
+          "id": "B",
+          "text": "Dos años"
+        },
+        {
+          "id": "C",
+          "text": "Tres años"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro años"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición transitoria primera. Adaptación de las universidades y centros universitarios a, página 80",
+      "id": "ugr-lua-203"
+    },
+    {
+      "text": "¿Cuál es el régimen jurídico aplicable a las universidades y centros que hayan presentado solicitud antes de la entrada en vigor de la ley?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El régimen jurídico anterior a la entrada en vigor de la ley"
+        },
+        {
+          "id": "B",
+          "text": "El régimen jurídico posterior a la entrada en vigor de la ley"
+        },
+        {
+          "id": "C",
+          "text": "El régimen jurídico actual de la ley"
+        },
+        {
+          "id": "D",
+          "text": "El régimen jurídico de la ley anterior"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición transitoria primera. Adaptación de las universidades y centros universitarios a, página 80",
+      "id": "ugr-lua-204"
+    },
+    {
+      "text": "¿Cuánto tiempo tienen los Consejos Sociales de las universidades andaluzas para modificar su reglamento una vez constituidos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos meses"
+        },
+        {
+          "id": "B",
+          "text": "Un año"
+        },
+        {
+          "id": "C",
+          "text": "Dos años"
+        },
+        {
+          "id": "D",
+          "text": "Tres años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria cuarta. Constitución de los Consejos Sociales, página 81",
+      "id": "ugr-lua-205"
+    },
+    {
+      "text": "¿Qué sucede con los presidentes y secretarios de los Consejos Sociales que estén en su segundo mandato cuando entra en vigor la ley?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Su mandato se amplía hasta los seis años"
+        },
+        {
+          "id": "B",
+          "text": "Su mandato se mantiene sin cambios"
+        },
+        {
+          "id": "C",
+          "text": "Su mandato finaliza al cumplirse el periodo por el que fueron nombrados"
+        },
+        {
+          "id": "D",
+          "text": "Su mandato se reduce a la mitad del periodo original"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición transitoria cuarta. Constitución de los Consejos Sociales, página 81",
+      "id": "ugr-lua-206"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para que las universidades públicas incorporen un interventor o interventora según la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos años desde la entrada en vigor de la ley"
+        },
+        {
+          "id": "B",
+          "text": "Un año desde la entrada en vigor de la ley"
+        },
+        {
+          "id": "C",
+          "text": "Nueve meses desde la entrada en vigor de la ley"
+        },
+        {
+          "id": "D",
+          "text": "Tres meses desde la entrada en vigor de la ley"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria quinta. Adaptación del órgano de control interno de las, página 81",
+      "id": "ugr-lua-207"
+    },
+    {
+      "text": "¿A partir de qué fecha será exigible el requisito del nivel de idiomas para la obtención de títulos universitarios oficiales y para el acceso a las figuras de ayudante doctor y contratado doctor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 de enero de 2029"
+        },
+        {
+          "id": "B",
+          "text": "1 de julio de 2029"
+        },
+        {
+          "id": "C",
+          "text": "1 de octubre de 2029"
+        },
+        {
+          "id": "D",
+          "text": "1 de enero de 2030"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición transitoria segunda. Nivel de idiomas requerido para la obtención de títulos, página 81",
+      "id": "ugr-lua-208"
+    },
+    {
+      "text": "¿Cuánto tiempo tienen las universidades públicas andaluzas y los centros privados adscritos para implantar el sistema de contabilidad analítica o equivalente desde la entrada en vigor de la ley?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un año"
+        },
+        {
+          "id": "B",
+          "text": "Dos años"
+        },
+        {
+          "id": "C",
+          "text": "Tres años"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria tercera. Implantación de sistemas de contabilidad analítica o, página 81",
+      "id": "ugr-lua-209"
+    },
+    {
+      "text": "¿Qué norma se deroga según la Disposición derogatoria única de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Decreto Legislativo 1/2013, de 8 de enero"
+        },
+        {
+          "id": "B",
+          "text": "Decreto Legislativo 1/2014, de 8 de enero"
+        },
+        {
+          "id": "C",
+          "text": "Decreto Legislativo 1/2012, de 8 de enero"
+        },
+        {
+          "id": "D",
+          "text": "Decreto Legislativo 1/2011, de 8 de enero"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición derogatoria única. Derogación normativa, página 82",
+      "id": "ugr-lua-210"
+    },
+    {
+      "text": "¿Cuál es la duración del mandato del rector o rectora de la UNIA según la modificación del Decreto Legislativo 2/2013?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos años"
+        },
+        {
+          "id": "B",
+          "text": "Cuatro años"
+        },
+        {
+          "id": "C",
+          "text": "Seis años"
+        },
+        {
+          "id": "D",
+          "text": "Ocho años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final primera. Modificación del Decreto Legislativo 2/2013, de 8 de enero, por, página 82",
+      "id": "ugr-lua-211"
+    },
+    {
+      "text": "¿Qué tipo de encargo docente debe tener un colaborador externo para impartir docencia en la UNIA según la modificación del Decreto Legislativo 2/2013?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Encargo de investigación"
+        },
+        {
+          "id": "B",
+          "text": "Encargo de formación"
+        },
+        {
+          "id": "C",
+          "text": "Encargo docente"
+        },
+        {
+          "id": "D",
+          "text": "Encargo de desarrollo"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición final primera. Modificación del Decreto Legislativo 2/2013, de 8 de enero, por, página 82",
+      "id": "ugr-lua-212"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo que tienen los departamentos ya existentes para adaptarse a la nueva regulación según la ley universitaria de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un año"
+        },
+        {
+          "id": "B",
+          "text": "Dos años"
+        },
+        {
+          "id": "C",
+          "text": "Tres años"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro años"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición transitoria décima. Adaptación de los departamentos a la nueva regulación, página 82",
+      "id": "ugr-lua-213"
+    },
+    {
+      "text": "¿Qué sucede con los instrumentos de coordinación existentes antes de la entrada en vigor de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se eliminan inmediatamente."
+        },
+        {
+          "id": "B",
+          "text": "Subsisten y mantienen su denominación, estructura y funciones."
+        },
+        {
+          "id": "C",
+          "text": "Cambian de denominación pero no de estructura."
+        },
+        {
+          "id": "D",
+          "text": "Sólo mantienen sus funciones pero no su estructura."
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria novena. Instrumentos de coordinación, página 82",
+      "id": "ugr-lua-214"
+    },
+    {
+      "text": "¿Cuál es el plazo máximo para que las universidades andaluzas remitan sus estatutos y normas de organización y funcionamiento adaptados tras la entrada en vigor de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un año"
+        },
+        {
+          "id": "B",
+          "text": "Dos años"
+        },
+        {
+          "id": "C",
+          "text": "Tres meses"
+        },
+        {
+          "id": "D",
+          "text": "Sesenta días"
+        }
+      ],
+      "correct": "A",
+      "feedback": "Disposición transitoria octava. Adaptación de estatutos y normas de organización y, página 82",
+      "id": "ugr-lua-215"
+    },
+    {
+      "text": "¿Cuándo deberán constituirse el Consejo Andaluz de Coordinación Universitaria y el Consejo Asesor de Estudiantes de las Universidades Públicas de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dentro del año siguiente a la aprobación de la ley"
+        },
+        {
+          "id": "B",
+          "text": "Dentro del año siguiente a su entrada en vigor"
+        },
+        {
+          "id": "C",
+          "text": "Dentro del año siguiente a la ratificación por parte del Parlamento"
+        },
+        {
+          "id": "D",
+          "text": "Dentro del año siguiente a la publicación en el BOE"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria sexta. Constitución del Consejo Andaluz de Coordinación, página 82",
+      "id": "ugr-lua-216"
+    },
+    {
+      "text": "¿Cuál es el plazo para que el repositorio institucional esté en funcionamiento desde la entrada en vigor de la ley?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un año"
+        },
+        {
+          "id": "B",
+          "text": "Dos años"
+        },
+        {
+          "id": "C",
+          "text": "Tres años"
+        },
+        {
+          "id": "D",
+          "text": "Cuatro años"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición transitoria séptima. Puesta en funcionamiento del repositorio institucional, página 82",
+      "id": "ugr-lua-217"
+    },
+    {
+      "text": "¿Cuál es el artículo suprimido por la Disposición final segunda de la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Artículo 48"
+        },
+        {
+          "id": "B",
+          "text": "Artículo 50"
+        },
+        {
+          "id": "C",
+          "text": "Artículos 51 a 58"
+        },
+        {
+          "id": "D",
+          "text": "Artículo 49"
+        }
+      ],
+      "correct": "C",
+      "feedback": "Disposición final segunda. Modificación de la Ley 1/2014, de 24 de junio, de, página 83",
+      "id": "ugr-lua-218"
+    },
+    {
+      "text": "¿Quién está facultado para realizar las actuaciones necesarias para la ejecución de la ley universitaria de Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El Consejo de Gobierno de la Junta de Andalucía"
+        },
+        {
+          "id": "B",
+          "text": "La persona titular de la Consejería competente en materia de universidades"
+        },
+        {
+          "id": "C",
+          "text": "El Presidente de la Junta de Andalucía"
+        },
+        {
+          "id": "D",
+          "text": "El Tribunal Superior de Justicia de Andalucía"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final tercera. Desarrollo normativo, refundición de textos, nombramientos y, página 83",
+      "id": "ugr-lua-219"
+    },
+    {
+      "text": "¿Cuántos días después de su publicación en el Boletín Oficial de la Junta de Andalucía entrará en vigor la Ley 1/2026, Universitaria para Andalucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "treinta"
+        },
+        {
+          "id": "B",
+          "text": "veinte"
+        },
+        {
+          "id": "C",
+          "text": "veinticinco"
+        },
+        {
+          "id": "D",
+          "text": "diez"
+        }
+      ],
+      "correct": "B",
+      "feedback": "Disposición final cuarta. Entrada en vigor, página 84",
+      "id": "ugr-lua-220"
+    }
+  ]
+}

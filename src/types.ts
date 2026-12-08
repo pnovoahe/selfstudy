@@ -12,6 +12,7 @@ export type Question = {
   text: string;
   options: Choice[];
   correct: OptionId;
+  feedback?: string;
 };
 
 export type Bank = {
@@ -38,6 +39,7 @@ export type ExamResult = {
 
 export type Exam = {
   id: string;
+  code: string;
   bankId: string;
   createdAt: string;
   questionIds: string[];
