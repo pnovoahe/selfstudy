@@ -69,7 +69,7 @@ export type Store = {
   profiles: Profile[];
   activeProfileId: string | null;
   importedBanks: Bank[];
-  dismissedHomeHint: boolean;
+  dismissedHintVersion: number;
   lastSetup: Setup;
 };
 

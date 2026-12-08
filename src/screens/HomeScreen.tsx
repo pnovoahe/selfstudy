@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { banksIn, builtinBank, findBank, parseBank } from "../banks";
 import { useApp } from "../context";
 import { formatScore, formatScoring, formatWhen } from "../format";
-import { activeProfile, parseStore } from "../storage";
+import { HINT_VERSION, activeProfile, parseStore } from "../storage";
 
 export function HomeScreen() {
   const { store, update, go, notice, setNotice } = useApp();
@@ -38,13 +38,14 @@ export function HomeScreen() {
 
   return (
     <div className="stack">
-      {!store.dismissedHomeHint && (
+      {store.dismissedHintVersion < HINT_VERSION && (
         <aside className="hint">
           <p>
-            En el iPhone, abre Compartir y elige Añadir a pantalla de inicio. Así Safari no borra el progreso si pasas
-            unos días sin entrar.
+            En el iPhone, abre Compartir y elige Añadir a pantalla de inicio, para que Safari conserve el progreso. En
+            Android, Chrome lo guarda en este sitio: ábrelo siempre desde el mismo navegador y la misma dirección. Si
+            cambias de móvil, usa Descargar progreso.
           </p>
-          <button type="button" onClick={() => update((current) => ({ ...current, dismissedHomeHint: true }))}>
+          <button type="button" onClick={() => update((current) => ({ ...current, dismissedHintVersion: HINT_VERSION }))}>
             Entendido
           </button>
         </aside>

@@ -21,6 +21,15 @@ export function App() {
     window.scrollTo(0, 0);
   }, [view]);
 
+  useEffect(() => {
+    const storageManager = navigator.storage;
+    if (!storageManager?.persist) return;
+    storageManager
+      .persisted()
+      .then((alreadyKept) => (alreadyKept ? false : storageManager.persist()))
+      .catch(() => undefined);
+  }, []);
+
   return (
     <AppProvider value={{ store, update: (mapper) => setStore((current) => mapper(current)), go: setView, notice, setNotice }}>
       <main>

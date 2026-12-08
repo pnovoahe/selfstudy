@@ -4,6 +4,8 @@ import { LETTERS } from "./types";
 
 const KEY = "selfstudy.v1";
 
+export const HINT_VERSION = 2;
+
 export const defaultSetup: Setup = {
   questionsPerExam: 10,
   examCount: 1,
@@ -134,7 +136,7 @@ export function emptyStore(): Store {
     profiles: [],
     activeProfileId: null,
     importedBanks: [],
-    dismissedHomeHint: false,
+    dismissedHintVersion: 0,
     lastSetup: defaultSetup,
   };
 }
@@ -153,7 +155,12 @@ export function parseStore(value: unknown): Store {
     profiles,
     activeProfileId: activeProfileId ?? profiles[0]?.id ?? null,
     importedBanks: value.importedBanks.map(parseBank),
-    dismissedHomeHint: value.dismissedHomeHint === true,
+    dismissedHintVersion:
+      typeof value.dismissedHintVersion === "number"
+        ? value.dismissedHintVersion
+        : value.dismissedHomeHint === true
+          ? 1
+          : 0,
     lastSetup: parseSetup(value.lastSetup),
   };
 }
