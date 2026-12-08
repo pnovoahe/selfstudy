@@ -1,7 +1,6 @@
 import { findBank } from "../banks";
 import { useApp } from "../context";
 import { downloadJson } from "../download";
-import { mistakeIds } from "../exam";
 import { formatPercent, formatScore, formatWhen } from "../format";
 import { activeProfile, mapActiveProfile, parseBankProgress } from "../storage";
 
@@ -28,7 +27,7 @@ export function DashboardScreen() {
   const questions = done.reduce((sum, exam) => sum + exam.questionIds.length, 0);
   const correct = done.reduce((sum, exam) => sum + (exam.result?.correct ?? 0), 0);
   const average = done.length ? done.reduce((sum, exam) => sum + exam.result!.score, 0) / done.length : 0;
-  const mistakes = mistakeIds(profile, bank);
+  const pending = profile.exams.filter((exam) => exam.status === "pending" && exam.bankId === bank.id);
 
   return (
     <div className="stack">
@@ -41,16 +40,16 @@ export function DashboardScreen() {
           <p className="muted">Exámenes hechos</p>
         </article>
         <article className="card">
+          <p className="stat">{pending.length}</p>
+          <p className="muted">Exámenes pendientes</p>
+        </article>
+        <article className="card">
           <p className="stat">{done.length ? formatScore(average) : "—"}</p>
           <p className="muted">Nota media</p>
         </article>
         <article className="card">
           <p className="stat">{questions ? formatPercent((correct / questions) * 100) : "—"}</p>
-          <p className="muted">Aciertos sobre las preguntas</p>
-        </article>
-        <article className="card">
-          <p className="stat">{mistakes.length}</p>
-          <p className="muted">Preguntas falladas</p>
+          <p className="muted">Aciertos</p>
         </article>
       </section>
       <div className="row">
@@ -93,15 +92,6 @@ export function DashboardScreen() {
           />
         </label>
       </div>
-      <button
-        className="primary"
-        type="button"
-        disabled={mistakes.length === 0}
-        onClick={() => go({ name: "generate", mode: "mistakes" })}
-      >
-        Examen de fallos
-      </button>
-      {mistakes.length === 0 && <p className="muted">Las preguntas que falles aparecerán aquí para repasarlas.</p>}
       {done.length > 0 && (
         <section className="stack">
           <h2>Historial</h2>
@@ -113,7 +103,7 @@ export function DashboardScreen() {
                     {formatScore(exam.result!.score)} de {formatScore(exam.result!.maxScore)}
                   </strong>
                   <p className="muted">
-                    {formatWhen(exam.submittedAt!)} · {exam.mode === "mistakes" ? "Fallos" : "Aleatorio"} ·{" "}
+                    {formatWhen(exam.submittedAt!)} · {exam.mode === "mistakes" ? "Con fallos" : "Aleatorio"} ·{" "}
                     {exam.result!.correct}{" "}
                     {exam.result!.correct === 1 ? "acierto" : "aciertos"}, {exam.result!.wrong}{" "}
                     {exam.result!.wrong === 1 ? "fallo" : "fallos"}, {exam.result!.blank} en blanco

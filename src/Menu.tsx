@@ -16,10 +16,13 @@ export function Menu({ onClose }: { onClose: () => void }) {
           Cerrar
         </button>
       </div>
+      <button className="menu-item" type="button" onClick={() => open(() => go({ name: "home" }))}>
+        Inicio
+      </button>
       <button className="menu-item" type="button" onClick={() => open(() => go({ name: "bank" }))}>
         Banco de preguntas
       </button>
-      <button className="menu-item" type="button" onClick={() => open(() => go({ name: "generate", mode: "random" }))}>
+      <button className="menu-item" type="button" onClick={() => open(() => go({ name: "generate" }))}>
         Nueva tanda
       </button>
       <button className="menu-item" type="button" onClick={() => open(() => go({ name: "dashboard" }))}>

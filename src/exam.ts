@@ -1,4 +1,4 @@
-import type { Bank, ExamMode, OptionId, Profile } from "./types";
+import type { Bank, OptionId, Profile } from "./types";
 
 export function shuffle<T>(items: readonly T[]): T[] {
   const copy = [...items];
@@ -59,7 +59,60 @@ export function mistakeIds(profile: Profile, bank: Bank): string[] {
   return ids;
 }
 
-export function poolFor(mode: ExamMode, profile: Profile, bank: Bank): string[] {
-  if (mode === "mistakes") return mistakeIds(profile, bank);
-  return bank.questions.map((question) => question.id);
+export function tandaWarning(
+  bankSize: number,
+  failed: number,
+  perExam: number,
+  examCount: number,
+  includeFailures: boolean,
+): string | null {
+  if (!includeFailures || failed === 0) return batchWarning(bankSize, perExam, examCount);
+  const examSize = Math.min(perExam, bankSize);
+  if (failed >= examSize) {
+    if (perExam > failed) return batchWarning(failed, perExam, examCount);
+    if (perExam * examCount > failed) {
+      return "No llegan preguntas falladas distintas para toda la tanda. Algunas se repetirán en exámenes distintos.";
+    }
+    return null;
+  }
+  const fallen = failed === 1 ? "1 pregunta fallada" : `${failed} preguntas falladas`;
+  const cap = perExam > bankSize ? ` Cada examen tendrá ${examSize}.` : "";
+  return `Hay ${fallen} y cada examen pide ${perExam}. Se incluyen en todos y el resto sale del banco.${cap}`;
+}
+
+function planMixed(bankIds: string[], failedIds: string[], perExam: number, examCount: number): string[][] {
+  const failed = new Set(failedIds);
+  const rest = bankIds.filter((id) => !failed.has(id));
+  const size = Math.min(perExam, bankIds.length);
+  const failureCount = Math.min(failedIds.length, size);
+  const fillCount = size - failureCount;
+  let restBag = shuffle(rest);
+  const sets: string[][] = [];
+  for (let index = 0; index < examCount; index += 1) {
+    if (restBag.length < fillCount) {
+      const pending = new Set(restBag);
+      restBag = restBag.concat(shuffle(rest.filter((id) => !pending.has(id))));
+    }
+    const filler = restBag.slice(0, fillCount);
+    restBag = restBag.slice(fillCount);
+    sets.push(shuffle([...shuffle(failedIds).slice(0, failureCount), ...filler]));
+  }
+  return sets;
+}
+
+export function planTanda(
+  bankIds: string[],
+  failedIds: string[],
+  perExam: number,
+  examCount: number,
+  includeFailures: boolean,
+): string[][] {
+  const examSize = Math.min(perExam, bankIds.length);
+  if (includeFailures && failedIds.length > 0 && failedIds.length >= examSize) {
+    return planBatch(failedIds, perExam, examCount);
+  }
+  if (includeFailures && failedIds.length > 0) {
+    return planMixed(bankIds, failedIds, perExam, examCount);
+  }
+  return planBatch(bankIds, perExam, examCount);
 }

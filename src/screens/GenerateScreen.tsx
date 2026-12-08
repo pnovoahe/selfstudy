@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { findBank } from "../banks";
 import { useApp } from "../context";
-import { batchWarning, planBatch, poolFor, shuffle } from "../exam";
+import { mistakeIds, planTanda, shuffle, tandaWarning } from "../exam";
 import { formatScore } from "../format";
 import { activeProfile } from "../storage";
 import type { Exam, ExamMode, OptionId } from "../types";
@@ -23,7 +23,7 @@ function parsePoints(value: string, label: string): number | string {
   return parsed;
 }
 
-export function GenerateScreen({ mode }: { mode: ExamMode }) {
+export function GenerateScreen() {
   const { store, update, go, setNotice } = useApp();
   const profile = activeProfile(store);
   const bank = profile ? findBank(store, profile.activeBankId) : null;
@@ -33,19 +33,20 @@ export function GenerateScreen({ mode }: { mode: ExamMode }) {
   const [correctText, setCorrectText] = useState(String(setup.scoring.correct));
   const [wrongText, setWrongText] = useState(String(setup.scoring.wrong));
   const [shuffleOptions, setShuffleOptions] = useState(setup.shuffle);
+  const [includeFailures, setIncludeFailures] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const pool = useMemo(() => (profile && bank ? poolFor(mode, profile, bank) : []), [profile, bank, mode]);
+  const failed = useMemo(() => (profile && bank ? mistakeIds(profile, bank) : []), [profile, bank]);
+  const bankIds = useMemo(() => bank?.questions.map((question) => question.id) ?? [], [bank]);
   const perExam = Number(questionsText);
   const examCount = Number(examsText);
-  const warning =
-    Number.isInteger(perExam) && perExam >= 1 && Number.isInteger(examCount) && examCount >= 1
-      ? batchWarning(pool.length, perExam, examCount)
-      : null;
+  const countsReady = Number.isInteger(perExam) && perExam >= 1 && Number.isInteger(examCount) && examCount >= 1;
+  const warning = countsReady ? tandaWarning(bankIds.length, failed.length, perExam, examCount, includeFailures) : null;
   const points = Number(correctText.replace(",", "."));
   const penalty = Number(wrongText.replace(",", "."));
   const previewReady = Number.isFinite(points) && Number.isFinite(penalty) && Number.isInteger(perExam) && perExam >= 1;
-  const sized = previewReady ? Math.min(perExam, Math.max(pool.length, 0)) : 0;
+  const exclusive = includeFailures && failed.length >= Math.min(perExam, bankIds.length) && failed.length > 0;
+  const sized = previewReady ? Math.min(perExam, exclusive ? failed.length : bankIds.length) : 0;
 
   if (!profile || !bank) {
     return (
@@ -69,11 +70,13 @@ export function GenerateScreen({ mode }: { mode: ExamMode }) {
       return;
     }
     if (typeof correct !== "number" || typeof wrong !== "number") return;
-    if (pool.length === 0) {
-      setError(mode === "mistakes" ? "Todavía no hay preguntas falladas en este banco." : "Este banco no tiene preguntas.");
+    if (bankIds.length === 0) {
+      setError("Este banco no tiene preguntas.");
       return;
     }
-    const questionSets = planBatch(pool, questionsPerExam, count);
+    const useFailures = includeFailures && failed.length > 0;
+    const questionSets = planTanda(bankIds, failed, questionsPerExam, count, useFailures);
+    const mode: ExamMode = useFailures ? "mistakes" : "random";
     const createdAt = new Date().toISOString();
     const exams: Exam[] = questionSets.map((questionIds) => {
       const optionOrder: Record<string, OptionId[]> = {};
@@ -113,11 +116,12 @@ export function GenerateScreen({ mode }: { mode: ExamMode }) {
         create();
       }}
     >
-      <h1>{mode === "mistakes" ? "Examen de fallos" : "Nueva tanda"}</h1>
+      <h1>Nueva tanda</h1>
       <p className="muted">
-        {mode === "mistakes"
-          ? `${pool.length === 1 ? "1 pregunta fallada" : `${pool.length} preguntas falladas`} en ${bank.title}. Una sale de la lista si la aciertas después.`
-          : `${pool.length === 1 ? "1 pregunta" : `${pool.length} preguntas`} en ${bank.title}.`}
+        {bank.questions.length === 1 ? "1 pregunta" : `${bank.questions.length} preguntas`} en {bank.title}.
+        {failed.length > 0
+          ? ` ${failed.length === 1 ? "Hay 1 pregunta fallada." : `Hay ${failed.length} preguntas falladas.`}`
+          : ""}
       </p>
       <label>
         Preguntas por examen
@@ -154,6 +158,12 @@ export function GenerateScreen({ mode }: { mode: ExamMode }) {
         <input type="checkbox" checked={shuffleOptions} onChange={(event) => setShuffleOptions(event.target.checked)} />
         Barajar el orden de las respuestas
       </label>
+      {failed.length > 0 && (
+        <label className="check">
+          <input type="checkbox" checked={includeFailures} onChange={(event) => setIncludeFailures(event.target.checked)} />
+          Incluir preguntas falladas
+        </label>
+      )}
       {previewReady && sized > 0 && (
         <p className="muted">
           Cada examen puede ir de {formatScore(-sized * (Number.isFinite(penalty) ? penalty : 0))} a {formatScore(sized * points)}.
@@ -161,7 +171,7 @@ export function GenerateScreen({ mode }: { mode: ExamMode }) {
       )}
       {warning && <p className="notice">{warning}</p>}
       {error && <p className="notice">{error}</p>}
-      <button className="primary" type="submit" disabled={pool.length === 0}>
+      <button className="primary" type="submit" disabled={bankIds.length === 0}>
         Generar
       </button>
     </form>

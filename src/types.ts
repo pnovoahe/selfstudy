@@ -76,7 +76,7 @@ export type Store = {
 export type View =
   | { name: "home" }
   | { name: "bank" }
-  | { name: "generate"; mode: ExamMode }
+  | { name: "generate" }
   | { name: "exam"; examId: string }
   | { name: "review"; examId: string }
   | { name: "dashboard" };
