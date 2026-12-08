@@ -63,7 +63,7 @@ export function HomeScreen() {
           <p>
             En el iPhone, abre Compartir y elige Añadir a pantalla de inicio, para que Safari conserve el progreso. En
             Android, Chrome lo guarda en este sitio: ábrelo siempre desde el mismo navegador y la misma dirección. Si
-            cambias de móvil, usa Descargar progreso.
+            cambias de móvil, en Resultados usa Descargar progreso.
           </p>
           <button type="button" onClick={() => update((current) => ({ ...current, dismissedHintVersion: HINT_VERSION }))}>
             Entendido

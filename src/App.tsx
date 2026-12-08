@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { builtinBank, findBank } from "./banks";
 import { AppProvider } from "./context";
 import { Menu } from "./Menu";
+import { BankScreen } from "./screens/BankScreen";
 import { DashboardScreen } from "./screens/DashboardScreen";
 import { ExamScreen } from "./screens/ExamScreen";
 import { GenerateScreen } from "./screens/GenerateScreen";
@@ -74,6 +75,7 @@ export function App() {
         )}
         <main>
           {view.name === "home" && <HomeScreen />}
+          {view.name === "bank" && <BankScreen />}
           {view.name === "generate" && <GenerateScreen mode={view.mode} />}
           {view.name === "exam" && <ExamScreen key={view.examId} examId={view.examId} />}
           {view.name === "review" && <ReviewScreen examId={view.examId} />}
