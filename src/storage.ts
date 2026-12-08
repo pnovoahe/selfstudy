@@ -117,6 +117,16 @@ function parseExam(value: unknown): Exam {
   return exam;
 }
 
+export function parseBankProgress(value: unknown): { bankId: string; exams: Exam[] } {
+  if (!isRecord(value) || value.kind !== "bank-progress" || value.version !== 1) {
+    throw new Error("Este archivo no es el progreso de un banco.");
+  }
+  if (typeof value.bankId !== "string" || !Array.isArray(value.exams)) {
+    throw new Error("Este archivo no es el progreso de un banco.");
+  }
+  return { bankId: value.bankId, exams: value.exams.map(parseExam) };
+}
+
 function parseProfile(value: unknown): Profile {
   if (!isRecord(value) || typeof value.id !== "string" || typeof value.name !== "string" || typeof value.activeBankId !== "string") {
     throw new Error("Hay un perfil ilegible en el progreso.");

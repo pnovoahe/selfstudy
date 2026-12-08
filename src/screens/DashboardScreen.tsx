@@ -12,7 +12,7 @@ export function DashboardScreen() {
   if (!profile || !bank) {
     return (
       <section className="card stack">
-        <p>Elige primero una persona.</p>
+        <p>Entra con tu nombre para ver los resultados.</p>
         <button type="button" onClick={() => go({ name: "home" })}>
           Inicio
         </button>
@@ -21,7 +21,7 @@ export function DashboardScreen() {
   }
 
   const done = profile.exams
-    .filter((exam) => exam.status === "done" && exam.result && exam.submittedAt)
+    .filter((exam) => exam.status === "done" && exam.result && exam.submittedAt && exam.bankId === bank.id)
     .slice()
     .sort((a, b) => b.submittedAt!.localeCompare(a.submittedAt!));
   const questions = done.reduce((sum, exam) => sum + exam.questionIds.length, 0);
@@ -31,10 +31,8 @@ export function DashboardScreen() {
 
   return (
     <div className="stack">
-      <button className="back" type="button" onClick={() => go({ name: "home" })}>
-        Inicio
-      </button>
-      <h1>Resultados de {profile.name}</h1>
+      <h1>Resultados</h1>
+      <p className="muted">{bank.title}</p>
       <section className="stats">
         <article className="card">
           <p className="stat">{done.length}</p>
@@ -50,7 +48,7 @@ export function DashboardScreen() {
         </article>
         <article className="card">
           <p className="stat">{mistakes.length}</p>
-          <p className="muted">Preguntas falladas en {bank.title}</p>
+          <p className="muted">Preguntas falladas</p>
         </article>
       </section>
       <button
@@ -65,9 +63,8 @@ export function DashboardScreen() {
       {done.length > 0 && (
         <section className="stack">
           <h2>Historial</h2>
-          {done.map((exam) => {
-            const owner = findBank(store, exam.bankId);
-            return (
+          {done.map((exam) => (
+
               <article key={exam.id} className="card row spread">
                 <div>
                   <strong>
@@ -75,7 +72,7 @@ export function DashboardScreen() {
                   </strong>
                   <p className="muted">
                     {formatWhen(exam.submittedAt!)} · {exam.mode === "mistakes" ? "Fallos" : "Aleatorio"} ·{" "}
-                    {owner?.title ?? "Banco no disponible"} · {exam.result!.correct}{" "}
+                    {exam.result!.correct}{" "}
                     {exam.result!.correct === 1 ? "acierto" : "aciertos"}, {exam.result!.wrong}{" "}
                     {exam.result!.wrong === 1 ? "fallo" : "fallos"}, {exam.result!.blank} en blanco
                   </p>
@@ -84,8 +81,7 @@ export function DashboardScreen() {
                   Ver corrección
                 </button>
               </article>
-            );
-          })}
+          ))}
         </section>
       )}
     </div>

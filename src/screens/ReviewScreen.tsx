@@ -30,9 +30,6 @@ export function ReviewScreen({ examId }: { examId: string }) {
 
   return (
     <div className="stack">
-      <button className="back" type="button" onClick={() => go({ name: "home" })}>
-        Inicio
-      </button>
       <section className="card stack">
         <h1>
           {formatScore(result.score)} de {formatScore(result.maxScore)}

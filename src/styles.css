@@ -215,7 +215,83 @@ p.option.wrong {
 
 .brand { font-weight: 700; letter-spacing: 0.01em; }
 
-.top { margin-bottom: 16px; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+
+.topbar-titles { min-width: 0; }
+
+.topbar-bank {
+  color: var(--muted);
+  font-size: 0.9rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.icon-button {
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+  display: grid;
+  gap: 5px;
+  place-content: center;
+  flex: 0 0 auto;
+}
+
+.icon-button span {
+  display: block;
+  width: 18px;
+  height: 2px;
+  background: currentColor;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  border: 0;
+  border-radius: 0;
+  background: rgba(30, 26, 22, 0.4);
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 4;
+  width: min(340px, 88vw);
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 16px 28px;
+  background: var(--card);
+  border-right: 1px solid var(--line);
+}
+
+.drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menu-item { width: 100%; text-align: left; }
+
+button.danger {
+  color: var(--bad);
+  border-color: #e4c4c4;
+  margin-top: 8px;
+}
 
 details { color: var(--muted); font-weight: 400; }
 

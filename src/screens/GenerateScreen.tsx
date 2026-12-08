@@ -50,7 +50,7 @@ export function GenerateScreen({ mode }: { mode: ExamMode }) {
   if (!profile || !bank) {
     return (
       <section className="card stack">
-        <p>Elige primero una persona y un banco.</p>
+        <p>Entra con tu nombre para crear una tanda.</p>
         <button type="button" onClick={() => go({ name: "home" })}>
           Volver
         </button>
@@ -113,10 +113,7 @@ export function GenerateScreen({ mode }: { mode: ExamMode }) {
         create();
       }}
     >
-      <button className="back" type="button" onClick={() => go({ name: "home" })}>
-        Inicio
-      </button>
-      <h1>{mode === "mistakes" ? "Examen de fallos" : "Nuevo examen"}</h1>
+      <h1>{mode === "mistakes" ? "Examen de fallos" : "Nueva tanda"}</h1>
       <p className="muted">
         {mode === "mistakes"
           ? `${pool.length === 1 ? "1 pregunta fallada" : `${pool.length} preguntas falladas`} en ${bank.title}. Una sale de la lista si la aciertas después.`
