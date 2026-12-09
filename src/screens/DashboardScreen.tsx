@@ -5,6 +5,8 @@ import { useApp } from "../context";
 import { downloadJson } from "../download";
 import { formatPercent, formatScore, formatWhen } from "../format";
 import { activeProfile, mapActiveProfile, parseBankProgress } from "../storage";
+import { AttemptTimes, TimeStatCards } from "../TimeStats";
+import { durations, sameAttempts } from "../timing";
 import type { Exam } from "../types";
 
 export function DashboardScreen() {
@@ -68,6 +70,7 @@ export function DashboardScreen() {
           <p className="stat">{questions ? formatPercent((correct / questions) * 100) : "—"}</p>
           <p className="muted">Aciertos</p>
         </article>
+        <TimeStatCards exams={person.exams} bankId={bank.id} />
       </section>
       <div className="row">
         <button
@@ -122,6 +125,7 @@ export function DashboardScreen() {
                   <p className="muted">
                     {attemptText(person.exams, exam)} · {formatScore(exam.result!.score)} de {formatScore(exam.result!.maxScore)}
                   </p>
+                  <AttemptTimes current={exam.elapsedMs} samples={durations(sameAttempts(person.exams, exam))} />
                   <p className="muted">
                     {formatWhen(exam.submittedAt!)} · {exam.mode === "mistakes" ? "Con fallos" : "Aleatorio"} ·{" "}
                     {exam.result!.correct}{" "}

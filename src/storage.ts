@@ -1,5 +1,6 @@
 import { parseBank } from "./banks";
 import { withCodes } from "./codes";
+import { addElapsed } from "./timing";
 import type { Exam, ExamMode, OptionId, Profile, Scoring, Setup, Store } from "./types";
 import { LETTERS } from "./types";
 
@@ -20,6 +21,26 @@ function isRecord(value: unknown): value is Record<string, unknown> {
 
 function isOptionId(value: unknown): value is OptionId {
   return typeof value === "string" && LETTERS.includes(value as OptionId);
+}
+
+function parseMillis(value: unknown): number | undefined {
+  if (typeof value !== "number" || !Number.isFinite(value) || value < 0) return undefined;
+  return value;
+}
+
+function parseTiming(value: Record<string, unknown>, questionIds: string[]): Pick<Exam, "elapsedMs" | "questionMs"> {
+  const elapsedMs = parseMillis(value.elapsedMs);
+  const questionMs: Record<string, number> = {};
+  if (isRecord(value.questionMs)) {
+    for (const questionId of questionIds) {
+      const ms = parseMillis(value.questionMs[questionId]);
+      if (ms !== undefined) questionMs[questionId] = ms;
+    }
+  }
+  return {
+    ...(elapsedMs !== undefined ? { elapsedMs } : {}),
+    ...(Object.keys(questionMs).length > 0 ? { questionMs } : {}),
+  };
 }
 
 function parseScoring(value: unknown): Scoring {
@@ -84,17 +105,19 @@ function parseExam(value: unknown): Exam {
     answers[questionId] = answer;
   }
 
+  const questionIds = value.questionIds as string[];
   const exam: Exam = {
     id: value.id,
     code: typeof value.code === "string" ? value.code.trim() : "",
     bankId: value.bankId,
     createdAt: value.createdAt,
-    questionIds: value.questionIds as string[],
+    questionIds,
     optionOrder,
     scoring: parseScoring(value.scoring),
     mode: value.mode as ExamMode,
     status: value.status,
     answers,
+    ...parseTiming(value, questionIds),
   };
 
   if (value.status === "done") {
@@ -189,6 +212,18 @@ export function loadStore(): Store {
 
 export function saveStore(store: Store): void {
   localStorage.setItem(KEY, JSON.stringify(store));
+}
+
+export function commitExamTime(examId: string, questionId: string, deltaMs: number): void {
+  if (deltaMs <= 0) return;
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (!raw) return;
+    const store = withCodes(parseStore(JSON.parse(raw) as unknown));
+    saveStore(mapExam(store, examId, (exam) => addElapsed(exam, questionId, deltaMs)));
+  } catch {
+    return;
+  }
 }
 
 export function activeProfile(store: Store): Profile | null {

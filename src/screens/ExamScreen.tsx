@@ -1,10 +1,12 @@
 import { useState } from "react";
 import { findBank } from "../banks";
 import { useApp } from "../context";
+import { formatDuration } from "../format";
 import { ExamBadge } from "../icons";
 import { grade } from "../scoring";
 import { activeProfile, mapExam } from "../storage";
 import type { OptionId, Question } from "../types";
+import { useExamClock } from "../useExamClock";
 
 function orderFor(order: OptionId[] | undefined, question: Question): OptionId[] {
   if (order && order.length === question.options.length && new Set(order).size === order.length) return order;
@@ -17,6 +19,8 @@ export function ExamScreen({ examId }: { examId: string }) {
   const exam = profile?.exams.find((item) => item.id === examId) ?? null;
   const bank = exam ? findBank(store, exam.bankId) : null;
   const [index, setIndex] = useState(0);
+  const clockQuestionId = exam?.status === "pending" ? (exam.questionIds[index] ?? "") : "";
+  const flushClock = useExamClock(examId, clockQuestionId, clockQuestionId !== "");
 
   if (!exam || !bank) {
     return (
@@ -74,6 +78,7 @@ export function ExamScreen({ examId }: { examId: string }) {
       const label = blanks === 1 ? "Hay 1 pregunta sin responder." : `Hay ${blanks} preguntas sin responder.`;
       if (!window.confirm(`${label} ¿Entregar igualmente?`)) return;
     }
+    flushClock();
     const result = grade(bank!.questions, exam!.questionIds, exam!.answers, exam!.scoring);
     update((current) =>
       mapExam(current, examId, (item) => ({
@@ -95,9 +100,12 @@ export function ExamScreen({ examId }: { examId: string }) {
         <ExamBadge status="pending" />
         <span>{exam.code}</span>
       </h1>
-      <p className="muted">
-        Pregunta {index + 1} de {questions.length} · {answered} respondidas
-      </p>
+      <div className="exam-toolbar">
+        <p className="muted">
+          Pregunta {index + 1} de {questions.length} · {answered} respondidas
+        </p>
+        <p className="timer">{formatDuration(exam.elapsedMs ?? 0)}</p>
+      </div>
       <div className="pills" aria-label="Preguntas del examen">
         {exam.questionIds.map((id, pillIndex) => (
           <button

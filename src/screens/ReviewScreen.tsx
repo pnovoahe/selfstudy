@@ -4,6 +4,8 @@ import { useApp } from "../context";
 import { formatScore } from "../format";
 import { ExamBadge } from "../icons";
 import { activeProfile, mapActiveProfile } from "../storage";
+import { AttemptTimes, QuestionTiming, TimeStatCards } from "../TimeStats";
+import { durations, questionDurations, sameAttempts } from "../timing";
 import type { OptionId, Question } from "../types";
 
 function orderFor(order: OptionId[] | undefined, question: Question): OptionId[] {
@@ -41,10 +43,14 @@ export function ReviewScreen({ examId }: { examId: string }) {
           {formatScore(result.score)} de {formatScore(result.maxScore)}
         </p>
         <p className="muted">{attemptText(profile.exams, exam)}</p>
+        <AttemptTimes current={exam.elapsedMs} samples={durations(sameAttempts(profile.exams, exam))} />
         <p>
           {result.correct} {result.correct === 1 ? "acierto" : "aciertos"} · {result.wrong}{" "}
           {result.wrong === 1 ? "fallo" : "fallos"} · {result.blank} en blanco
         </p>
+      </section>
+      <section className="stats">
+        <TimeStatCards exams={profile.exams} bankId={exam.bankId} />
       </section>
       {exam.questionIds.map((questionId, index) => {
         const question = bank.questions.find((item) => item.id === questionId);
@@ -53,9 +59,12 @@ export function ReviewScreen({ examId }: { examId: string }) {
         const picked = exam.answers[question.id] ?? null;
         return (
           <article key={questionId} className="card stack">
-            <h2>
-              {index + 1}. {question.text}
-            </h2>
+            <div className="question-head">
+              <h2>
+                {index + 1}. {question.text}
+              </h2>
+              <QuestionTiming samples={questionDurations(sameAttempts(profile.exams, exam), questionId)} />
+            </div>
             {order.map((optionId, optionIndex) => {
               const choice = question.options.find((option) => option.id === optionId)!;
               const isCorrect = question.correct === optionId;

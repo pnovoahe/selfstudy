@@ -3,7 +3,7 @@ import { builtinBank, findBank } from "../banks";
 import { attemptText } from "../codes";
 import { ExamBadge, ScreenTitle } from "../icons";
 import { useApp } from "../context";
-import { formatScore, formatScoring, formatWhen } from "../format";
+import { formatDuration, formatScore, formatScoring, formatWhen } from "../format";
 import { HINT_VERSION, activeProfile } from "../storage";
 
 export function HomeScreen() {
@@ -107,6 +107,7 @@ export function HomeScreen() {
                     </p>
                     <p className="muted">
                       {answered} respondidas · {formatWhen(exam.createdAt)}
+                      {exam.elapsedMs ? ` · ${formatDuration(exam.elapsedMs)} en pausa` : ""}
                       {attempts ? ` · ${attempts}` : ""}
                     </p>
                   </div>

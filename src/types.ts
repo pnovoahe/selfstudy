@@ -48,6 +48,8 @@ export type Exam = {
   mode: ExamMode;
   status: "pending" | "done";
   answers: Record<string, OptionId | null>;
+  elapsedMs?: number;
+  questionMs?: Record<string, number>;
   submittedAt?: string;
   result?: ExamResult;
 };
