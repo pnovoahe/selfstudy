@@ -124,7 +124,7 @@
       "id": "ugr-nevc-005"
     },
     {
-      "text": "¿Qué debe hacer el profesorado responsable de la docencia cuando un estudiante con discapacidad hace constar sus imposibilidades con antelación suficiente?",
+      "text": "¿Qué debe hacer el profesorado responsable de la docencia cuando un estudiante con discapacidad indica sus imposibilidades con antelación suficiente?",
       "options": [
         {
           "id": "A",
@@ -148,7 +148,7 @@
       "id": "ugr-nevc-006"
     },
     {
-      "text": "Según el texto, ¿qué tipo de evaluación es preferentemente continua?",
+      "text": "¿Cuál es el tipo de evaluación que se realiza preferentemente de forma continua?",
       "options": [
         {
           "id": "A",
@@ -172,7 +172,7 @@
       "id": "ugr-nevc-007"
     },
     {
-      "text": "¿Cuándo podrán modificarse los sistemas y criterios de evaluación de una asignatura?",
+      "text": "¿Cuándo se podrán modificar los sistemas y criterios de evaluación de una asignatura?",
       "options": [
         {
           "id": "A",
@@ -196,7 +196,7 @@
       "id": "ugr-nevc-008"
     },
     {
-      "text": "Según el texto, cuál es el máximo porcentaje que puede suponer una prueba o actividad individual en la calificación final de la asignatura?",
+      "text": "¿Cuál es el máximo porcentaje que puede suponer una prueba o actividad individual en la calificación final de la asignatura?",
       "options": [
         {
           "id": "A",
@@ -220,7 +220,7 @@
       "id": "ugr-nevc-009"
     },
     {
-      "text": "De acuerdo con el texto, ¿qué debe informarse cuando se propone un trabajo bibliográfico como elemento de evaluación?",
+      "text": "¿Qué se debe informar cuando se propone un trabajo bibliográfico como elemento de evaluación?",
       "options": [
         {
           "id": "A",
@@ -244,7 +244,7 @@
       "id": "ugr-nevc-010"
     },
     {
-      "text": "¿Cuándo debe realizarse la solicitud de la evaluación única final en las asignaturas de grado con docencia compartida por varios Departamentos?",
+      "text": "¿Cuándo debe realizarse la solicitud de la evaluación única final en las asignaturas de grado con docencia compartida por varios departamentos?",
       "options": [
         {
           "id": "A",
@@ -292,7 +292,7 @@
       "id": "ugr-nevc-012"
     },
     {
-      "text": "Según el texto, en qué caso podrá un estudiante solicitar evaluación por incidencias debido a un fallecimiento familiar?",
+      "text": "¿En qué caso podrá un estudiante solicitar evaluación por incidencias debido a un fallecimiento familiar?",
       "options": [
         {
           "id": "A",
@@ -316,23 +316,23 @@
       "id": "ugr-nevc-013"
     },
     {
-      "text": "Según el texto, si no se llega a un acuerdo entre el estudiante y el profesorado responsable sobre la nueva fecha de la prueba, quién establecerá la nueva fecha?",
+      "text": "¿Quién establecerá la nueva fecha si no se llega a un acuerdo entre el estudiante y el profesorado responsable sobre la nueva fecha de la prueba?",
       "options": [
         {
           "id": "A",
-          "text": "El Coordinador del Departamento o el Director del Máster."
+          "text": "El Coordinador del Departamento o el Director del Máster"
         },
         {
           "id": "B",
-          "text": "El Director del Departamento o el Coordinador del Máster."
+          "text": "El Director del Departamento o el Coordinador del Máster"
         },
         {
           "id": "C",
-          "text": "El Decano o el Vicerrector Académico."
+          "text": "El Decano o el Vicerrector Académico"
         },
         {
           "id": "D",
-          "text": "El Secretario General o el Vicerrector de Relaciones Internacionales."
+          "text": "El Secretario General o el Vicerrector de Relaciones Internacionales"
         }
       ],
       "correct": "B",
@@ -340,19 +340,19 @@
       "id": "ugr-nevc-014"
     },
     {
-      "text": "¿Quién actuará como Presidente del Tribunal en el caso de que el Director del Departamento no sea del mismo ámbito de conocimiento que la asignatura?",
+      "text": "¿Quién actuará como presidente del tribunal si el director del departamento no es del mismo ámbito de conocimiento que la asignatura?",
       "options": [
         {
           "id": "A",
-          "text": "El Director del Departamento"
+          "text": "El director del departamento"
         },
         {
           "id": "B",
-          "text": "El Coordinador del Área"
+          "text": "El coordinador del área"
         },
         {
           "id": "C",
-          "text": "El profesor más antiguo del Departamento"
+          "text": "El profesor más antiguo del departamento"
         },
         {
           "id": "D",
@@ -364,7 +364,7 @@
       "id": "ugr-nevc-015"
     },
     {
-      "text": "Según la normativa, ¿quál es el mínimo de antelación con la que un estudiante debe presentar la solicitud de evaluación extraordinaria al Director del Departamento o al Coordinador del Área?",
+      "text": "¿Cuál es el mínimo de antelación con la que un estudiante debe presentar la solicitud de evaluación extraordinaria al Director del Departamento o al Coordinador del Área?",
       "options": [
         {
           "id": "A",
@@ -388,7 +388,7 @@
       "id": "ugr-nevc-016"
     },
     {
-      "text": "Según el texto, qué debe garantizar la Universidad al adaptar los sistemas de evaluación para estudiantes con discapacidad o necesidades especiales de apoyo educativo?",
+      "text": "¿Qué debe garantizar la Universidad al adaptar los sistemas de evaluación para estudiantes con discapacidad o necesidades especiales de apoyo educativo?",
       "options": [
         {
           "id": "A",
@@ -412,23 +412,23 @@
       "id": "ugr-nevc-017"
     },
     {
-      "text": "Según el texto, quién o qué unidad debe solicitar apoyo cuando se trate de adaptaciones metodológicas especiales para estudiantes con discapacidad o necesidades especiales de apoyo educativo?",
+      "text": "¿Quién o qué unidad debe solicitar apoyo cuando se trate de adaptaciones metodológicas especiales para estudiantes con discapacidad o necesidades especiales de apoyo educativo?",
       "options": [
         {
           "id": "A",
-          "text": "El Departamento o Centro correspondiente."
+          "text": "El Departamento o Centro correspondiente"
         },
         {
           "id": "B",
-          "text": "El profesor que imparte la asignatura."
+          "text": "El profesor que imparte la asignatura"
         },
         {
           "id": "C",
-          "text": "El estudiante con discapacidad o necesidades especiales."
+          "text": "El estudiante con discapacidad o necesidades especiales"
         },
         {
           "id": "D",
-          "text": "La Unidad de Inclusión de la Universidad."
+          "text": "La Unidad de Inclusión de la Universidad"
         }
       ],
       "correct": "B",
@@ -436,7 +436,7 @@
       "id": "ugr-nevc-018"
     },
     {
-      "text": "Según el texto, ¿cuál es el máximo tiempo permitido para la realización de las pruebas de evaluación?",
+      "text": "¿Cuál es el máximo tiempo permitido para la realización de las pruebas de evaluación?",
       "options": [
         {
           "id": "A",
@@ -484,23 +484,23 @@
       "id": "ugr-nevc-020"
     },
     {
-      "text": "¿Quién o quiénes forman parte del equipo de vigilancia durante las pruebas de evaluación según el artículo 13 de la normativa de evaluación de la UGR?",
+      "text": "¿Quiénes forman parte del equipo de vigilancia durante las pruebas de evaluación según el artículo 13 de la normativa de evaluación de la UGR?",
       "options": [
         {
           "id": "A",
-          "text": "Sólo el profesorado responsable de la impartición de la docencia de la asignatura."
+          "text": "Sólo el profesorado responsable de la impartición de la docencia de la asignatura"
         },
         {
           "id": "B",
-          "text": "El profesorado responsable de la impartición de la docencia de la asignatura y los estudiantes."
+          "text": "El profesorado responsable de la impartición de la docencia de la asignatura y los estudiantes"
         },
         {
           "id": "C",
-          "text": "El profesorado responsable de la impartición de la docencia de la asignatura y los Departamentos."
+          "text": "El profesorado responsable de la impartición de la docencia de la asignatura y los Departamentos"
         },
         {
           "id": "D",
-          "text": "El profesorado responsable de la impartición de la docencia de la asignatura y la Comisión Académica del Máster."
+          "text": "El profesorado responsable de la impartición de la docencia de la asignatura y la Comisión Académica del Máster"
         }
       ],
       "correct": "C",
@@ -508,7 +508,7 @@
       "id": "ugr-nevc-021"
     },
     {
-      "text": "¿Qué sucede si durante la realización de una prueba de evaluación se produce una causa de fuerza mayor que impide su normal realización?",
+      "text": "¿Qué ocurre si durante la realización de una prueba de evaluación se produce una causa de fuerza mayor que impide su normal realización?",
       "options": [
         {
           "id": "A",
@@ -700,7 +700,7 @@
       "id": "ugr-nevc-029"
     },
     {
-      "text": "¿Cuántas asignaturas como máximo pueden faltar para finalizar sus estudios los estudiantes de Másteres según la normativa de convocatoria especial?",
+      "text": "¿Cuántas asignaturas como máximo pueden faltar para finalizar sus estudios los estudiantes de másteres según la normativa de convocatoria especial?",
       "options": [
         {
           "id": "A",
@@ -724,7 +724,7 @@
       "id": "ugr-nevc-030"
     },
     {
-      "text": "Según el texto, cuál es la calificación mínima para obtener la mención de Matrícula de Honor?",
+      "text": "¿Cuál es la calificación mínima para obtener la mención de Matrícula de Honor?",
       "options": [
         {
           "id": "A",
@@ -748,7 +748,7 @@
       "id": "ugr-nevc-031"
     },
     {
-      "text": "Cuál es el máximo porcentaje de estudiantes que podrán obtener la mención de Matrícula de Honor en una asignatura?",
+      "text": "¿Cuál es el máximo porcentaje de estudiantes que podrán obtener la mención de Matrícula de Honor en una asignatura?",
       "options": [
         {
           "id": "A",
@@ -820,7 +820,7 @@
       "id": "ugr-nevc-034"
     },
     {
-      "text": "¿Cómo deben cumplimentar las calificaciones finales los profesores según el artículo 24 de la normativa de evaluación de la UGR?",
+      "text": "¿Cómo deben cumplimentar los profesores las calificaciones finales según el artículo 24 de la normativa de evaluación de la UGR?",
       "options": [
         {
           "id": "A",
@@ -868,7 +868,7 @@
       "id": "ugr-nevc-036"
     },
     {
-      "text": "¿Cuál es el mínimo plazo que el profesorado debe dejar desde la publicación de las calificaciones hasta la fijación del horario para la revisión?",
+      "text": "¿Cuál es el mínimo plazo que debe dejar el profesorado desde la publicación de las calificaciones hasta la fijación del horario para la revisión?",
       "options": [
         {
           "id": "A",
@@ -964,7 +964,7 @@
       "id": "ugr-nevc-040"
     },
     {
-      "text": "¿En qué plazo puede interponer recurso el estudiante ante el Rector tras la notificación de la resolución del tribunal?",
+      "text": "¿En qué plazo puede el estudiante interponer recurso ante el Rector tras la notificación de la resolución del tribunal?",
       "options": [
         {
           "id": "A",
@@ -1012,7 +1012,7 @@
       "id": "ugr-nevc-042"
     },
     {
-      "text": "¿Qué porcentaje mínimo del plan de estudios de la titulación debe haber cursado el estudiante en la Universidad de Granada para poder solicitar la compensación curricular?",
+      "text": "¿Qué porcentaje mínimo del plan de estudios de la titulación debe haber cursado el estudiante en la Universidad de Granada para solicitar la compensación curricular?",
       "options": [
         {
           "id": "A",
@@ -1036,7 +1036,7 @@
       "id": "ugr-nevc-043"
     },
     {
-      "text": "¿Quién actúa como Presidente del Tribunal de Compensación?",
+      "text": "¿Quién actúa como presidente del Tribunal de Compensación?",
       "options": [
         {
           "id": "A",
@@ -1060,7 +1060,7 @@
       "id": "ugr-nevc-044"
     },
     {
-      "text": "¿Cuándo será convocado el Tribunal de Compensación?",
+      "text": "¿Cuándo se convoca el Tribunal de Compensación?",
       "options": [
         {
           "id": "A",
@@ -1084,7 +1084,7 @@
       "id": "ugr-nevc-045"
     },
     {
-      "text": "¿Qué tipo de votación se realiza en caso de no haber acuerdo unánime en el Tribunal de Compensación?",
+      "text": "¿Qué tipo de votación se realiza en caso de no alcanzar un acuerdo unánime en el Tribunal de Compensación?",
       "options": [
         {
           "id": "A",
@@ -1108,7 +1108,7 @@
       "id": "ugr-nevc-046"
     },
     {
-      "text": "¿Qué ocurre con las asignaturas compensadas en relación a otras titulaciones?",
+      "text": "¿Cómo se relacionan las asignaturas compensadas con otras titulaciones?",
       "options": [
         {
           "id": "A",
@@ -1156,7 +1156,7 @@
       "id": "ugr-nevc-048"
     },
     {
-      "text": "¿Qué deberán hacer las solicitudes de compensación admitidas a trámite de acuerdo con el texto?",
+      "text": "¿Qué deberán hacer las solicitudes de compensación admitidas a trámite según el texto?",
       "options": [
         {
           "id": "A",
@@ -1180,7 +1180,7 @@
       "id": "ugr-nevc-049"
     },
     {
-      "text": "¿Quiénes serán de aplicación la Normativa de la Planificación Docente y Organización de Exámenes de la Universidad de Granada hasta la extinción de los títulos mencionados?",
+      "text": "¿A quiénes será de aplicación la Normativa de la Planificación Docente y Organización de Exámenes de la Universidad de Granada hasta la extinción de los títulos mencionados?",
       "options": [
         {
           "id": "A",

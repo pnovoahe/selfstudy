@@ -4,7 +4,7 @@
   "source": "TEMA 8.pdf",
   "questions": [
     {
-      "text": "¿Cuál es la función atribuida al Consejo de Gobierno según el texto?",
+      "text": "¿Cuáles son las funciones atribuidas al Consejo de Gobierno según el texto?",
       "options": [
         {
           "id": "A",
@@ -76,7 +76,7 @@
       "id": "ugr-perm-003"
     },
     {
-      "text": "¿Cuántos títulos de grado distintos puede matricularse un estudiante de la Universidad de Granada como máximo sin haber obtenido el título en ninguno de ellos?",
+      "text": "¿Cuántos títulos de grado distintos puede matricular un estudiante de la Universidad de Granada como máximo sin haber obtenido el título en ninguno de ellos?",
       "options": [
         {
           "id": "A",
@@ -124,7 +124,7 @@
       "id": "ugr-perm-005"
     },
     {
-      "text": "¿Qué sucede con un estudiante que no supera una asignatura en la sexta convocatoria?",
+      "text": "¿Qué ocurre con un estudiante que no supera una asignatura en la sexta convocatoria?",
       "options": [
         {
           "id": "A",
@@ -196,7 +196,7 @@
       "id": "ugr-perm-008"
     },
     {
-      "text": "¿Cuántos cursos académicos consecutivos sin matrícula se necesitan para que se considere el abandono de estudios según el artículo 5 del Reglamento de permanencia de la UGR?",
+      "text": "¿Cuántos cursos académicos consecutivos sin matrícula se necesitan para considerar el abandono de estudios según el artículo 5 del Reglamento de permanencia de la UGR?",
       "options": [
         {
           "id": "A",
@@ -220,7 +220,7 @@
       "id": "ugr-perm-009"
     },
     {
-      "text": "¿Cuántos años se le restan al estudiante que se cambia de titulación por cada 60 ECTS reconocidos?",
+      "text": "¿Cuántos años se le restan al estudiante que cambia de titulación por cada 60 ECTS reconocidos?",
       "options": [
         {
           "id": "A",
@@ -244,7 +244,7 @@
       "id": "ugr-perm-010"
     },
     {
-      "text": "¿Quién o qué entidad proporciona el informe necesario para la valoración de casos concretos de estudiantado con necesidades específicas de apoyo educativo o víctimas de violencia de género?",
+      "text": "¿Qué entidad proporciona el informe necesario para la valoración de casos concretos de estudiantado con necesidades específicas de apoyo educativo o víctimas de violencia de género?",
       "options": [
         {
           "id": "A",
@@ -268,7 +268,7 @@
       "id": "ugr-perm-011"
     },
     {
-      "text": "¿Cuántos cursos académicos deben transcurrir desde la resolución del decano/a o director/a del centro antes de que el estudiantado pueda solicitar al rector o rectora una matrícula en la misma titulación por una sola vez?",
+      "text": "¿Cuántos cursos académicos deben transcurrir desde la resolución del decano o directora del centro antes de que el estudiantado pueda solicitar al rector o rectora una matrícula en la misma titulación por una sola vez?",
       "options": [
         {
           "id": "A",
@@ -292,7 +292,7 @@
       "id": "ugr-perm-012"
     },
     {
-      "text": "¿Cuántos ECTS como máximo deben restar para finalizar el grado para que el estudiantado pueda solicitar a la Comisión de Permanencia la excepción por incumplimiento de los plazos de permanencia?",
+      "text": "¿Cuántos ECTS como máximo debe restar para finalizar el grado para que el estudiantado pueda solicitar a la Comisión de Permanencia la excepción por incumplimiento de los plazos de permanencia?",
       "options": [
         {
           "id": "A",

@@ -28,7 +28,7 @@
       "id": "ugr-rd1002-001"
     },
     {
-      "text": "¿A quiénes se aplica el Real Decreto 1002/2010 para la expedición de títulos universitarios oficiales?",
+      "text": "¿A qué universidades se aplica el Real Decreto 1002/2010 para la expedición de títulos universitarios oficiales?",
       "options": [
         {
           "id": "A",
@@ -124,7 +124,7 @@
       "id": "ugr-rd1002-005"
     },
     {
-      "text": "¿Quiénes expedirán conjuntamente los títulos conjuntos de Grado según el artículo 6 del Real Decreto 1002/2010?",
+      "text": "¿Quiénes expedirán conjuntamente los títulos de Grado según el artículo 6 del Real Decreto 1002/2010?",
       "options": [
         {
           "id": "A",
@@ -196,7 +196,7 @@
       "id": "ugr-rd1002-008"
     },
     {
-      "text": "Según el texto, ¿qué documento regula la expedición de títulos conjuntos de Máster Universitario entre universidades españolas?",
+      "text": "¿Qué documento regula la expedición de títulos conjuntos de Máster Universitario entre universidades españolas?",
       "options": [
         {
           "id": "A",
@@ -220,7 +220,7 @@
       "id": "ugr-rd1002-009"
     },
     {
-      "text": "¿Cuál es la denominación de los títulos conjuntos de Máster Universitario según el texto?",
+      "text": "¿Cuál es la denominación de los títulos conjuntos de Máster Universitario?",
       "options": [
         {
           "id": "A",
@@ -268,7 +268,7 @@
       "id": "ugr-rd1002-011"
     },
     {
-      "text": "¿Cuándo se expedirá el título de Máster Universitario por la universidad extranjera según el artículo 10 del Real Decreto 1002/2010?",
+      "text": "¿Cuándo expedirá la universidad extranjera el título de Máster Universitario según el artículo 10 del Real Decreto 1002/2010?",
       "options": [
         {
           "id": "A",
@@ -292,7 +292,7 @@
       "id": "ugr-rd1002-012"
     },
     {
-      "text": "Según el texto, qué se incluirá en el anverso del título de Doctor si la tesis doctoral se realiza en un sistema de cotutela con una universidad extranjera y una universidad española?",
+      "text": "¿Qué se incluirá en el anverso del título de Doctor si la tesis doctoral se realiza en un sistema de cotutela con una universidad extranjera y una universidad española?",
       "options": [
         {
           "id": "A",
@@ -316,23 +316,23 @@
       "id": "ugr-rd1002-013"
     },
     {
-      "text": "Según el texto, qué condición debe cumplir la denominación de los títulos oficiales de Doctor para que se expidan?",
+      "text": "¿Cuál es la condición que debe cumplir la denominación de los títulos oficiales de Doctor para que se expidan?",
       "options": [
         {
           "id": "A",
-          "text": "Debe figurar en el Registro de Universidades, Centros y Títulos"
+          "text": "Figurar en el Registro de Universidades, Centros y Títulos"
         },
         {
           "id": "B",
-          "text": "Debe incluir la mención “Doctorado internacional”"
+          "text": "Incluir la mención “Doctorado internacional”"
         },
         {
           "id": "C",
-          "text": "Debe ser expedido por el Ministerio de Educación"
+          "text": "Ser expedido por el Ministerio de Educación"
         },
         {
           "id": "D",
-          "text": "Debe ser aprobado por el Consejo de Ministros"
+          "text": "Ser aprobado por el Consejo de Ministros"
         }
       ],
       "correct": "A",
@@ -340,7 +340,7 @@
       "id": "ugr-rd1002-014"
     },
     {
-      "text": "Según el texto, ¿qué documento establece la denominación del título de Doctor en un programa conjunto de doctorado entre universidades?",
+      "text": "¿Qué documento establece la denominación del título de Doctor en un programa conjunto de doctorado entre universidades?",
       "options": [
         {
           "id": "A",
@@ -364,7 +364,7 @@
       "id": "ugr-rd1002-015"
     },
     {
-      "text": "¿Qué tipo de documento se expide cuando se obtiene un título de Doctor en un programa conjunto de doctorado entre universidades?",
+      "text": "¿Qué documento se expide cuando se obtiene un título de Doctor en un programa conjunto de doctorado entre universidades?",
       "options": [
         {
           "id": "A",
@@ -484,7 +484,7 @@
       "id": "ugr-rd1002-020"
     },
     {
-      "text": "¿Cuál es la entidad encargada de dictar las instrucciones sobre procedimiento informático y de verificación documental para la conexión de las bases de datos universitarias con el Registro Nacional de Titulados Universitarios Oficiales?",
+      "text": "¿Cuál es la entidad encargada de dictar las instrucciones sobre el procedimiento informático y de verificación documental para la conexión de las bases de datos universitarias con el Registro Nacional de Titulados Universitarios Oficiales?",
       "options": [
         {
           "id": "A",
@@ -508,7 +508,7 @@
       "id": "ugr-rd1002-021"
     },
     {
-      "text": "Según el texto proporcionado, ¿cómo se describe el material de la cartulina soporte de los títulos universitarios oficiales?",
+      "text": "¿Cómo se describe el material de la cartulina soporte de los títulos universitarios oficiales?",
       "options": [
         {
           "id": "A",
@@ -532,7 +532,7 @@
       "id": "ugr-rd1002-022"
     },
     {
-      "text": "¿Qué estampación se efectújará en el título antes de su entrega al interesado?",
+      "text": "¿Qué estampación se efectúa en el título antes de su entrega al interesado?",
       "options": [
         {
           "id": "A",
@@ -556,7 +556,7 @@
       "id": "ugr-rd1002-023"
     },
     {
-      "text": "¿Qué constituyen las tasas que los interesados deben abonar en los casos y por los conceptos que procedan?",
+      "text": "¿Qué ingresos constituyen las tasas que los interesados deben abonar en los casos y por los conceptos que procedan?",
       "options": [
         {
           "id": "A",
@@ -580,7 +580,7 @@
       "id": "ugr-rd1002-024"
     },
     {
-      "text": "¿Cuál es el requisito imprescindible para la expedición de duplicado de un título universitario oficial según el artículo 20 del Real Decreto 1002/2010?",
+      "text": "¿Cuál es el requisito imprescindible para la expedición de un duplicado de título universitario oficial según el artículo 20 del Real Decreto 1002/2010?",
       "options": [
         {
           "id": "A",
@@ -604,7 +604,7 @@
       "id": "ugr-rd1002-025"
     },
     {
-      "text": "Según el texto, los títulos obtenidos en el marco del Programa de Universidades Europeas de la Comisión Europea pueden ser expedidos por una universidad participante en qué formato?",
+      "text": "¿En qué formato pueden ser expedidos los títulos obtenidos en el marco del Programa de Universidades Europeas de la Comisión Europea por una universidad participante?",
       "options": [
         {
           "id": "A",
@@ -628,7 +628,7 @@
       "id": "ugr-rd1002-026"
     },
     {
-      "text": "Según el texto, qué tipo de firma o sello debe incluirse en los títulos electrónicos expedidos por universidades españolas?",
+      "text": "¿Qué tipo de firma o sello debe incluirse en los títulos electrónicos expedidos por universidades españolas?",
       "options": [
         {
           "id": "A",
@@ -652,7 +652,7 @@
       "id": "ugr-rd1002-027"
     },
     {
-      "text": "¿Cuándo deben expedirse los títulos obtenidos tras la superación del programa conjunto internacional Erasmus Mundus por una universidad española participante en el consorcio?",
+      "text": "¿Cuándo deben expedirse los títulos obtenidos tras superar el programa conjunto internacional Erasmus Mundus por una universidad española participante en el consorcio?",
       "options": [
         {
           "id": "A",
@@ -676,7 +676,7 @@
       "id": "ugr-rd1002-028"
     },
     {
-      "text": "¿Cuál es la fecha de efectos plenos del título de especialista según el texto?",
+      "text": "¿Cuál es la fecha de efectos plenos del título de especialista?",
       "options": [
         {
           "id": "A",
@@ -700,7 +700,7 @@
       "id": "ugr-rd1002-029"
     },
     {
-      "text": "Según el texto, ¿qué entidad tiene la competencia exclusiva para regular las condiciones de obtención, expedición y homologación de títulos académicos y profesionales?",
+      "text": "¿Qué entidad tiene la competencia exclusiva para regular las condiciones de obtención, expedición y homologación de títulos académicos y profesionales?",
       "options": [
         {
           "id": "A",
@@ -772,7 +772,7 @@
       "id": "ugr-rd1002-032"
     },
     {
-      "text": "¿Cuándo se aplicará la regulación contenida en los artículos 5.3 y 8.3 del Real Decreto 1002/2010?",
+      "text": "¿A partir de qué curso académico se aplicará la regulación contenida en los artículos 5.3 y 8.3 del Real Decreto 1002/2010?",
       "options": [
         {
           "id": "A",

@@ -28,23 +28,23 @@
       "id": "ugr-rd99-001"
     },
     {
-      "text": "¿Qué define como programa de doctorado según el artículo 2 del Real Decreto 99/2011?",
+      "text": "¿Qué define como programa de doctorado el artículo 2 del Real Decreto 99/2011?",
       "options": [
         {
           "id": "A",
-          "text": "Un conjunto de actividades conducentes a la obtención del título de Doctora o Doctor."
+          "text": "Un conjunto de actividades conducentes a la obtención del título de Doctora o Doctor"
         },
         {
           "id": "B",
-          "text": "Un conjunto de actividades conducentes a la obtención del título de Licenciado."
+          "text": "Un conjunto de actividades conducentes a la obtención del título de Licenciado"
         },
         {
           "id": "C",
-          "text": "Un conjunto de actividades conducentes a la obtención del título de Maestría."
+          "text": "Un conjunto de actividades conducentes a la obtención del título de Maestría"
         },
         {
           "id": "D",
-          "text": "Un conjunto de actividades conducentes a la obtención del título de Ingeniero."
+          "text": "Un conjunto de actividades conducentes a la obtención del título de Ingeniero"
         }
       ],
       "correct": "A",
@@ -52,23 +52,23 @@
       "id": "ugr-rd99-002"
     },
     {
-      "text": "¿Quién es responsable de la conducción del conjunto de las tareas de investigación del doctorando según el artículo 2 del Real Decreto 99/2011?",
+      "text": "¿Quién es responsable de conducir las tareas de investigación del doctorando según el artículo 2 del Real Decreto 99/2011?",
       "options": [
         {
           "id": "A",
-          "text": "El Director de tesis."
+          "text": "El Director de tesis"
         },
         {
           "id": "B",
-          "text": "El tutor."
+          "text": "El tutor"
         },
         {
           "id": "C",
-          "text": "La Comisión Académica."
+          "text": "La Comisión Académica"
         },
         {
           "id": "D",
-          "text": "El Decano de la Facultad."
+          "text": "El Decano de la Facultad"
         }
       ],
       "correct": "A",
@@ -76,7 +76,7 @@
       "id": "ugr-rd99-003"
     },
     {
-      "text": "Según el texto, cuál es la duración máxima de los estudios de doctorado a tiempo completo?",
+      "text": "¿Cuál es la duración máxima de los estudios de doctorado a tiempo completo?",
       "options": [
         {
           "id": "A",
@@ -100,7 +100,7 @@
       "id": "ugr-rd99-004"
     },
     {
-      "text": "Cuál es la duración máxima de los estudios de doctorado a tiempo parcial para una persona con un grado de discapacidad igual o superior al 33 por ciento?",
+      "text": "¿Cuál es la duración máxima de los estudios de doctorado a tiempo parcial para una persona con un grado de discapacidad igual o superior al 33 por ciento?",
       "options": [
         {
           "id": "A",
@@ -148,7 +148,7 @@
       "id": "ugr-rd99-006"
     },
     {
-      "text": "Según el texto, qué habilidad es esencial para el doctorando al enfrentarse a problemas complejos sin información especifica?",
+      "text": "¿Cuál es la habilidad esencial para el doctorando al enfrentarse a problemas complejos sin información específica?",
       "options": [
         {
           "id": "A",
@@ -172,7 +172,7 @@
       "id": "ugr-rd99-007"
     },
     {
-      "text": "Según el texto, cuál es una de las competencias que debe adquirir el doctorando para contribuir a la Ciencia Abierta y la Ciencia Ciudadana?",
+      "text": "¿Cuál es una de las competencias que debe adquirir el doctorando para contribuir a la Ciencia Abierta y la Ciencia Ciudadana?",
       "options": [
         {
           "id": "A",
@@ -292,23 +292,23 @@
       "id": "ugr-rd99-012"
     },
     {
-      "text": "¿Quién o quiénes designarán al coordinador de un programa de doctorado cuando se trate de programas conjuntos?",
+      "text": "¿Quién o quiénes designará al coordinador de un programa de doctorado cuando se trate de programas conjuntos?",
       "options": [
         {
           "id": "A",
-          "text": "El rector de la universidad."
+          "text": "El rector de la universidad"
         },
         {
           "id": "B",
-          "text": "El rector de la universidad o acuerdo entre rectores."
+          "text": "El rector de la universidad o acuerdo entre rectores"
         },
         {
           "id": "C",
-          "text": "La dirección de la Escuela de Doctorado."
+          "text": "La dirección de la Escuela de Doctorado"
         },
         {
           "id": "D",
-          "text": "La Comisión Académica del programa de doctorado."
+          "text": "La Comisión Académica del programa de doctorado"
         }
       ],
       "correct": "B",
@@ -316,23 +316,23 @@
       "id": "ugr-rd99-013"
     },
     {
-      "text": "¿Qué tipo de colaboración puede tener un programa de doctorado con otras entidades e instituciones?",
+      "text": "¿Cuál es el tipo de colaboración que puede establecer un programa de doctorado con otras entidades e instituciones?",
       "options": [
         {
           "id": "A",
-          "text": "Colaboración en la formación de tutores de doctorado."
+          "text": "Colaboración en la formación de tutores de doctorado"
         },
         {
           "id": "B",
-          "text": "Colaboración en la realización de proyectos de investigación."
+          "text": "Colaboración en la realización de proyectos de investigación"
         },
         {
           "id": "C",
-          "text": "Colaboración en la organización de eventos académicos."
+          "text": "Colaboración en la organización de eventos académicos"
         },
         {
           "id": "D",
-          "text": "Colaboración en la realización de actividades específicas de formación e investigación."
+          "text": "Colaboración en la realización de actividades específicas de formación e investigación"
         }
       ],
       "correct": "D",
@@ -340,7 +340,7 @@
       "id": "ugr-rd99-014"
     },
     {
-      "text": "Según el texto, ¿qué tipo de entidades pueden colaborar en la creación de una Escuela de Doctorado?",
+      "text": "¿Qué tipo de entidades pueden colaborar en la creación de una Escuela de Doctorado?",
       "options": [
         {
           "id": "A",
@@ -436,7 +436,7 @@
       "id": "ugr-rd99-018"
     },
     {
-      "text": "¿Quién será asignado por la Comisión Académica a cada doctorando para velar por la interacción con la misma?",
+      "text": "¿A quién asigna la Comisión Académica a cada doctorando para velar por la interacción con la misma?",
       "options": [
         {
           "id": "A",
@@ -484,7 +484,7 @@
       "id": "ugr-rd99-020"
     },
     {
-      "text": "Según el texto, cuál es el máximo número de Directoras o Directores que podrán codirigir una tesis doctoral?",
+      "text": "¿Cuál es el máximo número de Directoras o Directores que podrán codirigir una tesis doctoral?",
       "options": [
         {
           "id": "A",
@@ -508,7 +508,7 @@
       "id": "ugr-rd99-021"
     },
     {
-      "text": "Según el texto, cuál es una de las responsabilidades de la Directora o Director de tesis?",
+      "text": "¿Cuál es una de las responsabilidades del Director o Directora de tesis?",
       "options": [
         {
           "id": "A",
@@ -556,7 +556,7 @@
       "id": "ugr-rd99-023"
     },
     {
-      "text": "¿Qué garantiza la universidad respecto a la tesis doctoral finalizada antes de su defensa?",
+      "text": "¿Qué garantiza la universidad respecto a la tesis doctoral antes de su defensa?",
       "options": [
         {
           "id": "A",
@@ -604,7 +604,7 @@
       "id": "ugr-rd99-025"
     },
     {
-      "text": "¿Qué tipo de documento debe presentar la universidad al Ministerio de Universidades una vez aprobada la tesis doctoral?",
+      "text": "¿Qué documento debe presentar la universidad al Ministerio de Universidades una vez aprobada la tesis doctoral?",
       "options": [
         {
           "id": "A",
@@ -652,7 +652,7 @@
       "id": "ugr-rd99-027"
     },
     {
-      "text": "Según el texto, cuántos meses mínimos de estancia fuera de España se requieren para optar a la mención 'Doctorado Internacional'?",
+      "text": "¿Cuántos meses mínimos de estancia fuera de España se requieren para optar a la mención 'Doctorado Internacional'?",
       "options": [
         {
           "id": "A",
@@ -676,7 +676,7 @@
       "id": "ugr-rd99-028"
     },
     {
-      "text": "Según el texto, cuántas instituciones extranjeras deben estar involucradas en la supervisión de la tesis doctoral para que se incluya la mención 'Tesis en régimen de cotutela'?",
+      "text": "¿Cuántas instituciones extranjeras deben estar involucradas en la supervisión de la tesis doctoral para incluir la mención 'Tesis en régimen de cotutela'?",
       "options": [
         {
           "id": "A",
@@ -700,7 +700,7 @@
       "id": "ugr-rd99-029"
     },
     {
-      "text": "Según el Real Decreto 99/2011, ón se obtendrá la mención Industrial en el título de Doctora o Doctor?",
+      "text": "¿Según el Real Decreto 99/2011, ón se obtendrá la mención Industrial en el título de Doctora o Doctor?",
       "options": [
         {
           "id": "A",
@@ -724,7 +724,7 @@
       "id": "ugr-rd99-030"
     },
     {
-      "text": "Según el Real Decreto 99/2011, ón se excluyen las universidades de la mención Industrial en el título de Doctora o Doctor?",
+      "text": "¿Se excluyen las universidades de la mención Industrial en el título de Doctora o Doctor según el Real Decreto 99/2011?",
       "options": [
         {
           "id": "A",
@@ -772,7 +772,7 @@
       "id": "ugr-rd99-032"
     },
     {
-      "text": "¿Qué tipo de convocatorias puede realizar el Gobierno para fomentar la formación doctoral de calidad?",
+      "text": "¿Qué tipos de convocatorias puede realizar el Gobierno para fomentar la formación doctoral de calidad?",
       "options": [
         {
           "id": "A",
@@ -844,7 +844,7 @@
       "id": "ugr-rd99-035"
     },
     {
-      "text": "¿Según el Real Decreto 99/2011, qué tipo de personas pueden ser nombradas Doctora o Doctor Honoris Causa?",
+      "text": "¿Qué tipo de personas pueden ser nombradas Doctora o Doctor Honoris Causa según el Real Decreto 99/2011?",
       "options": [
         {
           "id": "A",
@@ -856,7 +856,7 @@
         },
         {
           "id": "C",
-          "text": "Aquellas que, en atención a sus excepcionales méritos académicos, científicos, culturales, sociales o específicamente personales sean acreedoras de tal distinción."
+          "text": "Aquellas que, en atención a sus excepcionales méritos académicos, científicos, culturales, sociales o específicamente personales, sean acreedoras de tal distinción."
         },
         {
           "id": "D",
@@ -940,7 +940,7 @@
       "id": "ugr-rd99-039"
     },
     {
-      "text": "¿Cuánto tiempo tienen los doctorandos para presentar y defender su tesis doctoral desde la entrada en vigor del Real Decreto 99/2011?",
+      "text": "¿Cuántos años tienen los doctorandos para presentar y defender su tesis doctoral desde la entrada en vigor del Real Decreto 99/2011?",
       "options": [
         {
           "id": "A",
@@ -964,7 +964,7 @@
       "id": "ugr-rd99-040"
     },
     {
-      "text": "¿Cuál es la fecha límite para que los programas de doctorado extinguidos conforme al Real Decreto 1393/2007 queden completamente extinguidos?",
+      "text": "¿Cuál es la fecha límite para que queden completamente extinguidos los programas de doctorado extinguidos conforme al Real Decreto 1393/2007?",
       "options": [
         {
           "id": "A",
@@ -988,7 +988,7 @@
       "id": "ugr-rd99-041"
     },
     {
-      "text": "¿Cuándo entrará en vigor el Real Decreto 99/2011, de enseñanzas oficiales de doctorado?",
+      "text": "¿Cuándo entrará en vigor el Real Decreto 99/2011, sobre enseñanzas oficiales de doctorado?",
       "options": [
         {
           "id": "A",
@@ -1012,7 +1012,7 @@
       "id": "ugr-rd99-042"
     },
     {
-      "text": "¿Qué mención puede figurar en el anverso del título de Doctor o Doctora según el Real Decreto 99/2011?",
+      "text": "¿Cuál es la mención que puede figurar en el anverso del título de Doctor o Doctora según el Real Decreto 99/2011?",
       "options": [
         {
           "id": "A",
@@ -1036,7 +1036,7 @@
       "id": "ugr-rd99-043"
     },
     {
-      "text": "¿Según el Real Decreto 99/2011, qué competencia atribuye la Constitución Española al Estado para regular las condiciones de obtención de títulos académicos y profesionales?",
+      "text": "¿Qué competencia atribuye la Constitución Española al Estado para regular las condiciones de obtención de títulos académicos y profesionales según el Real Decreto 99/2011?",
       "options": [
         {
           "id": "A",

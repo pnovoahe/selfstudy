@@ -28,7 +28,7 @@
       "id": "ugr-rref-001"
     },
     {
-      "text": "Según el texto, ¿en qué se basa la autonomía universitaria de la Universidad de Granada?",
+      "text": "¿En qué se basa la autonomía universitaria de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -124,7 +124,7 @@
       "id": "ugr-rref-005"
     },
     {
-      "text": "Según el reglamento de la Universidad de Granada, en qué mes debe comunicarse la apertura del ejercicio económico y las novedades relacionadas con el mismo?",
+      "text": "¿Según el reglamento de la Universidad de Granada, en qué mes debe comunicarse la apertura del ejercicio económico y las novedades relacionadas con el mismo?",
       "options": [
         {
           "id": "A",
@@ -148,7 +148,7 @@
       "id": "ugr-rref-006"
     },
     {
-      "text": "Según el reglamento de la Universidad de Granada, qué principio establece que los recursos de la UGR se destinarán a satisfacer el conjunto de sus obligaciones salvo que se establezca su afectación a fines determinados?",
+      "text": "¿Qué principio establece que los recursos de la UGR se destinarán a satisfacer el conjunto de sus obligaciones salvo que se establezca su afectación a fines determinados?",
       "options": [
         {
           "id": "A",
@@ -196,7 +196,7 @@
       "id": "ugr-rref-008"
     },
     {
-      "text": "¿Cuál es la competencia del Consejo Social para los bienes inmuebles y muebles de extraordinario valor?",
+      "text": "¿Cuáles son las competencias del Consejo Social para los bienes inmuebles y muebles de extraordinario valor?",
       "options": [
         {
           "id": "A",
@@ -220,7 +220,7 @@
       "id": "ugr-rref-009"
     },
     {
-      "text": "¿Cuál es una de las competencias del Consejo de Gobierno según el artículo 8 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
+      "text": "¿Cuáles son algunas de las competencias del Consejo de Gobierno según el artículo 8 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -244,7 +244,7 @@
       "id": "ugr-rref-010"
     },
     {
-      "text": "¿Cuál es una de las competencias del rector o rectora según el artículo 9 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
+      "text": "¿Cuáles son algunas de las competencias del rector o rectora según el artículo 9 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -268,7 +268,7 @@
       "id": "ugr-rref-011"
     },
     {
-      "text": "¿Cuál es una de las competencias atribuidas al gerente o gerenta según el artículo 10 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
+      "text": "¿Cuáles son algunas de las competencias atribuidas al gerente o gerenta según el artículo 10 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -292,7 +292,7 @@
       "id": "ugr-rref-012"
     },
     {
-      "text": "¿Cuál es una de las competencias de las personas responsables de los centros de gasto según el artículo 11 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
+      "text": "¿Cuáles son algunas de las competencias de las personas responsables de los centros de gasto según el artículo 11 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -340,23 +340,23 @@
       "id": "ugr-rref-014"
     },
     {
-      "text": "¿Qué tipo de presupuesto debe ser el de la Universidad de Granada según el artículo 12 del Reglamento de régimen económico-financiero?",
+      "text": "¿Cuál debe ser el tipo de presupuesto de la Universidad de Granada según el artículo 12 del Reglamento de régimen económico-financiero?",
       "options": [
         {
           "id": "A",
-          "text": "Único, público y equilibrado."
+          "text": "Único, público y equilibrado"
         },
         {
           "id": "B",
-          "text": "Único, privado y equilibrado."
+          "text": "Único, privado y equilibrado"
         },
         {
           "id": "C",
-          "text": "Único, público y desequilibrado."
+          "text": "Único, público y desequilibrado"
         },
         {
           "id": "D",
-          "text": "Diverso, público y equilibrado."
+          "text": "Diverso, público y equilibrado"
         }
       ],
       "correct": "A",
@@ -368,19 +368,19 @@
       "options": [
         {
           "id": "A",
-          "text": "El/la gerente"
+          "text": "El gerente"
         },
         {
           "id": "B",
-          "text": "El/la rector/a"
+          "text": "La rectora"
         },
         {
           "id": "C",
-          "text": "El/la secretario/a general"
+          "text": "El secretario general"
         },
         {
           "id": "D",
-          "text": "El/la vicerrector/a económico-financiero"
+          "text": "El vicerrector económico-financiero"
         }
       ],
       "correct": "A",
@@ -388,7 +388,7 @@
       "id": "ugr-rref-016"
     },
     {
-      "text": "¿Qué sucede con los créditos para gastos correspondientes a servicios o programas que tienen que acabar en el ejercicio cuyos presupuestos se prorrogan?",
+      "text": "¿Qué ocurre con los créditos para gastos de servicios o programas que finalizan en el ejercicio presupuestario prorrogado?",
       "options": [
         {
           "id": "A",
@@ -424,11 +424,11 @@
         },
         {
           "id": "C",
-          "text": "El/la gerente"
+          "text": "El gerente"
         },
         {
           "id": "D",
-          "text": "El/la secretario o secretaria general"
+          "text": "El secretario o secretaria general"
         }
       ],
       "correct": "C",
@@ -436,7 +436,7 @@
       "id": "ugr-rref-018"
     },
     {
-      "text": "¿Según el artículo 16 del Reglamento de régimen económico-financiero de la Universidad de Granada, cómo se presenta el estado de gastos?",
+      "text": "¿Cómo se presenta el estado de gastos según el artículo 16 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -488,7 +488,7 @@
       "options": [
         {
           "id": "A",
-          "text": "El/la gerente a través del servicio competente en materia de contabilidad"
+          "text": "El gerente a través del servicio competente en materia de contabilidad"
         },
         {
           "id": "B",
@@ -500,7 +500,7 @@
         },
         {
           "id": "D",
-          "text": "El/la gerente a través del departamento de recursos humanos"
+          "text": "El gerente a través del departamento de recursos humanos"
         }
       ],
       "correct": "A",
@@ -508,7 +508,7 @@
       "id": "ugr-rref-021"
     },
     {
-      "text": "Según el texto, quién tiene la competencia para establecer nuevos códigos económicos cuando sea necesario para una mejor contabilización de los gastos?",
+      "text": "¿Quién tiene la competencia para establecer nuevos códigos económicos cuando sea necesario para una mejor contabilización de los gastos?",
       "options": [
         {
           "id": "A",
@@ -532,7 +532,7 @@
       "id": "ugr-rref-022"
     },
     {
-      "text": "Según el texto, los capítulos I al V se clasifican como gastos por operaciones corrientes o de capital?",
+      "text": "¿Los capítulos I al V se clasifican como gastos por operaciones corrientes o de capital?",
       "options": [
         {
           "id": "A",
@@ -556,7 +556,7 @@
       "id": "ugr-rref-023"
     },
     {
-      "text": "¿Cuáles son los derechos económicos de la Universidad de Granada según el texto?",
+      "text": "¿Cuáles son los derechos económicos de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -628,7 +628,7 @@
       "id": "ugr-rref-026"
     },
     {
-      "text": "Según el Artículo 24 del Reglamento de Régimen Econômico- financiero de la Universidad de Granada, qué afirmación es correcta sobre la enajenación de los derechos económicos de la UGR?",
+      "text": "¿Según el Artículo 24 del Reglamento de Régimen Econômico- financiero de la Universidad de Granada, qué afirmación es correcta sobre la enajenación de los derechos económicos de la UGR?",
       "options": [
         {
           "id": "A",
@@ -652,7 +652,7 @@
       "id": "ugr-rref-027"
     },
     {
-      "text": "Según el Artículo 24 del Reglamento de Régimen Econômico- financiero de la Universidad de Granada, qué afirmación es correcta respecto a las exenciones en el pago de derechos a la UGR?",
+      "text": "¿Según el Artículo 24 del Reglamento de Régimen Econômico- financiero de la Universidad de Granada, qué afirmación es correcta respecto a las exenciones en el pago de derechos a la UGR?",
       "options": [
         {
           "id": "A",
@@ -680,19 +680,19 @@
       "options": [
         {
           "id": "A",
-          "text": "El/la gerente"
+          "text": "El gerente"
         },
         {
           "id": "B",
-          "text": "El/la rector/a"
+          "text": "La rectora"
         },
         {
           "id": "C",
-          "text": "El/la secretario/a general"
+          "text": "El secretario general"
         },
         {
           "id": "D",
-          "text": "El/la vicerrector/a económico-financiero/a"
+          "text": "El vicerrector económico-financiero"
         }
       ],
       "correct": "A",
@@ -700,7 +700,7 @@
       "id": "ugr-rref-029"
     },
     {
-      "text": "Según el apartado 1 del artículo 26 del Reglamento de Régimen Econômico-Financiero de la Universidad de Granada, cuál es el plazo de prescripción para reconocer o liquidar un crédito a favor de la UGR?",
+      "text": "¿Según el apartado 1 del artículo 26 del Reglamento de Régimen Econômico-Financiero de la Universidad de Granada, cuál es el plazo de prescripción para reconocer o liquidar un crédito a favor de la UGR?",
       "options": [
         {
           "id": "A",
@@ -724,7 +724,7 @@
       "id": "ugr-rref-030"
     },
     {
-      "text": "Según el apartado 2 del artículo 26 del Reglamento de Régimen Econômico-Financiero de la Universidad de Granada, cuál de las siguientes situaciones NO interrumpe la prescripción de los derechos de la UGR?",
+      "text": "¿Según el apartado 2 del artículo 26 del Reglamento de Régimen Econômico-Financiero de la Universidad de Granada, cuál de las siguientes situaciones NO interrumpe la prescripción de los derechos de la UGR?",
       "options": [
         {
           "id": "A",
@@ -748,7 +748,7 @@
       "id": "ugr-rref-031"
     },
     {
-      "text": "¿Cuáles de las siguientes prerrogativas utiliza la Universidad de Granada para la exacción de precios públicos y cantidades como ingresos de derecho público?",
+      "text": "¿Cuáles de las siguientes prerrogativas utiliza la Universidad de Granada para la exigencia de precios públicos y cantidades como ingresos de derecho público?",
       "options": [
         {
           "id": "A",
@@ -764,7 +764,7 @@
         },
         {
           "id": "D",
-          "text": "Depende de las autoridades locales para la exacción de cantidades."
+          "text": "Depende de las autoridades locales para la exigencia de cantidades."
         }
       ],
       "correct": "A",
@@ -772,7 +772,7 @@
       "id": "ugr-rref-032"
     },
     {
-      "text": "¿Cuándo se inicia la recaudación en periodo voluntario cuando se trata de las deudas que sean objeto de notificación colectiva y periódica?",
+      "text": "¿Cuándo inicia la recaudación en periodo voluntario para las deudas objeto de notificación colectiva y periódica?",
       "options": [
         {
           "id": "A",
@@ -800,19 +800,19 @@
       "options": [
         {
           "id": "A",
-          "text": "El/la gerente"
+          "text": "El gerente"
         },
         {
           "id": "B",
-          "text": "El/la rector"
+          "text": "El rector"
         },
         {
           "id": "C",
-          "text": "El/la decano/a"
+          "text": "El decano"
         },
         {
           "id": "D",
-          "text": "El/la secretario/a"
+          "text": "El secretario"
         }
       ],
       "correct": "A",
@@ -820,7 +820,7 @@
       "id": "ugr-rref-034"
     },
     {
-      "text": "¿Qué porcentaje se aplica como recargo de apremio reducido si no se efectúa el pago en el plazo indicado en la providencia de apremio?",
+      "text": "¿Cuál es el porcentaje aplicado como recargo de apremio reducido si no se efectúa el pago en el plazo indicado en la providencia de apremio?",
       "options": [
         {
           "id": "A",
@@ -892,7 +892,7 @@
       "id": "ugr-rref-037"
     },
     {
-      "text": "Según el texto, bajo qué tipo de reglas y procedimientos se llevará a cabo la efectividad de los derechos de la Universidad no comprendidos en este reglamento?",
+      "text": "¿Bajo qué tipo de reglas y procedimientos se llevará a cabo la efectividad de los derechos de la Universidad no comprendidos en este reglamento?",
       "options": [
         {
           "id": "A",
@@ -916,7 +916,7 @@
       "id": "ugr-rref-038"
     },
     {
-      "text": "¿Qué consecuencia legal tiene el adeudo de cantidades a la Universidad de Granada según el artículo 33 del Reglamento de régimen económico-financiero?",
+      "text": "¿Cuáles son las consecuencias legales del adeudo de cantidades a la Universidad de Granada según el artículo 33 del Reglamento de régimen económico-financiero?",
       "options": [
         {
           "id": "A",
@@ -988,7 +988,7 @@
       "id": "ugr-rref-041"
     },
     {
-      "text": "Según el Artículo 36 del Reglamento de Régimen Econômico- financiero de la Universidad de Granada, cuál es el plazo de prescripción para el reconocimiento o liquidación de obligaciones por parte de la Universidad?",
+      "text": "¿Según el Artículo 36 del Reglamento de Régimen Econômico- financiero de la Universidad de Granada, cuál es el plazo de prescripción para el reconocimiento o liquidación de obligaciones por parte de la Universidad?",
       "options": [
         {
           "id": "A",
@@ -1012,7 +1012,7 @@
       "id": "ugr-rref-042"
     },
     {
-      "text": "Según el Artículo 36 del Reglamento de Régimen Econômico- financiero de la Universidad de Granada, quién es el órgano competente para dictar la resolución en el caso de que las obligaciones a cargo de UGR prescriban?",
+      "text": "¿Según el Artículo 36 del Reglamento de Régimen Econômico- financiero de la Universidad de Granada, quién es el órgano competente para dictar la resolución en el caso de que las obligaciones a cargo de UGR prescriban?",
       "options": [
         {
           "id": "A",
@@ -1060,7 +1060,7 @@
       "id": "ugr-rref-044"
     },
     {
-      "text": "¿Cuál de las siguientes fuentes de ingresos para la Universidad de Granada se establece por la Junta de Andalucía?",
+      "text": "¿Cuál de las siguientes fuentes de ingresos para la Universidad de Granada establece la Junta de Andalucía?",
       "options": [
         {
           "id": "A",
@@ -1088,7 +1088,7 @@
       "options": [
         {
           "id": "A",
-          "text": "El rector o rectora, a propuesta del/la gerente"
+          "text": "El rector o rectora, a propuesta del gerente"
         },
         {
           "id": "B",
@@ -1180,7 +1180,7 @@
       "id": "ugr-rref-049"
     },
     {
-      "text": "¿Qué requisito deben cumplir los pliegos de cláusulas administrativas particulares y las resoluciones por las que se autoricen los gastos en los expedientes de tramitación anticipada?",
+      "text": "¿Qué prevención deben incluir los pliegos de cláusulas administrativas particulares y las resoluciones que autorizan los gastos en los expedientes de tramitación anticipada?",
       "options": [
         {
           "id": "A",
@@ -1204,7 +1204,7 @@
       "id": "ugr-rref-050"
     },
     {
-      "text": "¿Qué sucede con los créditos para gastos que no se aplican al cumplimiento de obligaciones ya reconocidas antes del último día del ejercicio presupuestario?",
+      "text": "¿Qué ocurre con los créditos para gastos que no se aplican al cumplimiento de obligaciones reconocidas antes del último día del ejercicio presupuestario?",
       "options": [
         {
           "id": "A",
@@ -1252,23 +1252,23 @@
       "id": "ugr-rref-052"
     },
     {
-      "text": "¿Qué ocurre con las modificaciones de crédito que aumentan el volumen global del estado de gastos del presupuesto?",
+      "text": "¿Cómo deben financiarse las modificaciones de crédito que aumentan el volumen global del estado de gastos del presupuesto?",
       "options": [
         {
           "id": "A",
-          "text": "Deben financiarse con mayores ingresos"
+          "text": "Con mayores ingresos"
         },
         {
           "id": "B",
-          "text": "Deben financiarse con mayores gastos"
+          "text": "Con mayores gastos"
         },
         {
           "id": "C",
-          "text": "Deben financiarse con mayores costos"
+          "text": "Con mayores costos"
         },
         {
           "id": "D",
-          "text": "Deben financiarse con mayores recursos"
+          "text": "Con mayores recursos"
         }
       ],
       "correct": "A",
@@ -1304,19 +1304,19 @@
       "options": [
         {
           "id": "A",
-          "text": "El/la gerente"
+          "text": "El gerente"
         },
         {
           "id": "B",
-          "text": "El/la rector/a"
+          "text": "La rectora"
         },
         {
           "id": "C",
-          "text": "El/la vicerrector/a"
+          "text": "El vicerrector"
         },
         {
           "id": "D",
-          "text": "El/la secretario/a general"
+          "text": "El secretario general"
         }
       ],
       "correct": "A",
@@ -1348,7 +1348,7 @@
       "id": "ugr-rref-056"
     },
     {
-      "text": "¿Qué se requiere justificar antes de realizar una transferencia de crédito según el artículo 49 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
+      "text": "¿Qué se debe justificar antes de realizar una transferencia de crédito según el artículo 49 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -1444,7 +1444,7 @@
       "id": "ugr-rref-060"
     },
     {
-      "text": "¿Cuál es el órgano competente para aprobar la disposición de Remanente de Tesorería no afectado según el artículo 53 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
+      "text": "¿Cuál es el órgano competente para aprobar la disposición de remanente de tesorería no afectado según el artículo 53 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -1540,7 +1540,7 @@
       "id": "ugr-rref-064"
     },
     {
-      "text": "¿Quién tiene la competencia para aprobar los expedientes de generación de crédito de acuerdo con el texto?",
+      "text": "¿Quién tiene la competencia para aprobar los expedientes de generación de crédito?",
       "options": [
         {
           "id": "A",
@@ -1684,7 +1684,7 @@
       "id": "ugr-rref-070"
     },
     {
-      "text": "Según el Artículo 63 del Reglamento de régimen econòmico-financiero de la Universidad de Granada, bajo qué condición puede darse la baja por anulación de cualquier crédito?",
+      "text": "¿Según el Artículo 63 del Reglamento de régimen econòmico-financiero de la Universidad de Granada, bajo qué condición puede darse la baja por anulación de cualquier crédito?",
       "options": [
         {
           "id": "A",
@@ -1708,7 +1708,7 @@
       "id": "ugr-rref-071"
     },
     {
-      "text": "¿Quién o quiénes tienen la competencia para aprobar las bajas por anulación en la Universidad de Granada?",
+      "text": "¿Quién o quiénes tiene la competencia para aprobar las bajas por anulación en la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -1732,7 +1732,7 @@
       "id": "ugr-rref-072"
     },
     {
-      "text": "¿Qué tipo de operación presupuestaria permite la redistribución de créditos dentro de la misma vinculación jurídica sin alterar la definición del estado de gastos del presupuesto inicial?",
+      "text": "¿Qué operación presupuestaria permite la redistribución de créditos dentro de la misma vinculación jurídica sin alterar la definición del estado de gastos del presupuesto inicial?",
       "options": [
         {
           "id": "A",
@@ -1828,7 +1828,7 @@
       "id": "ugr-rref-076"
     },
     {
-      "text": "Según el Artículo 68 del Reglamento de Régimen Econômico-Financiero de la Universidad de Granada, cuál es el momento en que los ingresos finalistas o de carácter específico comienzan a tener efectos económicos?",
+      "text": "¿Según el Artículo 68 del Reglamento de Régimen Econômico-Financiero de la Universidad de Granada, cuál es el momento en que los ingresos finalistas o de carácter específico comienzan a tener efectos económicos?",
       "options": [
         {
           "id": "A",
@@ -1852,7 +1852,7 @@
       "id": "ugr-rref-077"
     },
     {
-      "text": "Según el Artículo 68 del Reglamento de Régimen Econômico-Financiero de la Universidad de Granada, cuál es el destino de los ingresos finalistas o de carácter específico?",
+      "text": "¿Según el Artículo 68 del Reglamento de Régimen Econômico-Financiero de la Universidad de Granada, cuál es el destino de los ingresos finalistas o de carácter específico?",
       "options": [
         {
           "id": "A",
@@ -1900,7 +1900,7 @@
       "id": "ugr-rref-079"
     },
     {
-      "text": "¿Quién aprueba los derechos de matrícula para estudios que conduzcan a la obtención de un título propio de la UGR?",
+      "text": "¿Quiénes aprueban los derechos de matrícula para estudios que conduzcan a la obtención de un título propio de la UGR?",
       "options": [
         {
           "id": "A",
@@ -1928,19 +1928,19 @@
       "options": [
         {
           "id": "A",
-          "text": "El/la gerente de la Universidad de Granada"
+          "text": "El gerente de la Universidad de Granada"
         },
         {
           "id": "B",
-          "text": "El/la rector de la Universidad de Granada"
+          "text": "El rector de la Universidad de Granada"
         },
         {
           "id": "C",
-          "text": "El/la decano/a de la facultad correspondiente"
+          "text": "El decano de la facultad correspondiente"
         },
         {
           "id": "D",
-          "text": "El/la presidente de la Universidad de Granada"
+          "text": "El presidente de la Universidad de Granada"
         }
       ],
       "correct": "A",
@@ -1948,7 +1948,7 @@
       "id": "ugr-rref-081"
     },
     {
-      "text": "Según el Artículo 72 del Reglamento de régimen econòmico-financiero de la Universidad de Granada, qué fases se realizan en la gestión de los ingresos de la Universidad?",
+      "text": "¿Según el Artículo 72 del Reglamento de régimen econòmico-financiero de la Universidad de Granada, qué fases se realizan en la gestión de los ingresos de la Universidad?",
       "options": [
         {
           "id": "A",
@@ -1976,19 +1976,19 @@
       "options": [
         {
           "id": "A",
-          "text": "El/la gerente"
+          "text": "El gerente"
         },
         {
           "id": "B",
-          "text": "El/la rector/a"
+          "text": "La rectora"
         },
         {
           "id": "C",
-          "text": "El/la decano/a"
+          "text": "El decano"
         },
         {
           "id": "D",
-          "text": "El/la secretario/a general"
+          "text": "El secretario general"
         }
       ],
       "correct": "A",
@@ -2048,19 +2048,19 @@
       "options": [
         {
           "id": "A",
-          "text": "El/la gerente y el/la secretario/a general"
+          "text": "El gerente y el secretario general"
         },
         {
           "id": "B",
-          "text": "El/la gerente, el/la secretario/a general y el/la vicerrector/a"
+          "text": "El gerente, el secretario general y el vicerrector"
         },
         {
           "id": "C",
-          "text": "El/la gerente, el/la secretario/a general, el/la vicerrector/a y el/la decano/a"
+          "text": "El gerente, el secretario general, el vicerrector y el decano"
         },
         {
           "id": "D",
-          "text": "El/la gerente, el/la secretario/a general, el/la vicerrector/a, el/la decano/a y el/la director/a de departamento"
+          "text": "El gerente, el secretario general, el vicerrector, el decano y el director de departamento"
         }
       ],
       "correct": "C",
@@ -2068,7 +2068,7 @@
       "id": "ugr-rref-086"
     },
     {
-      "text": "Según el artículo 77 del Reglamento de régimen económico-financiero de la Universidad de Granada, quién es responsable de la ejecución de los gastos de los proyectos o contratos de investigación?",
+      "text": "¿Según el artículo 77 del Reglamento de régimen económico-financiero de la Universidad de Granada, quién es responsable de la ejecución de los gastos de los proyectos o contratos de investigación?",
       "options": [
         {
           "id": "A",
@@ -2116,7 +2116,7 @@
       "id": "ugr-rref-088"
     },
     {
-      "text": "¿Quién o quiénes tienen la competencia para autorizar y ordenar el gasto que se impute a los créditos presupuestarios de la UGR?",
+      "text": "¿Quién o quiénes tiene la competencia para autorizar y ordenar el gasto que se impute a los créditos presupuestarios de la UGR?",
       "options": [
         {
           "id": "A",
@@ -2148,7 +2148,7 @@
         },
         {
           "id": "B",
-          "text": "El/la vicedecano/a de facultad"
+          "text": "El vicedecano de facultad"
         },
         {
           "id": "C",
@@ -2156,7 +2156,7 @@
         },
         {
           "id": "D",
-          "text": "El subdirector/a de la escuela"
+          "text": "El subdirector de la escuela"
         }
       ],
       "correct": "C",
@@ -2172,11 +2172,11 @@
         },
         {
           "id": "B",
-          "text": "El/la vicedecano/a de facultad"
+          "text": "El vicedecano de facultad"
         },
         {
           "id": "C",
-          "text": "El subdirector/a de la escuela"
+          "text": "El subdirector de la escuela"
         },
         {
           "id": "D",
@@ -2188,7 +2188,7 @@
       "id": "ugr-rref-091"
     },
     {
-      "text": "Según el texto, cuál es la primera fase en la gestión de los gastos de la Universidad de Granada?",
+      "text": "¿Cuál es la primera fase en la gestión de los gastos de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -2212,7 +2212,7 @@
       "id": "ugr-rref-092"
     },
     {
-      "text": "Según el texto, cuál es la fase de gasto que se encarga de la materialización del pago?",
+      "text": "¿Cuál es la fase de gasto que se encarga de la materialización del pago?",
       "options": [
         {
           "id": "A",
@@ -2236,7 +2236,7 @@
       "id": "ugr-rref-093"
     },
     {
-      "text": "¿Cuál es la fase en la que se considera el compromiso o disposición del gasto como un acto con relevancia jurídica para con terceros?",
+      "text": "¿En qué fase se considera el compromiso o disposición del gasto como un acto con relevancia jurídica para con terceros?",
       "options": [
         {
           "id": "A",
@@ -2260,7 +2260,7 @@
       "id": "ugr-rref-094"
     },
     {
-      "text": "¿Qué acto declara la existencia de una obligación exigible contra la Universidad según el artículo 83 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
+      "text": "¿Qué acto declara la existencia de una obligación exigible contra la Universidad de acuerdo con el artículo 83 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -2308,7 +2308,7 @@
       "id": "ugr-rref-096"
     },
     {
-      "text": "¿Cuál es el acto mediante el cual se satisfacen a los perceptores los importes que figuran en las órdenes de pago?",
+      "text": "¿Cuál es el acto mediante el cual se satisfacen los importes a los perceptores que figuran en las órdenes de pago?",
       "options": [
         {
           "id": "A",
@@ -2476,23 +2476,23 @@
       "id": "ugr-rref-103"
     },
     {
-      "text": "Según el texto, qué tipo de gastos hace responsable al tomador de la tarjeta de pago electrónico UGR?",
+      "text": "¿Qué tipo de gastos hace responsable al tomador de la tarjeta de pago electrónico UGR?",
       "options": [
         {
           "id": "A",
-          "text": "Gastos elegibles en el Centro de gasto."
+          "text": "Gastos elegibles en el Centro de gasto"
         },
         {
           "id": "B",
-          "text": "Gastos no autorizados en la lista de gastos."
+          "text": "Gastos no autorizados en la lista de gastos"
         },
         {
           "id": "C",
-          "text": "Gastos justificados fuera del plazo."
+          "text": "Gastos justificados fuera del plazo"
         },
         {
           "id": "D",
-          "text": "Gastos realizados sin la aprobación del decano."
+          "text": "Gastos realizados sin la aprobación del decano"
         }
       ],
       "correct": "B",
@@ -2548,7 +2548,7 @@
       "id": "ugr-rref-106"
     },
     {
-      "text": "¿Quién es el responsable de fijar la distribución territorial y la creación, modificación o supresión de las cajas pagadoras?",
+      "text": "¿Quién es responsable de fijar la distribución territorial y la creación, modificación o supresión de las cajas pagadoras?",
       "options": [
         {
           "id": "A",
@@ -2596,7 +2596,7 @@
       "id": "ugr-rref-108"
     },
     {
-      "text": "¿Cómo se abonarán los fondos situados en las cajas pagadoras de acuerdo con el Reglamento de régimen económico-financiero de la Universidad de Granada?",
+      "text": "¿Cómo se abonarán los fondos situados en las cajas pagadoras según el Reglamento de régimen económico-financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -2620,7 +2620,7 @@
       "id": "ugr-rref-109"
     },
     {
-      "text": "¿Cuál es el medio habitual de pago según el artículo 94 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
+      "text": "¿Cuál es el medio habitual de pago según el artículo 94 del Reglamento de régimen económico-financiero de la Universidad de Granaga?",
       "options": [
         {
           "id": "A",
@@ -2744,11 +2744,11 @@
       "options": [
         {
           "id": "A",
-          "text": "El/la gerente"
+          "text": "El gerente"
         },
         {
           "id": "B",
-          "text": "El/la director/a del centro"
+          "text": "El director del centro"
         },
         {
           "id": "C",
@@ -2756,7 +2756,7 @@
         },
         {
           "id": "D",
-          "text": "El/la vicerrector/a de Investigación"
+          "text": "El vicerrector de Investigación"
         }
       ],
       "correct": "C",
@@ -2788,7 +2788,7 @@
       "id": "ugr-rref-116"
     },
     {
-      "text": "¿Quién ofertará la concesión de anticipos en resoluciones parciales para atender solicitudes del personal universitario?",
+      "text": "¿Quién ofertará la concesión de anticipos en resoluciones parciales para atender las solicitudes del personal universitario?",
       "options": [
         {
           "id": "A",
@@ -2812,7 +2812,7 @@
       "id": "ugr-rref-117"
     },
     {
-      "text": "¿Quién establecerá los principios y criterios para el desarrollo e interpretación de la normativa de indemnizaciones según el artículo 102 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
+      "text": "¿Quiénes establecerán los principios y criterios para el desarrollo e interpretación de la normativa de indemnizaciones según el artículo 102 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -2820,7 +2820,7 @@
         },
         {
           "id": "B",
-          "text": "El/la gerente de la Universidad de Granada"
+          "text": "El gerente de la Universidad de Granada"
         },
         {
           "id": "C",
@@ -2860,7 +2860,7 @@
       "id": "ugr-rref-119"
     },
     {
-      "text": "Según el Artículo 104 del Reglamento de Régimen Econômico- financiero de la Universidad de Granada, qué considera como subvención?",
+      "text": "¿Qué considera como subvención el Artículo 104 del Reglamento de Régimen Económico-Financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -2884,7 +2884,7 @@
       "id": "ugr-rref-120"
     },
     {
-      "text": "Según el Artículo 104 del Reglamento de Régimen Econômico- financiero de la Universidad de Granada, qué tipo de premios no se consideran subvenciones?",
+      "text": "¿Según el Artículo 104 del Reglamento de Régimen Econômico- financiero de la Universidad de Granada, qué tipo de premios no se consideran subvenciones?",
       "options": [
         {
           "id": "A",
@@ -2960,19 +2960,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Las subvenciones de concesión directa."
+          "text": "Las subvenciones de concesión directa"
         },
         {
           "id": "B",
-          "text": "Las subvenciones de concesión indirecta."
+          "text": "Las subvenciones de concesión indirecta"
         },
         {
           "id": "C",
-          "text": "Las subvenciones en régimen de concurrencia."
+          "text": "Las subvenciones en régimen de concurrencia"
         },
         {
           "id": "D",
-          "text": "Las subvenciones en régimen de no concurrencia."
+          "text": "Las subvenciones en régimen de no concurrencia"
         }
       ],
       "correct": "C",
@@ -3008,19 +3008,19 @@
       "options": [
         {
           "id": "A",
-          "text": "El órgano de control interno."
+          "text": "El órgano de control interno"
         },
         {
           "id": "B",
-          "text": "Los órganos competentes para la concesión de subvenciones."
+          "text": "Los órganos competentes para la concesión de subvenciones"
         },
         {
           "id": "C",
-          "text": "El Servicio Jurídico."
+          "text": "El Servicio Jurídico"
         },
         {
           "id": "D",
-          "text": "El Boletín Oficial de la UGR."
+          "text": "El Boletín Oficial de la UGR"
         }
       ],
       "correct": "B",
@@ -3220,7 +3220,7 @@
       "id": "ugr-rref-134"
     },
     {
-      "text": "¿Quién ejerce las funciones de control financiero sobre las entidades subvencionadas según el artículo 114 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
+      "text": "¿Qué entidad ejerce las funciones de control financiero sobre las entidades subvencionadas según el artículo 114 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -3300,7 +3300,7 @@
         },
         {
           "id": "B",
-          "text": "El/la gerente en concordancia con la normativa vigente de contratos del Sector Público"
+          "text": "El gerente en concordancia con la normativa vigente de contratos del Sector Público"
         },
         {
           "id": "C",
@@ -3316,7 +3316,7 @@
       "id": "ugr-rref-138"
     },
     {
-      "text": "¿Qué tipo de contratos requieren la formalización de contratos administrativos según el texto?",
+      "text": "¿Qué tipo de contratos requieren la formalización de contratos administrativos?",
       "options": [
         {
           "id": "A",
@@ -3340,7 +3340,7 @@
       "id": "ugr-rref-139"
     },
     {
-      "text": "Según el texto, qué duración máxima tienen los contratos menores?",
+      "text": "¿Cuál es la duración máxima de los contratos menores?",
       "options": [
         {
           "id": "A",
@@ -3364,23 +3364,23 @@
       "id": "ugr-rref-140"
     },
     {
-      "text": "Según el texto, qué requisito deben cumplir las empresas para contratar con la Administración?",
+      "text": "¿Qué requisito deben cumplir las empresas para contratar con la Administración?",
       "options": [
         {
           "id": "A",
-          "text": "Deben tener un contrato de trabajo vigente"
+          "text": "Tener un contrato de trabajo vigente"
         },
         {
           "id": "B",
-          "text": "Deben estar facultadas para contratar con la Administración"
+          "text": "Estar facultadas para contratar con la Administración"
         },
         {
           "id": "C",
-          "text": "Deben tener un permiso especial de la UGR"
+          "text": "Tener un permiso especial de la UGR"
         },
         {
           "id": "D",
-          "text": "Deben tener un contrato con el Estado"
+          "text": "Tener un contrato con el Estado"
         }
       ],
       "correct": "B",
@@ -3388,11 +3388,11 @@
       "id": "ugr-rref-141"
     },
     {
-      "text": "¿Qué acción está prohibida según el artículo 119 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
+      "text": "¿Cuál es la acción prohibida según el artículo 119 del Reglamento de régimen económico-financiero de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
-          "text": "El fraccionamiento de las facturas con el objetivo de disminuir la cuantía de las mismas."
+          "text": "El fraccionamiento de las facturas con el objetivo de disminuir su cuantía."
         },
         {
           "id": "B",
@@ -3412,23 +3412,23 @@
       "id": "ugr-rref-142"
     },
     {
-      "text": "¿Quién determina los acuerdos de adhesión a los expedientes de contratación incluidos en las plataformas de contratación centralizada?",
+      "text": "¿Quiénes determinan los acuerdos de adhesión a los expedientes de contratación incluidos en las plataformas de contratación centralizada?",
       "options": [
         {
           "id": "A",
-          "text": "El/la gerente"
+          "text": "El gerente"
         },
         {
           "id": "B",
-          "text": "El/la rector/a"
+          "text": "El rector"
         },
         {
           "id": "C",
-          "text": "El/la vicerrector/a de administración"
+          "text": "La vicerrectora de administración"
         },
         {
           "id": "D",
-          "text": "El/la secretario/a general"
+          "text": "El secretario general"
         }
       ],
       "correct": "A",
@@ -3556,23 +3556,23 @@
       "id": "ugr-rref-148"
     },
     {
-      "text": "¿Qué tipo de control tiene como objetivo comprobar que la actuación de la UGR y demás entes de ella dependientes se ajusta al ordenamiento jurídico y a los principios generales de buena gestión financiera?",
+      "text": "¿Cuál es el tipo de control que tiene como objetivo comprobar que la actuación de la UGR y demás entes de ella dependientes se ajusta al ordenamiento jurídico y a los principios generales de buena gestión financiera?",
       "options": [
         {
           "id": "A",
-          "text": "Control previo."
+          "text": "Control previo"
         },
         {
           "id": "B",
-          "text": "Control financiero."
+          "text": "Control financiero"
         },
         {
           "id": "C",
-          "text": "Control de subvenciones."
+          "text": "Control de subvenciones"
         },
         {
           "id": "D",
-          "text": "Control de contratación administrativa."
+          "text": "Control de contratación administrativa"
         }
       ],
       "correct": "B",
@@ -3584,19 +3584,19 @@
       "options": [
         {
           "id": "A",
-          "text": "El/la gerente"
+          "text": "El gerente"
         },
         {
           "id": "B",
-          "text": "El/la rector/a"
+          "text": "El rector"
         },
         {
           "id": "C",
-          "text": "El/la secretario/a general"
+          "text": "El secretario general"
         },
         {
           "id": "D",
-          "text": "El/la vicerrector/a económico-financiero/a"
+          "text": "El vicerrector económico-financiero"
         }
       ],
       "correct": "A",
@@ -3656,19 +3656,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Adecuación del cuerpo de las facturas a requisitos legales y correcto registro del IVA."
+          "text": "Adecuación del cuerpo de las facturas a requisitos legales y correcto registro del IVA"
         },
         {
           "id": "B",
-          "text": "Pertinencia de la partida presupuestaria y adecuación del cuerpo de las facturas a requisitos legales."
+          "text": "Pertinencia de la partida presupuestaria y adecuación del cuerpo de las facturas a requisitos legales"
         },
         {
           "id": "C",
-          "text": "Documentación justificativa del gasto y idónea correspondencia de la cuenta del Plan General de Contabilidad Pública."
+          "text": "Documentación justificativa del gasto y idónea correspondencia de la cuenta del Plan General de Contabilidad Pública"
         },
         {
           "id": "D",
-          "text": "Correcto registro del IVA, IRPF y otros impuestos y pertinencia de la partida presupuestaria."
+          "text": "Correcto registro del IVA, IRPF y otros impuestos y pertinencia de la partida presupuestaria"
         }
       ],
       "correct": "B",
@@ -3724,7 +3724,7 @@
       "id": "ugr-rref-155"
     },
     {
-      "text": "¿Quién establece los criterios y normas sobre la fiscalidad de la UGR?",
+      "text": "¿Qué órgano establece los criterios y normas sobre la fiscalidad de la UGR?",
       "options": [
         {
           "id": "A",
@@ -3748,23 +3748,23 @@
       "id": "ugr-rref-156"
     },
     {
-      "text": "¿Quién ejerce las competencias de Tesorería de la Universidad de Granada?",
+      "text": "¿Quién ejerce las competencias de Tesorería en la Universidad de Granada?",
       "options": [
         {
           "id": "A",
-          "text": "El/la gerente"
+          "text": "El gerente"
         },
         {
           "id": "B",
-          "text": "El/la rector/a"
+          "text": "El rector"
         },
         {
           "id": "C",
-          "text": "El/la secretario/a general"
+          "text": "El secretario general"
         },
         {
           "id": "D",
-          "text": "El/la decano/a"
+          "text": "El decano"
         }
       ],
       "correct": "A",
@@ -3772,7 +3772,7 @@
       "id": "ugr-rref-157"
     },
     {
-      "text": "¿Qué tipo de recursos constituyen la Tesorería de la Universidad de Granada?",
+      "text": "¿Qué recursos constituyen la Tesorería de la Universidad de Granada?",
       "options": [
         {
           "id": "A",
@@ -3824,19 +3824,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Rentabilizar los fondos destinados a gastos de capital."
+          "text": "Rentabilizar los fondos destinados a gastos de capital"
         },
         {
           "id": "B",
-          "text": "Rentabilizar los fondos que estén temporalmente inmovilizados."
+          "text": "Rentabilizar los fondos que estén temporalmente inmovilizados"
         },
         {
           "id": "C",
-          "text": "Rentabilizar los fondos destinados a proyectos de investigación."
+          "text": "Rentabilizar los fondos destinados a proyectos de investigación"
         },
         {
           "id": "D",
-          "text": "Rentabilizar los fondos destinados a subvenciones estudiantiles."
+          "text": "Rentabilizar los fondos destinados a subvenciones estudiantiles"
         }
       ],
       "correct": "B",
@@ -3940,7 +3940,7 @@
       "id": "ugr-rref-164"
     },
     {
-      "text": "Según el artículo 137 del Reglamento de régimen econòmico-financiero de la Universidad de Granada, en qué se basan los actos de disposición del patrimonio universitario?",
+      "text": "¿Según el artículo 137 del Reglamento de régimen econòmico-financiero de la Universidad de Granada, en qué se basan los actos de disposición del patrimonio universitario?",
       "options": [
         {
           "id": "A",
@@ -3988,7 +3988,7 @@
       "id": "ugr-rref-166"
     },
     {
-      "text": "¿Cuándo entrará en vigor el presente reglamento según el texto?",
+      "text": "¿Cuándo entrará en vigor el presente reglamento?",
       "options": [
         {
           "id": "A",
